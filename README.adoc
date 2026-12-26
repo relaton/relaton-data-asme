@@ -1,0 +1,45 @@
+= relaton-data-asme
+
+Bibliographic data of the American Society of Mechanical Engineers (ASME) publications in Relaton YAML format, for the
+`Relaton::Asme` flavor of the
+https://github.com/relaton/relaton[relaton] gem.
+
+== Source
+
+ASME publishes its catalogue as a public JSON API at `https://www.asme.org/api/products?productLine=Books` — 52 pages of 25 at the 2026-12-26 count. Of its 1,286 products, 678 are codes and standards (`ProductLine: "Codes-Standards"`); the ASME Press books beside them carry no designator and are skipped. Every edition a product still sells is its own document, so the catalogue expands to 1,162 records.
+
+Only factual bibliographic metadata is copied: the designation, title,
+publication dates, edition, status, relations and the publisher as the
+source states them.
+
+== Contents
+
+`data/*.yaml`:: one Relaton YAML document per the American Society of Mechanical Engineers (ASME) document
+`index-v2.yaml`, `index-v2.zip`:: the pubid (`Pubid::Asme::Identifier`)
+  index
+
+The machine index (manifest and shards) is published on GitHub Pages at
+https://relaton.github.io/relaton-data-asme/ and read by
+`Relaton::Asme::Bibliography`.
+
+== Crawl
+
+[source,sh]
+----
+bundle install
+bundle exec relaton-fetch asme        # crawl into ./
+bundle exec relaton-fetch check asme  # round-trip check of data/*.yaml
+bundle exec ruby check_data.rb              # the shared check-data workflow
+----
+
+The daily `Crawler` workflow runs `relaton-fetch asme`, records
+`provenance.json` and `crawl-report.json`, and commits the result. `Deploy`
+then publishes the Pages index, and `api.relaton.org ingest` tells the API
+to re-ingest the flavor.
+
+== Workflows
+
+The files in `.github/workflows/` are managed by
+https://github.com/relaton/support[relaton/support] (Cimas), except
+`api-relaton-dispatch.yml`, which this repo owns. Do not edit the synced
+ones here: change the templates in `support/cimas-config/gh-actions/`.
