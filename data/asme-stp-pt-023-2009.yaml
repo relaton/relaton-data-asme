@@ -1,0 +1,53 @@
+---
+id: ASMESTPPT0232009
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Guidelines for In Service Inspection of Composite Pressure Vessels
+  type: title-main
+- language: en
+  script: Latn
+  content: Guidelines for In Service Inspection of Composite Pressure Vessels
+  type: main
+source:
+- type: src
+  content: https://www.asme.org/codes-standards/find-codes-standards/guidelines-for-in-service-inspection-of-composite-pressure-vessels?productKey=A1940Q
+- type: product_id
+  content: A1940Q
+docidentifier:
+- content: ASME STP-PT-023-2009
+  type: ASME
+  primary: true
+- content: A1940Q
+  type: ASME-PRODUCT
+date:
+- type: published
+  at: '2009'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: American Society of Mechanical Engineers
+    abbreviation:
+      content: ASME
+    identifier:
+    - type: uri
+      content: https://www.asme.org/
+edition:
+  content: '2009'
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+ext:
+  doctype:
+    content: standard
+  flavor: asme

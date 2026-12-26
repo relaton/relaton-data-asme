@@ -1,0 +1,53 @@
+---
+id: ASMESTPPT0492012
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Investigation of Temperature Derating Factors for High Strength Line Pipe
+  type: title-main
+- language: en
+  script: Latn
+  content: Investigation of Temperature Derating Factors for High Strength Line Pipe
+  type: main
+source:
+- type: src
+  content: https://www.asme.org/codes-standards/find-codes-standards/investigation-of-temperature-derating-factors-for-high-strength-line-pipe?productKey=A2251Q
+- type: product_id
+  content: A2251Q
+docidentifier:
+- content: ASME STP-PT-049-2012
+  type: ASME
+  primary: true
+- content: A2251Q
+  type: ASME-PRODUCT
+date:
+- type: published
+  at: '2012'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: American Society of Mechanical Engineers
+    abbreviation:
+      content: ASME
+    identifier:
+    - type: uri
+      content: https://www.asme.org/
+edition:
+  content: '2012'
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+ext:
+  doctype:
+    content: standard
+  flavor: asme

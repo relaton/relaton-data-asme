@@ -1,0 +1,55 @@
+---
+id: ASMEB8912M1991
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Calibration of Gage Blocks by Contact Comparison Methods Through 20in.
+    and 500mm
+  type: title-main
+- language: en
+  script: Latn
+  content: Calibration of Gage Blocks by Contact Comparison Methods Through 20in.
+    and 500mm
+  type: main
+source:
+- type: src
+  content: https://www.asme.org/codes-standards/find-codes-standards/b89-1-2m-calibration-gage-blocks-contact-comparison-methods-20in-500mm?productKey=L0729P
+- type: product_id
+  content: L0729P
+docidentifier:
+- content: ASME B89.1.2M-1991
+  type: ASME
+  primary: true
+- content: L0729P
+  type: ASME-PRODUCT
+date:
+- type: published
+  at: '1991'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: American Society of Mechanical Engineers
+    abbreviation:
+      content: ASME
+    identifier:
+    - type: uri
+      content: https://www.asme.org/
+edition:
+  content: '1991'
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+ext:
+  doctype:
+    content: standard
+  flavor: asme

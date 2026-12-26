@@ -1,0 +1,53 @@
+---
+id: ASMEB1835M1986
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Hexagon Socket Flat Countersunk Head Cap Screws (Metric Series)
+  type: title-main
+- language: en
+  script: Latn
+  content: Hexagon Socket Flat Countersunk Head Cap Screws (Metric Series)
+  type: main
+source:
+- type: src
+  content: https://www.asme.org/codes-standards/find-codes-standards/b18-3-5m-hexagon-socket-flat-countersunk-head-cap-screws?productKey=M0013R
+- type: product_id
+  content: M0013R
+docidentifier:
+- content: ASME B18.3.5M-1986
+  type: ASME
+  primary: true
+- content: M0013R
+  type: ASME-PRODUCT
+date:
+- type: published
+  at: '1986'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: American Society of Mechanical Engineers
+    abbreviation:
+      content: ASME
+    identifier:
+    - type: uri
+      content: https://www.asme.org/
+edition:
+  content: '1986'
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+ext:
+  doctype:
+    content: standard
+  flavor: asme

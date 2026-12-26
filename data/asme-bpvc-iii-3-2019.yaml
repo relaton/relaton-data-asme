@@ -1,0 +1,66 @@
+---
+id: ASMEBPVCIII32019
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: BPVC Section III Rules for Construction of Nuclear Facility Components
+    Divison 3 Containment Systems & Transport Packagings for Spent Nuclear Fuel &
+    High Level Radioactive Waste
+  type: title-main
+- language: en
+  script: Latn
+  content: BPVC Section III Rules for Construction of Nuclear Facility Components
+    Divison 3 Containment Systems & Transport Packagings for Spent Nuclear Fuel &
+    High Level Radioactive Waste
+  type: main
+source:
+- type: src
+  content: https://www.asme.org/codes-standards/find-codes-standards/bpvc-iii-3-bpvc-section-iii-rules-construction-nuclear-facility-components-divison-3-containment-systems-transport-packagings-spent-nuclear-fuel-high-level-radioactive-waste?productKey=500033
+- type: product_id
+  content: '500033'
+docidentifier:
+- content: ASME BPVC.III.3-2019
+  type: ASME
+  primary: true
+- content: '500033'
+  type: ASME-PRODUCT
+date:
+- type: published
+  at: '2019'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: American Society of Mechanical Engineers
+    abbreviation:
+      content: ASME
+    identifier:
+    - type: uri
+      content: https://www.asme.org/
+edition:
+  content: '2019'
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+relation:
+- type: hasSuccessor
+  bibitem:
+    formattedref:
+      content: ASME BPVC.III.3-2021
+- type: successorOf
+  bibitem:
+    formattedref:
+      content: ASME BPVC.III.3-2017
+ext:
+  doctype:
+    content: boiler-and-pressure-vessel-code
+  flavor: asme

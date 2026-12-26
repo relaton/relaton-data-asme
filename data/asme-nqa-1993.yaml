@@ -1,0 +1,53 @@
+---
+id: ASMENQA1993
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Comparison of NQA and ISO 9001
+  type: title-main
+- language: en
+  script: Latn
+  content: Comparison of NQA and ISO 9001
+  type: main
+source:
+- type: src
+  content: https://www.asme.org/codes-standards/find-codes-standards/nqa-comparison-nqa-iso-9001?productKey=A1379P
+- type: product_id
+  content: A1379P
+docidentifier:
+- content: ASME NQA-1993
+  type: ASME
+  primary: true
+- content: A1379P
+  type: ASME-PRODUCT
+date:
+- type: published
+  at: '1993'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: American Society of Mechanical Engineers
+    abbreviation:
+      content: ASME
+    identifier:
+    - type: uri
+      content: https://www.asme.org/
+edition:
+  content: '1993'
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+ext:
+  doctype:
+    content: standard
+  flavor: asme

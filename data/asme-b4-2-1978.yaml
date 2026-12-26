@@ -1,0 +1,53 @@
+---
+id: ASMEB421978
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Preferred Metric Limits and Fits
+  type: title-main
+- language: en
+  script: Latn
+  content: Preferred Metric Limits and Fits
+  type: main
+source:
+- type: src
+  content: https://www.asme.org/codes-standards/find-codes-standards/b4-2-preferred-metric-limits-fits?productKey=L00054
+- type: product_id
+  content: L00054
+docidentifier:
+- content: ASME B4.2-1978
+  type: ASME
+  primary: true
+- content: L00054
+  type: ASME-PRODUCT
+date:
+- type: published
+  at: '1978'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: American Society of Mechanical Engineers
+    abbreviation:
+      content: ASME
+    identifier:
+    - type: uri
+      content: https://www.asme.org/
+edition:
+  content: '1978'
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+ext:
+  doctype:
+    content: standard
+  flavor: asme

@@ -1,0 +1,53 @@
+---
+id: ASMEB411967
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Preferred Limits and Fits for Cylindrical Parts
+  type: title-main
+- language: en
+  script: Latn
+  content: Preferred Limits and Fits for Cylindrical Parts
+  type: main
+source:
+- type: src
+  content: https://www.asme.org/codes-standards/find-codes-standards/preferred-limits-and-fits-for-cylindrical-parts?productKey=L0002P
+- type: product_id
+  content: L0002P
+docidentifier:
+- content: ASME B4.1-1967
+  type: ASME
+  primary: true
+- content: L0002P
+  type: ASME-PRODUCT
+date:
+- type: published
+  at: '1967'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: American Society of Mechanical Engineers
+    abbreviation:
+      content: ASME
+    identifier:
+    - type: uri
+      content: https://www.asme.org/
+edition:
+  content: '1967'
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+ext:
+  doctype:
+    content: standard
+  flavor: asme

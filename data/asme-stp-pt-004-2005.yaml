@@ -1,0 +1,53 @@
+---
+id: ASMESTPPT0042005
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Impregnated Graphite for Pressure Vessels
+  type: title-main
+- language: en
+  script: Latn
+  content: Impregnated Graphite for Pressure Vessels
+  type: main
+source:
+- type: src
+  content: https://www.asme.org/codes-standards/find-codes-standards/impregnated-graphite-for-pressure-vessels?productKey=A1590Q
+- type: product_id
+  content: A1590Q
+docidentifier:
+- content: ASME STP/PT-004-2005
+  type: ASME
+  primary: true
+- content: A1590Q
+  type: ASME-PRODUCT
+date:
+- type: published
+  at: '2005'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: American Society of Mechanical Engineers
+    abbreviation:
+      content: ASME
+    identifier:
+    - type: uri
+      content: https://www.asme.org/
+edition:
+  content: '2005'
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+ext:
+  doctype:
+    content: standard
+  flavor: asme

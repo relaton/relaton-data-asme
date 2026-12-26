@@ -1,0 +1,60 @@
+---
+id: ASMEB16522018
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Forged Nonferrous Fittings Socket Welding and Threaded (Titanium Titanium
+    Alloys Aluminum and Aluminum Alloys)
+  type: title-main
+- language: en
+  script: Latn
+  content: Forged Nonferrous Fittings Socket Welding and Threaded (Titanium Titanium
+    Alloys Aluminum and Aluminum Alloys)
+  type: main
+source:
+- type: src
+  content: https://www.asme.org/codes-standards/find-codes-standards/b16-52-forged-nonferrous-fittings-socket-welding-threaded?productKey=J1942Q
+- type: product_id
+  content: J1942Q
+docidentifier:
+- content: ASME B16.52-2018
+  type: ASME
+  primary: true
+- content: J1942Q
+  type: ASME-PRODUCT
+date:
+- type: published
+  at: '2018'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: American Society of Mechanical Engineers
+    abbreviation:
+      content: ASME
+    identifier:
+    - type: uri
+      content: https://www.asme.org/
+edition:
+  content: '2018'
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+relation:
+- type: hasSuccessor
+  bibitem:
+    formattedref:
+      content: ASME B16.52-2024
+ext:
+  doctype:
+    content: standard
+  flavor: asme

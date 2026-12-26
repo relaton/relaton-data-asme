@@ -1,0 +1,53 @@
+---
+id: ASMEB1871M2007
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Metric General Purpose Semi Tubular Rivets
+  type: title-main
+- language: en
+  script: Latn
+  content: Metric General Purpose Semi Tubular Rivets
+  type: main
+source:
+- type: src
+  content: https://www.asme.org/codes-standards/find-codes-standards/b18-7-1m-metric-general-purpose-semi-tubular-rivets?productKey=N1060Q
+- type: product_id
+  content: N1060Q
+docidentifier:
+- content: ASME B18.7.1M-2007
+  type: ASME
+  primary: true
+- content: N1060Q
+  type: ASME-PRODUCT
+date:
+- type: published
+  at: '2007'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: American Society of Mechanical Engineers
+    abbreviation:
+      content: ASME
+    identifier:
+    - type: uri
+      content: https://www.asme.org/
+edition:
+  content: '2007'
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+ext:
+  doctype:
+    content: standard
+  flavor: asme

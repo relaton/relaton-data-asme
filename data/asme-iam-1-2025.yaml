@@ -1,0 +1,53 @@
+---
+id: ASMEIAM12025
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: IAM-1 Investment Analysis Guidelines for Manufacturing
+  type: title-main
+- language: en
+  script: Latn
+  content: IAM-1 Investment Analysis Guidelines for Manufacturing
+  type: main
+source:
+- type: src
+  content: https://www.asme.org/codes-standards/find-codes-standards/iam1-iam-1-investment-analysis-guidelines-for-manufacturing?productKey=C0982Q
+- type: product_id
+  content: C0982Q
+docidentifier:
+- content: ASME IAM-1-2025
+  type: ASME
+  primary: true
+- content: C0982Q
+  type: ASME-PRODUCT
+date:
+- type: published
+  at: '2025'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: American Society of Mechanical Engineers
+    abbreviation:
+      content: ASME
+    identifier:
+    - type: uri
+      content: https://www.asme.org/
+edition:
+  content: '2025'
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+ext:
+  doctype:
+    content: standard
+  flavor: asme

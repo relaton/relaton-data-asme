@@ -1,0 +1,55 @@
+---
+id: ASMESTPPT0112008
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Integrity Management of Stress Corrosion Cracking in Gas Pipeline High
+    Consequence Areas
+  type: title-main
+- language: en
+  script: Latn
+  content: Integrity Management of Stress Corrosion Cracking in Gas Pipeline High
+    Consequence Areas
+  type: main
+source:
+- type: src
+  content: https://www.asme.org/codes-standards/find-codes-standards/integrity-management-of-stress-corrosion-cracking-in-gas-pipeline-high-consequence-areas?productKey=A1830Q
+- type: product_id
+  content: A1830Q
+docidentifier:
+- content: ASME STP-PT-011-2008
+  type: ASME
+  primary: true
+- content: A1830Q
+  type: ASME-PRODUCT
+date:
+- type: published
+  at: '2008'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: American Society of Mechanical Engineers
+    abbreviation:
+      content: ASME
+    identifier:
+    - type: uri
+      content: https://www.asme.org/
+edition:
+  content: '2008'
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+ext:
+  doctype:
+    content: standard
+  flavor: asme

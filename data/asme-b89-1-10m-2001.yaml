@@ -1,0 +1,53 @@
+---
+id: ASMEB89110M2001
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Dial Indicators (for Linear Measurement)
+  type: title-main
+- language: en
+  script: Latn
+  content: Dial Indicators (for Linear Measurement)
+  type: main
+source:
+- type: src
+  content: https://www.asme.org/codes-standards/find-codes-standards/dial-indicators-(for-linear-measurements)?productKey=L05701
+- type: product_id
+  content: L05701
+docidentifier:
+- content: ASME B89.1.10M-2001
+  type: ASME
+  primary: true
+- content: L05701
+  type: ASME-PRODUCT
+date:
+- type: published
+  at: '2001'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: American Society of Mechanical Engineers
+    abbreviation:
+      content: ASME
+    identifier:
+    - type: uri
+      content: https://www.asme.org/
+edition:
+  content: '2001'
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+ext:
+  doctype:
+    content: standard
+  flavor: asme

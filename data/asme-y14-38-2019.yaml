@@ -1,0 +1,53 @@
+---
+id: ASMEY14382019
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Abbreviations and Acronyms for Use in Product Definition and Related Documents
+  type: title-main
+- language: en
+  script: Latn
+  content: Abbreviations and Acronyms for Use in Product Definition and Related Documents
+  type: main
+source:
+- type: src
+  content: https://www.asme.org/codes-standards/find-codes-standards/y14-38-abbreviations-acronyms-use-drawings-related-documents?productKey=J00319
+- type: product_id
+  content: J00319
+docidentifier:
+- content: ASME Y14.38-2019
+  type: ASME
+  primary: true
+- content: J00319
+  type: ASME-PRODUCT
+date:
+- type: published
+  at: '2019'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: American Society of Mechanical Engineers
+    abbreviation:
+      content: ASME
+    identifier:
+    - type: uri
+      content: https://www.asme.org/
+edition:
+  content: '2019'
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+ext:
+  doctype:
+    content: standard
+  flavor: asme

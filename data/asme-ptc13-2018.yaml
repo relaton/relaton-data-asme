@@ -1,0 +1,53 @@
+---
+id: ASMEPTC132018
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Wire To Air Performance Test Code for Blower Systems
+  type: title-main
+- language: en
+  script: Latn
+  content: Wire To Air Performance Test Code for Blower Systems
+  type: main
+source:
+- type: src
+  content: https://www.asme.org/codes-standards/find-codes-standards/wire-to-air-performance-test-code-for-blower-systems?productKey=C08718
+- type: product_id
+  content: C08718
+docidentifier:
+- content: ASME PTC13-2018
+  type: ASME
+  primary: true
+- content: C08718
+  type: ASME-PRODUCT
+date:
+- type: published
+  at: '2018'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: American Society of Mechanical Engineers
+    abbreviation:
+      content: ASME
+    identifier:
+    - type: uri
+      content: https://www.asme.org/
+edition:
+  content: '2018'
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+ext:
+  doctype:
+    content: standard
+  flavor: asme

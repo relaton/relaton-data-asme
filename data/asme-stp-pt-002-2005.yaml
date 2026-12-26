@@ -1,0 +1,55 @@
+---
+id: ASMESTPPT0022005
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: ASME Section I PED Guide Supplement to Guide for ASME Stamp Holders Use
+    of Section I to Meet EC Press Eqpt
+  type: title-main
+- language: en
+  script: Latn
+  content: ASME Section I PED Guide Supplement to Guide for ASME Stamp Holders Use
+    of Section I to Meet EC Press Eqpt
+  type: main
+source:
+- type: src
+  content: https://www.asme.org/codes-standards/find-codes-standards/asme-section-i-ped-guide-supplement-to-guide-for-asme-stamp-holders-use-of-section-i-to-meet-ec-press-eqpt?productKey=A1570Q
+- type: product_id
+  content: A1570Q
+docidentifier:
+- content: ASME STP/PT-002-2005
+  type: ASME
+  primary: true
+- content: A1570Q
+  type: ASME-PRODUCT
+date:
+- type: published
+  at: '2005'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: American Society of Mechanical Engineers
+    abbreviation:
+      content: ASME
+    identifier:
+    - type: uri
+      content: https://www.asme.org/
+edition:
+  content: '2005'
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+ext:
+  doctype:
+    content: standard
+  flavor: asme

@@ -1,0 +1,55 @@
+---
+id: ASMEB897312001
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Guideline for Decision Rules Considering Measurement Uncertainty in Determining
+    Conformance to Specifications
+  type: title-main
+- language: en
+  script: Latn
+  content: Guideline for Decision Rules Considering Measurement Uncertainty in Determining
+    Conformance to Specifications
+  type: main
+source:
+- type: src
+  content: https://www.asme.org/codes-standards/find-codes-standards/guideline-for-decision-rules-considering-measurement-uncertainty-in-determining-conformance-to-specifications?productKey=L0770Q
+- type: product_id
+  content: L0770Q
+docidentifier:
+- content: ASME B89.7.3.1-2001
+  type: ASME
+  primary: true
+- content: L0770Q
+  type: ASME-PRODUCT
+date:
+- type: published
+  at: '2001'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: American Society of Mechanical Engineers
+    abbreviation:
+      content: ASME
+    identifier:
+    - type: uri
+      content: https://www.asme.org/
+edition:
+  content: '2001'
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+ext:
+  doctype:
+    content: standard
+  flavor: asme

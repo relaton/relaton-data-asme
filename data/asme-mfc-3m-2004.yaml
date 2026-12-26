@@ -1,0 +1,58 @@
+---
+id: ASMEMFC3M2004
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Measurement of Fluid Flow in Pipes Using Orifice Nozzle and Venturi
+  type: title-main
+- language: en
+  script: Latn
+  content: Measurement of Fluid Flow in Pipes Using Orifice Nozzle and Venturi
+  type: main
+source:
+- type: src
+  content: https://www.asme.org/codes-standards/find-codes-standards/measurement-of-fluid-flow-in-pipes-using-orifice-nozzle-and-venturi?productKey=K11304
+- type: product_id
+  content: K11304
+docidentifier:
+- content: ASME MFC-3M-2004
+  type: ASME
+  primary: true
+- content: K11304
+  type: ASME-PRODUCT
+date:
+- type: published
+  at: '2004'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: American Society of Mechanical Engineers
+    abbreviation:
+      content: ASME
+    identifier:
+    - type: uri
+      content: https://www.asme.org/
+edition:
+  content: '2004'
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+relation:
+- type: successorOf
+  bibitem:
+    formattedref:
+      content: ASME MFC-3M-1989
+ext:
+  doctype:
+    content: standard
+  flavor: asme

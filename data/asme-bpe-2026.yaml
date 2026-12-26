@@ -1,0 +1,58 @@
+---
+id: ASMEBPE2026
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Bioprocessing Equipment
+  type: title-main
+- language: en
+  script: Latn
+  content: Bioprocessing Equipment
+  type: main
+source:
+- type: src
+  content: https://www.asme.org/codes-standards/find-codes-standards/bpe-bioprocessing-equipment?productKey=A14326
+- type: product_id
+  content: A14326
+docidentifier:
+- content: ASME BPE-2026
+  type: ASME
+  primary: true
+- content: A14326
+  type: ASME-PRODUCT
+date:
+- type: published
+  at: '2026'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: American Society of Mechanical Engineers
+    abbreviation:
+      content: ASME
+    identifier:
+    - type: uri
+      content: https://www.asme.org/
+edition:
+  content: '2026'
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+relation:
+- type: successorOf
+  bibitem:
+    formattedref:
+      content: ASME BPE-2024
+ext:
+  doctype:
+    content: standard
+  flavor: asme

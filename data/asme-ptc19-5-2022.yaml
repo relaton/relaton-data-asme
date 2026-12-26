@@ -1,0 +1,53 @@
+---
+id: ASMEPTC1952022
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Flow Measurement
+  type: title-main
+- language: en
+  script: Latn
+  content: Flow Measurement
+  type: main
+source:
+- type: src
+  content: https://www.asme.org/codes-standards/find-codes-standards/flow-measurement?productKey=G0182Q
+- type: product_id
+  content: G0182Q
+docidentifier:
+- content: ASME PTC19.5-2022
+  type: ASME
+  primary: true
+- content: G0182Q
+  type: ASME-PRODUCT
+date:
+- type: published
+  at: '2022'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: American Society of Mechanical Engineers
+    abbreviation:
+      content: ASME
+    identifier:
+    - type: uri
+      content: https://www.asme.org/
+edition:
+  content: '2022'
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+ext:
+  doctype:
+    content: standard
+  flavor: asme

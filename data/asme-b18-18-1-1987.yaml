@@ -1,0 +1,53 @@
+---
+id: ASMEB181811987
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Inspection and Quality Assurance for General Purpose Fasteners
+  type: title-main
+- language: en
+  script: Latn
+  content: Inspection and Quality Assurance for General Purpose Fasteners
+  type: main
+source:
+- type: src
+  content: https://www.asme.org/codes-standards/find-codes-standards/b18-18-1-inspection-quality-assurance-general-purpose-fasteners?productKey=M0012T
+- type: product_id
+  content: M0012T
+docidentifier:
+- content: ASME B18.18.1-1987
+  type: ASME
+  primary: true
+- content: M0012T
+  type: ASME-PRODUCT
+date:
+- type: published
+  at: '1987'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: American Society of Mechanical Engineers
+    abbreviation:
+      content: ASME
+    identifier:
+    - type: uri
+      content: https://www.asme.org/
+edition:
+  content: '1987'
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+ext:
+  doctype:
+    content: standard
+  flavor: asme

@@ -1,0 +1,53 @@
+---
+id: ASMEA112442017
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Plastic Push Fit Drain Waste and Vent (DWV) Fittings
+  type: title-main
+- language: en
+  script: Latn
+  content: Plastic Push Fit Drain Waste and Vent (DWV) Fittings
+  type: main
+source:
+- type: src
+  content: https://www.asme.org/codes-standards/find-codes-standards/a112-4-4-plastic-push-fit-drain-waste-vent-fittings?productKey=J1921Q
+- type: product_id
+  content: J1921Q
+docidentifier:
+- content: ASME A112.4.4-2017
+  type: ASME
+  primary: true
+- content: J1921Q
+  type: ASME-PRODUCT
+date:
+- type: published
+  at: '2017'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: American Society of Mechanical Engineers
+    abbreviation:
+      content: ASME
+    identifier:
+    - type: uri
+      content: https://www.asme.org/
+edition:
+  content: '2017'
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+ext:
+  doctype:
+    content: standard
+  flavor: asme

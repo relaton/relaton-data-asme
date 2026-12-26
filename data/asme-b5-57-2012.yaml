@@ -1,0 +1,55 @@
+---
+id: ASMEB5572012
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Methods for Performance Evaluation of Computer Numerically Controlled Lathes
+    and Turning Centers
+  type: title-main
+- language: en
+  script: Latn
+  content: Methods for Performance Evaluation of Computer Numerically Controlled Lathes
+    and Turning Centers
+  type: main
+source:
+- type: src
+  content: https://www.asme.org/codes-standards/find-codes-standards/b5-57-methods-performance-evaluation-computer-numerically-controlled-lathes-turning-centers?productKey=M1681Q
+- type: product_id
+  content: M1681Q
+docidentifier:
+- content: ASME B5.57-2012
+  type: ASME
+  primary: true
+- content: M1681Q
+  type: ASME-PRODUCT
+date:
+- type: published
+  at: '2012'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: American Society of Mechanical Engineers
+    abbreviation:
+      content: ASME
+    identifier:
+    - type: uri
+      content: https://www.asme.org/
+edition:
+  content: '2012'
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+ext:
+  doctype:
+    content: standard
+  flavor: asme

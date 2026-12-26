@@ -1,0 +1,55 @@
+---
+id: ASMEVV1012012
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: An Illustration of the Concepts of Verification and Validation in Computational
+    Solid Mechanics
+  type: title-main
+- language: en
+  script: Latn
+  content: An Illustration of the Concepts of Verification and Validation in Computational
+    Solid Mechanics
+  type: main
+source:
+- type: src
+  content: https://www.asme.org/codes-standards/find-codes-standards/an-illustration-of-the-concepts-of-verification-and-validation-in-computational-solid-mechanics?productKey=C07612
+- type: product_id
+  content: C07612
+docidentifier:
+- content: ASME V&V10.1-2012
+  type: ASME
+  primary: true
+- content: C07612
+  type: ASME-PRODUCT
+date:
+- type: published
+  at: '2012'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: American Society of Mechanical Engineers
+    abbreviation:
+      content: ASME
+    identifier:
+    - type: uri
+      content: https://www.asme.org/
+edition:
+  content: '2012'
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+ext:
+  doctype:
+    content: standard
+  flavor: asme

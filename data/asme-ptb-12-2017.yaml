@@ -1,0 +1,55 @@
+---
+id: ASMEPTB122017
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Guidelines for Addressing Data Gaps and Recordkeeping for ASME B31.4 B31.8
+    and B31.8S for Pipeline Inegrity Management
+  type: title-main
+- language: en
+  script: Latn
+  content: Guidelines for Addressing Data Gaps and Recordkeeping for ASME B31.4 B31.8
+    and B31.8S for Pipeline Inegrity Management
+  type: main
+source:
+- type: src
+  content: https://www.asme.org/codes-standards/find-codes-standards/guidelines-for-addressing-data-gaps-and-recordkeeping-for-asme-b31-4-b31-8-and-b31-8s-for-pipeline-inegrity-management?productKey=A2801Q
+- type: product_id
+  content: A2801Q
+docidentifier:
+- content: ASME PTB-12-2017
+  type: ASME
+  primary: true
+- content: A2801Q
+  type: ASME-PRODUCT
+date:
+- type: published
+  at: '2017'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: American Society of Mechanical Engineers
+    abbreviation:
+      content: ASME
+    identifier:
+    - type: uri
+      content: https://www.asme.org/
+edition:
+  content: '2017'
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+ext:
+  doctype:
+    content: standard
+  flavor: asme

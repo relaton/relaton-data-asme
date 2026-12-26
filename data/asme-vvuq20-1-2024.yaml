@@ -1,0 +1,53 @@
+---
+id: ASMEVVUQ2012024
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: VVUQ 20.1 Multivariate Metric for Validation
+  type: title-main
+- language: en
+  script: Latn
+  content: VVUQ 20.1 Multivariate Metric for Validation
+  type: main
+source:
+- type: src
+  content: https://www.asme.org/codes-standards/find-codes-standards/vvuq201-vvuq-20-1-multivariate-metric-for-validation?productKey=C09424
+- type: product_id
+  content: C09424
+docidentifier:
+- content: ASME VVUQ20.1-2024
+  type: ASME
+  primary: true
+- content: C09424
+  type: ASME-PRODUCT
+date:
+- type: published
+  at: '2024'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: American Society of Mechanical Engineers
+    abbreviation:
+      content: ASME
+    identifier:
+    - type: uri
+      content: https://www.asme.org/
+edition:
+  content: '2024'
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+ext:
+  doctype:
+    content: standard
+  flavor: asme

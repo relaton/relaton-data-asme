@@ -1,0 +1,55 @@
+---
+id: ASMEA112122012
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Air Gaps in Plumbing Systems (for Plumbing Fixtures and Water Connected
+    Receptors)
+  type: title-main
+- language: en
+  script: Latn
+  content: Air Gaps in Plumbing Systems (for Plumbing Fixtures and Water Connected
+    Receptors)
+  type: main
+source:
+- type: src
+  content: https://www.asme.org/codes-standards/find-codes-standards/a112-1-2-air-gaps-plumbing-systems?productKey=J0411Q
+- type: product_id
+  content: J0411Q
+docidentifier:
+- content: ASME A112.1.2-2012
+  type: ASME
+  primary: true
+- content: J0411Q
+  type: ASME-PRODUCT
+date:
+- type: published
+  at: '2012'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: American Society of Mechanical Engineers
+    abbreviation:
+      content: ASME
+    identifier:
+    - type: uri
+      content: https://www.asme.org/
+edition:
+  content: '2012'
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+ext:
+  doctype:
+    content: standard
+  flavor: asme

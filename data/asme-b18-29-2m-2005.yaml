@@ -1,0 +1,55 @@
+---
+id: ASMEB18292M2005
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Helical Coil Screw Thread Inserts Free Running and Screw Locking (Metric
+    Series)
+  type: title-main
+- language: en
+  script: Latn
+  content: Helical Coil Screw Thread Inserts Free Running and Screw Locking (Metric
+    Series)
+  type: main
+source:
+- type: src
+  content: https://www.asme.org/codes-standards/find-codes-standards/b18-29-2m-helical-coil-screw-thread-inserts-free-running-screw-locking?productKey=M1880Q
+- type: product_id
+  content: M1880Q
+docidentifier:
+- content: ASME B18.29.2M-2005
+  type: ASME
+  primary: true
+- content: M1880Q
+  type: ASME-PRODUCT
+date:
+- type: published
+  at: '2005'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: American Society of Mechanical Engineers
+    abbreviation:
+      content: ASME
+    identifier:
+    - type: uri
+      content: https://www.asme.org/
+edition:
+  content: '2005'
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+ext:
+  doctype:
+    content: standard
+  flavor: asme

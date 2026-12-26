@@ -1,0 +1,53 @@
+---
+id: ASMEB1076002016
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Screwdrivers and Screwdriver Bits
+  type: title-main
+- language: en
+  script: Latn
+  content: Screwdrivers and Screwdriver Bits
+  type: main
+source:
+- type: src
+  content: https://www.asme.org/codes-standards/find-codes-standards/b107-600-screwdrivers-screwdriver-bits?productKey=N1161Q
+- type: product_id
+  content: N1161Q
+docidentifier:
+- content: ASME B107.600-2016
+  type: ASME
+  primary: true
+- content: N1161Q
+  type: ASME-PRODUCT
+date:
+- type: published
+  at: '2016'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: American Society of Mechanical Engineers
+    abbreviation:
+      content: ASME
+    identifier:
+    - type: uri
+      content: https://www.asme.org/
+edition:
+  content: '2016'
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+ext:
+  doctype:
+    content: standard
+  flavor: asme

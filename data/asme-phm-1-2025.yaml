@@ -1,0 +1,55 @@
+---
+id: ASMEPHM12025
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: PHM-1 Guideline for Manufacturing Prognostics and Health Management (PHM)
+    Determining PHM Inclusion in Factory Operations
+  type: title-main
+- language: en
+  script: Latn
+  content: PHM-1 Guideline for Manufacturing Prognostics and Health Management (PHM)
+    Determining PHM Inclusion in Factory Operations
+  type: main
+source:
+- type: src
+  content: https://www.asme.org/codes-standards/find-codes-standards/phm1-phm-1-guideline-for-manufacturing-prognostics-and-health-management-(phm)-determining-phm-inclusion-in-factory-operations?productKey=J2002Q
+- type: product_id
+  content: J2002Q
+docidentifier:
+- content: ASME PHM-1-2025
+  type: ASME
+  primary: true
+- content: J2002Q
+  type: ASME-PRODUCT
+date:
+- type: published
+  at: '2025'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: American Society of Mechanical Engineers
+    abbreviation:
+      content: ASME
+    identifier:
+    - type: uri
+      content: https://www.asme.org/
+edition:
+  content: '2025'
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+ext:
+  doctype:
+    content: standard
+  flavor: asme

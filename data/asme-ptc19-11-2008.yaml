@@ -1,0 +1,53 @@
+---
+id: ASMEPTC19112008
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Steam and Water Sampling Conditioning and Analysis in the Power Cycle
+  type: title-main
+- language: en
+  script: Latn
+  content: Steam and Water Sampling Conditioning and Analysis in the Power Cycle
+  type: main
+source:
+- type: src
+  content: https://www.asme.org/codes-standards/find-codes-standards/steam-and-water-sampling-conditioning-and-analysis-in-the-power-cycle?productKey=D01108
+- type: product_id
+  content: D01108
+docidentifier:
+- content: ASME PTC19.11-2008
+  type: ASME
+  primary: true
+- content: D01108
+  type: ASME-PRODUCT
+date:
+- type: published
+  at: '2008'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: American Society of Mechanical Engineers
+    abbreviation:
+      content: ASME
+    identifier:
+    - type: uri
+      content: https://www.asme.org/
+edition:
+  content: '2008'
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+ext:
+  doctype:
+    content: standard
+  flavor: asme

@@ -1,0 +1,53 @@
+---
+id: ASMEB9452M1999
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Specifications for Hack Saw Blades
+  type: title-main
+- language: en
+  script: Latn
+  content: Specifications for Hack Saw Blades
+  type: main
+source:
+- type: src
+  content: https://www.asme.org/codes-standards/find-codes-standards/b94-52m-specifications-hack-saw-blades?productKey=M0919P
+- type: product_id
+  content: M0919P
+docidentifier:
+- content: ASME B94.52M-1999
+  type: ASME
+  primary: true
+- content: M0919P
+  type: ASME-PRODUCT
+date:
+- type: published
+  at: '1999'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: American Society of Mechanical Engineers
+    abbreviation:
+      content: ASME
+    identifier:
+    - type: uri
+      content: https://www.asme.org/
+edition:
+  content: '1999'
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+ext:
+  doctype:
+    content: standard
+  flavor: asme

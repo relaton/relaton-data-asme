@@ -1,0 +1,53 @@
+---
+id: ASMEMFC12014
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: MFC-1 Glossary of Terms Used in the Measurement of Fluid Flow in Pipes
+  type: title-main
+- language: en
+  script: Latn
+  content: MFC-1 Glossary of Terms Used in the Measurement of Fluid Flow in Pipes
+  type: main
+source:
+- type: src
+  content: https://www.asme.org/codes-standards/find-codes-standards/mfc1-mfc-1-glossary-of-terms-used-in-the-measurement-of-fluid-flow-in-pipes?productKey=J0651Q
+- type: product_id
+  content: J0651Q
+docidentifier:
+- content: ASME MFC-1-2014
+  type: ASME
+  primary: true
+- content: J0651Q
+  type: ASME-PRODUCT
+date:
+- type: published
+  at: '2014'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: American Society of Mechanical Engineers
+    abbreviation:
+      content: ASME
+    identifier:
+    - type: uri
+      content: https://www.asme.org/
+edition:
+  content: '2014'
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+ext:
+  doctype:
+    content: standard
+  flavor: asme

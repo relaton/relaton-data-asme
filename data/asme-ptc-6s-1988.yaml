@@ -1,0 +1,53 @@
+---
+id: ASMEPTC6S1988
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Procedures for Routine Performance Test of Steam Turbines with Errata
+  type: title-main
+- language: en
+  script: Latn
+  content: Procedures for Routine Performance Test of Steam Turbines with Errata
+  type: main
+source:
+- type: src
+  content: https://www.asme.org/codes-standards/find-codes-standards/procedures-for-routine-performance-test-of-steam-turbines-with-errata?productKey=D0428P
+- type: product_id
+  content: D0428P
+docidentifier:
+- content: ASME PTC 6S-1988
+  type: ASME
+  primary: true
+- content: D0428P
+  type: ASME-PRODUCT
+date:
+- type: published
+  at: '1988'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: American Society of Mechanical Engineers
+    abbreviation:
+      content: ASME
+    identifier:
+    - type: uri
+      content: https://www.asme.org/
+edition:
+  content: '1988'
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+ext:
+  doctype:
+    content: standard
+  flavor: asme

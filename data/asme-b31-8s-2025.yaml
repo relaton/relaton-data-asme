@@ -1,0 +1,58 @@
+---
+id: ASMEB318S2025
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Managing System Integrity of Gas Pipelines
+  type: title-main
+- language: en
+  script: Latn
+  content: Managing System Integrity of Gas Pipelines
+  type: main
+source:
+- type: src
+  content: https://www.asme.org/codes-standards/find-codes-standards/b31-8s-managing-system-integrity-gas-pipelines?productKey=A45S2U
+- type: product_id
+  content: A45S2U
+docidentifier:
+- content: ASME B31.8S-2025
+  type: ASME
+  primary: true
+- content: A45S2U
+  type: ASME-PRODUCT
+date:
+- type: published
+  at: '2025'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: American Society of Mechanical Engineers
+    abbreviation:
+      content: ASME
+    identifier:
+    - type: uri
+      content: https://www.asme.org/
+edition:
+  content: '2025'
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+relation:
+- type: successorOf
+  bibitem:
+    formattedref:
+      content: ASME B31.8S-2022
+ext:
+  doctype:
+    content: standard
+  flavor: asme

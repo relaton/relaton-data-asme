@@ -1,0 +1,53 @@
+---
+id: ASMEB891172002
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Measurement of Thread Measuring Wires
+  type: title-main
+- language: en
+  script: Latn
+  content: Measurement of Thread Measuring Wires
+  type: main
+source:
+- type: src
+  content: https://www.asme.org/codes-standards/find-codes-standards/measurement-of-thread-measuring-wires?productKey=L0760Q
+- type: product_id
+  content: L0760Q
+docidentifier:
+- content: ASME B89.1.17-2002
+  type: ASME
+  primary: true
+- content: L0760Q
+  type: ASME-PRODUCT
+date:
+- type: published
+  at: '2002'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: American Society of Mechanical Engineers
+    abbreviation:
+      content: ASME
+    identifier:
+    - type: uri
+      content: https://www.asme.org/
+edition:
+  content: '2002'
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+ext:
+  doctype:
+    content: standard
+  flavor: asme

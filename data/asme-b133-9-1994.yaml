@@ -1,0 +1,53 @@
+---
+id: ASMEB13391994
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Measurement of Exhaust Emissions from Stationary Gas Turbine Engines
+  type: title-main
+- language: en
+  script: Latn
+  content: Measurement of Exhaust Emissions from Stationary Gas Turbine Engines
+  type: main
+source:
+- type: src
+  content: https://www.asme.org/codes-standards/find-codes-standards/b133-9-measurement-exhaust-emissions-stationary-gas-turbine-engines?productKey=K0999P
+- type: product_id
+  content: K0999P
+docidentifier:
+- content: ASME B133.9-1994
+  type: ASME
+  primary: true
+- content: K0999P
+  type: ASME-PRODUCT
+date:
+- type: published
+  at: '1994'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: American Society of Mechanical Engineers
+    abbreviation:
+      content: ASME
+    identifier:
+    - type: uri
+      content: https://www.asme.org/
+edition:
+  content: '1994'
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+ext:
+  doctype:
+    content: standard
+  flavor: asme

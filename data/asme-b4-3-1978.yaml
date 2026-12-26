@@ -1,0 +1,53 @@
+---
+id: ASMEB431978
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: General Tolerances for Metric Dimensioned Products
+  type: title-main
+- language: en
+  script: Latn
+  content: General Tolerances for Metric Dimensioned Products
+  type: main
+source:
+- type: src
+  content: https://www.asme.org/codes-standards/find-codes-standards/b4-3-general-tolerances-metric-dimensioned-products?productKey=L0005Q
+- type: product_id
+  content: L0005Q
+docidentifier:
+- content: ASME B4.3-1978
+  type: ASME
+  primary: true
+- content: L0005Q
+  type: ASME-PRODUCT
+date:
+- type: published
+  at: '1978'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: American Society of Mechanical Engineers
+    abbreviation:
+      content: ASME
+    identifier:
+    - type: uri
+      content: https://www.asme.org/
+edition:
+  content: '1978'
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+ext:
+  doctype:
+    content: standard
+  flavor: asme

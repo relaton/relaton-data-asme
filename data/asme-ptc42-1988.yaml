@@ -1,0 +1,53 @@
+---
+id: ASMEPTC421988
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Wind Turbines
+  type: title-main
+- language: en
+  script: Latn
+  content: Wind Turbines
+  type: main
+source:
+- type: src
+  content: https://www.asme.org/codes-standards/find-codes-standards/wind-turbines?productKey=C0568P
+- type: product_id
+  content: C0568P
+docidentifier:
+- content: ASME PTC42-1988
+  type: ASME
+  primary: true
+- content: C0568P
+  type: ASME-PRODUCT
+date:
+- type: published
+  at: '1988'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: American Society of Mechanical Engineers
+    abbreviation:
+      content: ASME
+    identifier:
+    - type: uri
+      content: https://www.asme.org/
+edition:
+  content: '1988'
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+ext:
+  doctype:
+    content: standard
+  flavor: asme

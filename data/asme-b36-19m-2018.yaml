@@ -1,0 +1,53 @@
+---
+id: ASMEB3619M2018
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Stainless Steel Pipe
+  type: title-main
+- language: en
+  script: Latn
+  content: Stainless Steel Pipe
+  type: main
+source:
+- type: src
+  content: https://www.asme.org/codes-standards/find-codes-standards/b36-19m-stainless-steel-pipe?productKey=M01318
+- type: product_id
+  content: M01318
+docidentifier:
+- content: ASME B36.19M-2018
+  type: ASME
+  primary: true
+- content: M01318
+  type: ASME-PRODUCT
+date:
+- type: published
+  at: '2018'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: American Society of Mechanical Engineers
+    abbreviation:
+      content: ASME
+    identifier:
+    - type: uri
+      content: https://www.asme.org/
+edition:
+  content: '2018'
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+ext:
+  doctype:
+    content: standard
+  flavor: asme

@@ -1,0 +1,55 @@
+---
+id: ASMEB5642022
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Methods for the Performance Evaluation of Single Axis Linear Positioning
+    Systems
+  type: title-main
+- language: en
+  script: Latn
+  content: Methods for the Performance Evaluation of Single Axis Linear Positioning
+    Systems
+  type: main
+source:
+- type: src
+  content: https://www.asme.org/codes-standards/find-codes-standards/methods-for-the-performance-evaluation-of-single-axis-linear-positioning-systems?productKey=M2072Q
+- type: product_id
+  content: M2072Q
+docidentifier:
+- content: ASME B5.64-2022
+  type: ASME
+  primary: true
+- content: M2072Q
+  type: ASME-PRODUCT
+date:
+- type: published
+  at: '2022'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: American Society of Mechanical Engineers
+    abbreviation:
+      content: ASME
+    identifier:
+    - type: uri
+      content: https://www.asme.org/
+edition:
+  content: '2022'
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+ext:
+  doctype:
+    content: standard
+  flavor: asme

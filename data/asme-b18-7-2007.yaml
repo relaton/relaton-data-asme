@@ -1,0 +1,55 @@
+---
+id: ASMEB1872007
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: General Purpose Semi Tubular Rivets Full Tubular Rivets Split Rivets &
+    End Caps
+  type: title-main
+- language: en
+  script: Latn
+  content: General Purpose Semi Tubular Rivets Full Tubular Rivets Split Rivets &
+    End Caps
+  type: main
+source:
+- type: src
+  content: https://www.asme.org/codes-standards/find-codes-standards/b18-7-general-purpose-semi-tubular-rivets-full-tubular-rivets-split-rivits-end-caps?productKey=N0590Q
+- type: product_id
+  content: N0590Q
+docidentifier:
+- content: ASME B18.7-2007
+  type: ASME
+  primary: true
+- content: N0590Q
+  type: ASME-PRODUCT
+date:
+- type: published
+  at: '2007'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: American Society of Mechanical Engineers
+    abbreviation:
+      content: ASME
+    identifier:
+    - type: uri
+      content: https://www.asme.org/
+edition:
+  content: '2007'
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+ext:
+  doctype:
+    content: standard
+  flavor: asme

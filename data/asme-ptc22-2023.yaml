@@ -1,0 +1,58 @@
+---
+id: ASMEPTC222023
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Gas Turbines
+  type: title-main
+- language: en
+  script: Latn
+  content: Gas Turbines
+  type: main
+source:
+- type: src
+  content: https://www.asme.org/codes-standards/find-codes-standards/gas-turbines?productKey=C01523
+- type: product_id
+  content: C01523
+docidentifier:
+- content: ASME PTC22-2023
+  type: ASME
+  primary: true
+- content: C01523
+  type: ASME-PRODUCT
+date:
+- type: published
+  at: '2023'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: American Society of Mechanical Engineers
+    abbreviation:
+      content: ASME
+    identifier:
+    - type: uri
+      content: https://www.asme.org/
+edition:
+  content: '2023'
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+relation:
+- type: successorOf
+  bibitem:
+    formattedref:
+      content: ASME PTC22-2014
+ext:
+  doctype:
+    content: standard
+  flavor: asme

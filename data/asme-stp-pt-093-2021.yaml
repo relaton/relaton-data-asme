@@ -1,0 +1,55 @@
+---
+id: ASMESTPPT0932021
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Development of B31.8 Code Content to Address Compressor Piping Vibration
+    at the Design Startup and Operational Stages
+  type: title-main
+- language: en
+  script: Latn
+  content: Development of B31.8 Code Content to Address Compressor Piping Vibration
+    at the Design Startup and Operational Stages
+  type: main
+source:
+- type: src
+  content: https://www.asme.org/codes-standards/find-codes-standards/development-of-b31-8-code-content-to-address-compressor-piping-vibration-at-the-design-startup-and-operational-stages?productKey=A3092Q
+- type: product_id
+  content: A3092Q
+docidentifier:
+- content: ASME STP-PT-093-2021
+  type: ASME
+  primary: true
+- content: A3092Q
+  type: ASME-PRODUCT
+date:
+- type: published
+  at: '2021'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: American Society of Mechanical Engineers
+    abbreviation:
+      content: ASME
+    identifier:
+    - type: uri
+      content: https://www.asme.org/
+edition:
+  content: '2021'
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+ext:
+  doctype:
+    content: standard
+  flavor: asme

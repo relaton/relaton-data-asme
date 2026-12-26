@@ -1,0 +1,53 @@
+---
+id: ASMEB9451M1999
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Specifications for Band Saw Blades (Metal Cutting)
+  type: title-main
+- language: en
+  script: Latn
+  content: Specifications for Band Saw Blades (Metal Cutting)
+  type: main
+source:
+- type: src
+  content: https://www.asme.org/codes-standards/find-codes-standards/b94-51m-specifications-band-saw-blades?productKey=M0859P
+- type: product_id
+  content: M0859P
+docidentifier:
+- content: ASME B94.51M-1999
+  type: ASME
+  primary: true
+- content: M0859P
+  type: ASME-PRODUCT
+date:
+- type: published
+  at: '1999'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: American Society of Mechanical Engineers
+    abbreviation:
+      content: ASME
+    identifier:
+    - type: uri
+      content: https://www.asme.org/
+edition:
+  content: '1999'
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+ext:
+  doctype:
+    content: standard
+  flavor: asme

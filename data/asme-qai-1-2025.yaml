@@ -1,0 +1,58 @@
+---
+id: ASMEQAI12025
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Qualifications for Authorized Inspection
+  type: title-main
+- language: en
+  script: Latn
+  content: Qualifications for Authorized Inspection
+  type: main
+source:
+- type: src
+  content: https://www.asme.org/codes-standards/find-codes-standards/qualifications-for-authorized-inspection?productKey=J95025
+- type: product_id
+  content: J95025
+docidentifier:
+- content: ASME QAI-1-2025
+  type: ASME
+  primary: true
+- content: J95025
+  type: ASME-PRODUCT
+date:
+- type: published
+  at: '2025'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: American Society of Mechanical Engineers
+    abbreviation:
+      content: ASME
+    identifier:
+    - type: uri
+      content: https://www.asme.org/
+edition:
+  content: '2025'
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+relation:
+- type: successorOf
+  bibitem:
+    formattedref:
+      content: ASME QAI-1-2023
+ext:
+  doctype:
+    content: standard
+  flavor: asme

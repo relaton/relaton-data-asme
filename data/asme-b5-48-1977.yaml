@@ -1,0 +1,53 @@
+---
+id: ASMEB5481977
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Ball Screws with Errata
+  type: title-main
+- language: en
+  script: Latn
+  content: Ball Screws with Errata
+  type: main
+source:
+- type: src
+  content: https://www.asme.org/codes-standards/find-codes-standards/b5-48-ball-screws-errata?productKey=M0008P
+- type: product_id
+  content: M0008P
+docidentifier:
+- content: ASME B5.48-1977
+  type: ASME
+  primary: true
+- content: M0008P
+  type: ASME-PRODUCT
+date:
+- type: published
+  at: '1977'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: American Society of Mechanical Engineers
+    abbreviation:
+      content: ASME
+    identifier:
+    - type: uri
+      content: https://www.asme.org/
+edition:
+  content: '1977'
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+ext:
+  doctype:
+    content: standard
+  flavor: asme

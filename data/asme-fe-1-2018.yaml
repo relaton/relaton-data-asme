@@ -1,0 +1,55 @@
+---
+id: ASMEFE12018
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Rules for Construction of Fusion Energy Devices [Draft Standard for Trial
+    Use]
+  type: title-main
+- language: en
+  script: Latn
+  content: Rules for Construction of Fusion Energy Devices [Draft Standard for Trial
+    Use]
+  type: main
+source:
+- type: src
+  content: https://www.asme.org/codes-standards/find-codes-standards/fe-1-rules-construction-fusion-energy-devices-draft-standard-trial-use?productKey=A2961Q
+- type: product_id
+  content: A2961Q
+docidentifier:
+- content: ASME FE.1-2018
+  type: ASME
+  primary: true
+- content: A2961Q
+  type: ASME-PRODUCT
+date:
+- type: published
+  at: '2018'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: American Society of Mechanical Engineers
+    abbreviation:
+      content: ASME
+    identifier:
+    - type: uri
+      content: https://www.asme.org/
+edition:
+  content: '2018'
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+ext:
+  doctype:
+    content: standard
+  flavor: asme

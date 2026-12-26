@@ -1,0 +1,53 @@
+---
+id: ASMESI11982
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: ASME Orientation and Guide for Use of SI (Metric) Units Ninth Edition
+  type: title-main
+- language: en
+  script: Latn
+  content: ASME Orientation and Guide for Use of SI (Metric) Units Ninth Edition
+  type: main
+source:
+- type: src
+  content: https://www.asme.org/codes-standards/find-codes-standards/asme-orientation-and-guide-for-use-of-si-(metric)-units-ninth-edition?productKey=E0005P
+- type: product_id
+  content: E0005P
+docidentifier:
+- content: ASME SI-1-1982
+  type: ASME
+  primary: true
+- content: E0005P
+  type: ASME-PRODUCT
+date:
+- type: published
+  at: '1982'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: American Society of Mechanical Engineers
+    abbreviation:
+      content: ASME
+    identifier:
+    - type: uri
+      content: https://www.asme.org/
+edition:
+  content: '1982'
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+ext:
+  doctype:
+    content: standard
+  flavor: asme

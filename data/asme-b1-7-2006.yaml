@@ -1,0 +1,53 @@
+---
+id: ASMEB172006
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Screw Threads Nomenclature Definitions and Letter Sysbols
+  type: title-main
+- language: en
+  script: Latn
+  content: Screw Threads Nomenclature Definitions and Letter Sysbols
+  type: main
+source:
+- type: src
+  content: https://www.asme.org/codes-standards/find-codes-standards/b1-7-screw-threads-nomenclature-definitions-letter-symbols?productKey=L0110Q
+- type: product_id
+  content: L0110Q
+docidentifier:
+- content: ASME B1.7-2006
+  type: ASME
+  primary: true
+- content: L0110Q
+  type: ASME-PRODUCT
+date:
+- type: published
+  at: '2006'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: American Society of Mechanical Engineers
+    abbreviation:
+      content: ASME
+    identifier:
+    - type: uri
+      content: https://www.asme.org/
+edition:
+  content: '2006'
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+ext:
+  doctype:
+    content: standard
+  flavor: asme

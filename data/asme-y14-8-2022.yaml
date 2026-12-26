@@ -1,0 +1,53 @@
+---
+id: ASMEY1482022
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Castings Forgings and Molded Parts
+  type: title-main
+- language: en
+  script: Latn
+  content: Castings Forgings and Molded Parts
+  type: main
+source:
+- type: src
+  content: https://www.asme.org/codes-standards/find-codes-standards/y14-8-castings-forgings-molded-parts?productKey=N12022
+- type: product_id
+  content: N12022
+docidentifier:
+- content: ASME Y14.8-2022
+  type: ASME
+  primary: true
+- content: N12022
+  type: ASME-PRODUCT
+date:
+- type: published
+  at: '2022'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: American Society of Mechanical Engineers
+    abbreviation:
+      content: ASME
+    identifier:
+    - type: uri
+      content: https://www.asme.org/
+edition:
+  content: '2022'
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+ext:
+  doctype:
+    content: standard
+  flavor: asme

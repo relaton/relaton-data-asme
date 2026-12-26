@@ -1,0 +1,53 @@
+---
+id: ASMEPTC1252000
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Single Phase Heat Exchangers
+  type: title-main
+- language: en
+  script: Latn
+  content: Single Phase Heat Exchangers
+  type: main
+source:
+- type: src
+  content: https://www.asme.org/codes-standards/find-codes-standards/single-phase-heat-exchangers?productKey=C0650Q
+- type: product_id
+  content: C0650Q
+docidentifier:
+- content: ASME PTC12.5-2000
+  type: ASME
+  primary: true
+- content: C0650Q
+  type: ASME-PRODUCT
+date:
+- type: published
+  at: '2000'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: American Society of Mechanical Engineers
+    abbreviation:
+      content: ASME
+    identifier:
+    - type: uri
+      content: https://www.asme.org/
+edition:
+  content: '2000'
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+ext:
+  doctype:
+    content: standard
+  flavor: asme

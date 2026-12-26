@@ -1,0 +1,53 @@
+---
+id: ASMEB18281999
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Clearance Holes for Bolts Screws and Studs
+  type: title-main
+- language: en
+  script: Latn
+  content: Clearance Holes for Bolts Screws and Studs
+  type: main
+source:
+- type: src
+  content: https://www.asme.org/codes-standards/find-codes-standards/b18-2-8-clearance-holes-bolts-screws-studs?productKey=M1779P
+- type: product_id
+  content: M1779P
+docidentifier:
+- content: ASME B18.2.8-1999
+  type: ASME
+  primary: true
+- content: M1779P
+  type: ASME-PRODUCT
+date:
+- type: published
+  at: '1999'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: American Society of Mechanical Engineers
+    abbreviation:
+      content: ASME
+    identifier:
+    - type: uri
+      content: https://www.asme.org/
+edition:
+  content: '1999'
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+ext:
+  doctype:
+    content: standard
+  flavor: asme

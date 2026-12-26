@@ -1,0 +1,53 @@
+---
+id: ASMEB891132013
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Micrometers
+  type: title-main
+- language: en
+  script: Latn
+  content: Micrometers
+  type: main
+source:
+- type: src
+  content: https://www.asme.org/codes-standards/find-codes-standards/micrometers?productKey=L07813
+- type: product_id
+  content: L07813
+docidentifier:
+- content: ASME B89.1.13-2013
+  type: ASME
+  primary: true
+- content: L07813
+  type: ASME-PRODUCT
+date:
+- type: published
+  at: '2013'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: American Society of Mechanical Engineers
+    abbreviation:
+      content: ASME
+    identifier:
+    - type: uri
+      content: https://www.asme.org/
+edition:
+  content: '2013'
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+ext:
+  doctype:
+    content: standard
+  flavor: asme

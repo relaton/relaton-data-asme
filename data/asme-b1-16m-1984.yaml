@@ -1,0 +1,53 @@
+---
+id: ASMEB116M1984
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Gages and Gaging for Metric M Screw Threads
+  type: title-main
+- language: en
+  script: Latn
+  content: Gages and Gaging for Metric M Screw Threads
+  type: main
+source:
+- type: src
+  content: https://www.asme.org/codes-standards/find-codes-standards/b1-16m-gages-gaging-metric-m-screw-threads?productKey=N0002R
+- type: product_id
+  content: N0002R
+docidentifier:
+- content: ASME B1.16M-1984
+  type: ASME
+  primary: true
+- content: N0002R
+  type: ASME-PRODUCT
+date:
+- type: published
+  at: '1984'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: American Society of Mechanical Engineers
+    abbreviation:
+      content: ASME
+    identifier:
+    - type: uri
+      content: https://www.asme.org/
+edition:
+  content: '1984'
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+ext:
+  doctype:
+    content: standard
+  flavor: asme

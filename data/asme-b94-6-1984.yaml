@@ -1,0 +1,53 @@
+---
+id: ASMEB9461984
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Knurling
+  type: title-main
+- language: en
+  script: Latn
+  content: Knurling
+  type: main
+source:
+- type: src
+  content: https://www.asme.org/codes-standards/find-codes-standards/b94-6-knurling?productKey=K0002Q
+- type: product_id
+  content: K0002Q
+docidentifier:
+- content: ASME B94.6-1984
+  type: ASME
+  primary: true
+- content: K0002Q
+  type: ASME-PRODUCT
+date:
+- type: published
+  at: '1984'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: American Society of Mechanical Engineers
+    abbreviation:
+      content: ASME
+    identifier:
+    - type: uri
+      content: https://www.asme.org/
+edition:
+  content: '1984'
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+ext:
+  doctype:
+    content: standard
+  flavor: asme

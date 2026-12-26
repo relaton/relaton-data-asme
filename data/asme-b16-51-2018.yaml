@@ -1,0 +1,62 @@
+---
+id: ASMEB16512018
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Copper and Copper Alloy Press Connect Pressure Fittings
+  type: title-main
+- language: en
+  script: Latn
+  content: Copper and Copper Alloy Press Connect Pressure Fittings
+  type: main
+source:
+- type: src
+  content: https://www.asme.org/codes-standards/find-codes-standards/b16-51-copper-copper-alloy-press-connect-pressure-fittings?productKey=J1842Q
+- type: product_id
+  content: J1842Q
+docidentifier:
+- content: ASME B16.51-2018
+  type: ASME
+  primary: true
+- content: J1842Q
+  type: ASME-PRODUCT
+date:
+- type: published
+  at: '2018'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: American Society of Mechanical Engineers
+    abbreviation:
+      content: ASME
+    identifier:
+    - type: uri
+      content: https://www.asme.org/
+edition:
+  content: '2018'
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+relation:
+- type: hasSuccessor
+  bibitem:
+    formattedref:
+      content: ASME B16.51-2021
+- type: successorOf
+  bibitem:
+    formattedref:
+      content: ASME B16.51-2013
+ext:
+  doctype:
+    content: standard
+  flavor: asme

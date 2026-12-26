@@ -1,0 +1,55 @@
+---
+id: ASMEVVUQ5012025
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: VVUQ 50.1 Guide to a Model Life Cycle Approach That Incorporates Verification
+    Validation and Uncertainty Quantification
+  type: title-main
+- language: en
+  script: Latn
+  content: VVUQ 50.1 Guide to a Model Life Cycle Approach That Incorporates Verification
+    Validation and Uncertainty Quantification
+  type: main
+source:
+- type: src
+  content: https://www.asme.org/codes-standards/find-codes-standards/vvuq501-vvuq-50-1-guide-to-a-model-life-cycle-approach-that-incorporates-verification-validation-and-uncertainty-quantification?productKey=C0972Q
+- type: product_id
+  content: C0972Q
+docidentifier:
+- content: ASME VVUQ50.1-2025
+  type: ASME
+  primary: true
+- content: C0972Q
+  type: ASME-PRODUCT
+date:
+- type: published
+  at: '2025'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: American Society of Mechanical Engineers
+    abbreviation:
+      content: ASME
+    identifier:
+    - type: uri
+      content: https://www.asme.org/
+edition:
+  content: '2025'
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+ext:
+  doctype:
+    content: standard
+  flavor: asme

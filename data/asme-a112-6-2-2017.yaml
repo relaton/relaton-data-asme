@@ -1,0 +1,53 @@
+---
+id: ASMEA112622017
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Framing Affixed Supports (Carriers) for Off the Floor Plumbing Fixtures
+  type: title-main
+- language: en
+  script: Latn
+  content: Framing Affixed Supports (Carriers) for Off the Floor Plumbing Fixtures
+  type: main
+source:
+- type: src
+  content: https://www.asme.org/codes-standards/find-codes-standards/a112-6-2-framing-affixed-supports-off-floor-plumbing-fixtures?productKey=J1491Q
+- type: product_id
+  content: J1491Q
+docidentifier:
+- content: ASME A112.6.2-2017
+  type: ASME
+  primary: true
+- content: J1491Q
+  type: ASME-PRODUCT
+date:
+- type: published
+  at: '2017'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: American Society of Mechanical Engineers
+    abbreviation:
+      content: ASME
+    identifier:
+    - type: uri
+      content: https://www.asme.org/
+edition:
+  content: '2017'
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+ext:
+  doctype:
+    content: standard
+  flavor: asme

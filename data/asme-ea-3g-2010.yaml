@@ -1,0 +1,53 @@
+---
+id: ASMEEA3G2010
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Guidance for ASME EA 3 Energy Assessment for Steam Systems
+  type: title-main
+- language: en
+  script: Latn
+  content: Guidance for ASME EA 3 Energy Assessment for Steam Systems
+  type: main
+source:
+- type: src
+  content: https://www.asme.org/codes-standards/find-codes-standards/guidance-for-asme-ea-3-energy-assessment-for-steam-systems?productKey=E1431Q
+- type: product_id
+  content: E1431Q
+docidentifier:
+- content: ASME EA-3G-2010
+  type: ASME
+  primary: true
+- content: E1431Q
+  type: ASME-PRODUCT
+date:
+- type: published
+  at: '2010'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: American Society of Mechanical Engineers
+    abbreviation:
+      content: ASME
+    identifier:
+    - type: uri
+      content: https://www.asme.org/
+edition:
+  content: '2010'
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+ext:
+  doctype:
+    content: standard
+  flavor: asme

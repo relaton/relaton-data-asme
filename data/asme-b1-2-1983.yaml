@@ -1,0 +1,58 @@
+---
+id: ASMEB121983
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Gages and Gaging for Unified Inch Screw Threads
+  type: title-main
+- language: en
+  script: Latn
+  content: Gages and Gaging for Unified Inch Screw Threads
+  type: main
+source:
+- type: src
+  content: https://www.asme.org/codes-standards/find-codes-standards/b1-2-gages-gaging-unified-inch-screw-threads?productKey=N0052Q
+- type: product_id
+  content: N0052Q
+docidentifier:
+- content: ASME B1.2-1983
+  type: ASME
+  primary: true
+- content: N0052Q
+  type: ASME-PRODUCT
+date:
+- type: published
+  at: '1983'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: American Society of Mechanical Engineers
+    abbreviation:
+      content: ASME
+    identifier:
+    - type: uri
+      content: https://www.asme.org/
+edition:
+  content: '1983'
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+relation:
+- type: hasSuccessor
+  bibitem:
+    formattedref:
+      content: ASME B1.2-2025
+ext:
+  doctype:
+    content: standard
+  flavor: asme

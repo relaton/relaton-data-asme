@@ -1,0 +1,55 @@
+---
+id: ASMESTPPT0702014
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Design Guidelines for the Effects of Creep Fatigue & Creep Fatigue Interaction
+    with Design By Analysis and Nondestructive Inspection Acceptance Criteria
+  type: title-main
+- language: en
+  script: Latn
+  content: Design Guidelines for the Effects of Creep Fatigue & Creep Fatigue Interaction
+    with Design By Analysis and Nondestructive Inspection Acceptance Criteria
+  type: main
+source:
+- type: src
+  content: https://www.asme.org/codes-standards/find-codes-standards/design-guidelines-for-the-effects-of-creep-fatigue-creep-fatigue-interaction-with-design-by-analysis-and-nondestructive-inspection-acceptance-criteria?productKey=A2591Q
+- type: product_id
+  content: A2591Q
+docidentifier:
+- content: ASME STP-PT-070-2014
+  type: ASME
+  primary: true
+- content: A2591Q
+  type: ASME-PRODUCT
+date:
+- type: published
+  at: '2014'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: American Society of Mechanical Engineers
+    abbreviation:
+      content: ASME
+    identifier:
+    - type: uri
+      content: https://www.asme.org/
+edition:
+  content: '2014'
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+ext:
+  doctype:
+    content: standard
+  flavor: asme

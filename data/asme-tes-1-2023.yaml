@@ -1,0 +1,58 @@
+---
+id: ASMETES12023
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Safety Standard for Thermal Energy Storage Systems Molten Salt
+  type: title-main
+- language: en
+  script: Latn
+  content: Safety Standard for Thermal Energy Storage Systems Molten Salt
+  type: main
+source:
+- type: src
+  content: https://www.asme.org/codes-standards/find-codes-standards/safety-standard-for-thermal-energy-storage-systems-molten-salt?productKey=J1962T
+- type: product_id
+  content: J1962T
+docidentifier:
+- content: ASME TES-1-2023
+  type: ASME
+  primary: true
+- content: J1962T
+  type: ASME-PRODUCT
+date:
+- type: published
+  at: '2023'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: American Society of Mechanical Engineers
+    abbreviation:
+      content: ASME
+    identifier:
+    - type: uri
+      content: https://www.asme.org/
+edition:
+  content: '2023'
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+relation:
+- type: successorOf
+  bibitem:
+    formattedref:
+      content: ASME TES-1-2020
+ext:
+  doctype:
+    content: standard
+  flavor: asme

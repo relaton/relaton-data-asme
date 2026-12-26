@@ -1,0 +1,55 @@
+---
+id: ASMEMFC72016
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Measurement of Gas Flow by Means of Critical Flow Venturis and Critical
+    Flow Nozzles
+  type: title-main
+- language: en
+  script: Latn
+  content: Measurement of Gas Flow by Means of Critical Flow Venturis and Critical
+    Flow Nozzles
+  type: main
+source:
+- type: src
+  content: https://www.asme.org/codes-standards/find-codes-standards/measurement-of-gas-flow-by-means-of-critical-flow-venturis-and-critical-flow-nozzles?productKey=K1191Q
+- type: product_id
+  content: K1191Q
+docidentifier:
+- content: ASME MFC-7-2016
+  type: ASME
+  primary: true
+- content: K1191Q
+  type: ASME-PRODUCT
+date:
+- type: published
+  at: '2016'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: American Society of Mechanical Engineers
+    abbreviation:
+      content: ASME
+    identifier:
+    - type: uri
+      content: https://www.asme.org/
+edition:
+  content: '2016'
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+ext:
+  doctype:
+    content: standard
+  flavor: asme

@@ -1,0 +1,53 @@
+---
+id: ASMEMUS12024
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Use of Unmanned Aircraft Systems (UAS) for Inspections
+  type: title-main
+- language: en
+  script: Latn
+  content: Use of Unmanned Aircraft Systems (UAS) for Inspections
+  type: main
+source:
+- type: src
+  content: https://www.asme.org/codes-standards/find-codes-standards/mus-1-use-of-unmanned-aircraft-systems-(uas)-for-inspections?productKey=J1992Q
+- type: product_id
+  content: J1992Q
+docidentifier:
+- content: ASME MUS-1-2024
+  type: ASME
+  primary: true
+- content: J1992Q
+  type: ASME-PRODUCT
+date:
+- type: published
+  at: '2024'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: American Society of Mechanical Engineers
+    abbreviation:
+      content: ASME
+    identifier:
+    - type: uri
+      content: https://www.asme.org/
+edition:
+  content: '2024'
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+ext:
+  doctype:
+    content: standard
+  flavor: asme

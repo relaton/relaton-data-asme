@@ -1,0 +1,53 @@
+---
+id: ASMEB113M2005
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Metric Screw Threads M Profile
+  type: title-main
+- language: en
+  script: Latn
+  content: Metric Screw Threads M Profile
+  type: main
+source:
+- type: src
+  content: https://www.asme.org/codes-standards/find-codes-standards/b1-13m-metric-screw-threads-m-profile?productKey=N0460T
+- type: product_id
+  content: N0460T
+docidentifier:
+- content: ASME B1.13M-2005
+  type: ASME
+  primary: true
+- content: N0460T
+  type: ASME-PRODUCT
+date:
+- type: published
+  at: '2005'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: American Society of Mechanical Engineers
+    abbreviation:
+      content: ASME
+    identifier:
+    - type: uri
+      content: https://www.asme.org/
+edition:
+  content: '2005'
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+ext:
+  doctype:
+    content: standard
+  flavor: asme

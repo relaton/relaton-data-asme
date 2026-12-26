@@ -1,0 +1,55 @@
+---
+id: ASMEB8942112020
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Environmental Effects on Coordinate Measuring Machine Measurements [Technical
+    Report]
+  type: title-main
+- language: en
+  script: Latn
+  content: Environmental Effects on Coordinate Measuring Machine Measurements [Technical
+    Report]
+  type: main
+source:
+- type: src
+  content: https://www.asme.org/codes-standards/find-codes-standards/environmental-effects-on-coordinate-measuring-machine-measurements-technical-report?productKey=L0932Q
+- type: product_id
+  content: L0932Q
+docidentifier:
+- content: ASME B89.4.21.1-2020
+  type: ASME
+  primary: true
+- content: L0932Q
+  type: ASME-PRODUCT
+date:
+- type: published
+  at: '2020'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: American Society of Mechanical Engineers
+    abbreviation:
+      content: ASME
+    identifier:
+    - type: uri
+      content: https://www.asme.org/
+edition:
+  content: '2020'
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+ext:
+  doctype:
+    content: standard
+  flavor: asme

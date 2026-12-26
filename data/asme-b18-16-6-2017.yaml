@@ -1,0 +1,53 @@
+---
+id: ASMEB181662017
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Prevailing Torque Locknuts (Inch Series)
+  type: title-main
+- language: en
+  script: Latn
+  content: Prevailing Torque Locknuts (Inch Series)
+  type: main
+source:
+- type: src
+  content: https://www.asme.org/codes-standards/find-codes-standards/b18-16-6-prevailing-torque-locknuts?productKey=M1941T
+- type: product_id
+  content: M1941T
+docidentifier:
+- content: ASME B18.16.6-2017
+  type: ASME
+  primary: true
+- content: M1941T
+  type: ASME-PRODUCT
+date:
+- type: published
+  at: '2017'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: American Society of Mechanical Engineers
+    abbreviation:
+      content: ASME
+    identifier:
+    - type: uri
+      content: https://www.asme.org/
+edition:
+  content: '2017'
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+ext:
+  doctype:
+    content: standard
+  flavor: asme

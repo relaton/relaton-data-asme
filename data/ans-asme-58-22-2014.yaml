@@ -1,0 +1,55 @@
+---
+id: ANSASME58222014
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Requirements for Low Power and Shutdown Probabilistic Risk Assessment [Standard
+    for Trial Use]
+  type: title-main
+- language: en
+  script: Latn
+  content: Requirements for Low Power and Shutdown Probabilistic Risk Assessment [Standard
+    for Trial Use]
+  type: main
+source:
+- type: src
+  content: https://www.asme.org/codes-standards/find-codes-standards/58-22-requirements-low-power-shutdown-probabilistic-risk-assessment-standard-trial-use?productKey=A2871Q
+- type: product_id
+  content: A2871Q
+docidentifier:
+- content: ANS/ASME-58.22-2014
+  type: ASME
+  primary: true
+- content: A2871Q
+  type: ASME-PRODUCT
+date:
+- type: published
+  at: '2014'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: American Society of Mechanical Engineers
+    abbreviation:
+      content: ASME
+    identifier:
+    - type: uri
+      content: https://www.asme.org/
+edition:
+  content: '2014'
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+ext:
+  doctype:
+    content: standard
+  flavor: asme

@@ -1,0 +1,58 @@
+---
+id: ASMEB16482015
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Line Blanks
+  type: title-main
+- language: en
+  script: Latn
+  content: Line Blanks
+  type: main
+source:
+- type: src
+  content: https://www.asme.org/codes-standards/find-codes-standards/b16-48-line-blanks?productKey=J1442T
+- type: product_id
+  content: J1442T
+docidentifier:
+- content: ASME B16.48-2015
+  type: ASME
+  primary: true
+- content: J1442T
+  type: ASME-PRODUCT
+date:
+- type: published
+  at: '2015'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: American Society of Mechanical Engineers
+    abbreviation:
+      content: ASME
+    identifier:
+    - type: uri
+      content: https://www.asme.org/
+edition:
+  content: '2015'
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+relation:
+- type: hasSuccessor
+  bibitem:
+    formattedref:
+      content: ASME B16.48-2020
+ext:
+  doctype:
+    content: standard
+  flavor: asme

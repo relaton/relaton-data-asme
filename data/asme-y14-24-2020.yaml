@@ -1,0 +1,53 @@
+---
+id: ASMEY14242020
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Types and Applications of Engineering Drawings
+  type: title-main
+- language: en
+  script: Latn
+  content: Types and Applications of Engineering Drawings
+  type: main
+source:
+- type: src
+  content: https://www.asme.org/codes-standards/find-codes-standards/y14-24-types-applications-engineering-drawings?productKey=N12220
+- type: product_id
+  content: N12220
+docidentifier:
+- content: ASME Y14.24-2020
+  type: ASME
+  primary: true
+- content: N12220
+  type: ASME-PRODUCT
+date:
+- type: published
+  at: '2020'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: American Society of Mechanical Engineers
+    abbreviation:
+      content: ASME
+    identifier:
+    - type: uri
+      content: https://www.asme.org/
+edition:
+  content: '2020'
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+ext:
+  doctype:
+    content: standard
+  flavor: asme

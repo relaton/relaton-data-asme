@@ -1,0 +1,58 @@
+---
+id: ASMEB3072026
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Winches
+  type: title-main
+- language: en
+  script: Latn
+  content: Winches
+  type: main
+source:
+- type: src
+  content: https://www.asme.org/codes-standards/find-codes-standards/b30-7-winches?productKey=J09026
+- type: product_id
+  content: J09026
+docidentifier:
+- content: ASME B30.7-2026
+  type: ASME
+  primary: true
+- content: J09026
+  type: ASME-PRODUCT
+date:
+- type: published
+  at: '2026'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: American Society of Mechanical Engineers
+    abbreviation:
+      content: ASME
+    identifier:
+    - type: uri
+      content: https://www.asme.org/
+edition:
+  content: '2026'
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+relation:
+- type: successorOf
+  bibitem:
+    formattedref:
+      content: ASME B30.7-2021
+ext:
+  doctype:
+    content: standard
+  flavor: asme

@@ -1,0 +1,53 @@
+---
+id: ASMEB183132014
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Threaded Rods (Inch Series)
+  type: title-main
+- language: en
+  script: Latn
+  content: Threaded Rods (Inch Series)
+  type: main
+source:
+- type: src
+  content: https://www.asme.org/codes-standards/find-codes-standards/b18-31-3-threaded-rods?productKey=M1991Q
+- type: product_id
+  content: M1991Q
+docidentifier:
+- content: ASME B18.31.3-2014
+  type: ASME
+  primary: true
+- content: M1991Q
+  type: ASME-PRODUCT
+date:
+- type: published
+  at: '2014'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: American Society of Mechanical Engineers
+    abbreviation:
+      content: ASME
+    identifier:
+    - type: uri
+      content: https://www.asme.org/
+edition:
+  content: '2014'
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+ext:
+  doctype:
+    content: standard
+  flavor: asme

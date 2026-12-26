@@ -1,0 +1,58 @@
+---
+id: ASMEQME12025
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Qualification of Active Mechanical Equipment Used in Nuclear Facilities
+  type: title-main
+- language: en
+  script: Latn
+  content: Qualification of Active Mechanical Equipment Used in Nuclear Facilities
+  type: main
+source:
+- type: src
+  content: https://www.asme.org/codes-standards/find-codes-standards/qualification-of-active-mechanical-equipment-used-in-nuclear-facilities?productKey=A1362T
+- type: product_id
+  content: A1362T
+docidentifier:
+- content: ASME QME-1-2025
+  type: ASME
+  primary: true
+- content: A1362T
+  type: ASME-PRODUCT
+date:
+- type: published
+  at: '2025'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: American Society of Mechanical Engineers
+    abbreviation:
+      content: ASME
+    identifier:
+    - type: uri
+      content: https://www.asme.org/
+edition:
+  content: '2025'
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+relation:
+- type: successorOf
+  bibitem:
+    formattedref:
+      content: ASME QME-1-2023
+ext:
+  doctype:
+    content: standard
+  flavor: asme

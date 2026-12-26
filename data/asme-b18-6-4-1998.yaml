@@ -1,0 +1,55 @@
+---
+id: ASMEB18641998
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Thread Forming and Thread Cutting Tapping Screws and Metallic Drive Screws
+    Inch Series
+  type: title-main
+- language: en
+  script: Latn
+  content: Thread Forming and Thread Cutting Tapping Screws and Metallic Drive Screws
+    Inch Series
+  type: main
+source:
+- type: src
+  content: https://www.asme.org/codes-standards/find-codes-standards/b18-6-4-thread-forming-thread-cutting-tapping-screws-metallic-drive-screws-inch-series?productKey=N02198
+- type: product_id
+  content: N02198
+docidentifier:
+- content: ASME B18.6.4-1998
+  type: ASME
+  primary: true
+- content: N02198
+  type: ASME-PRODUCT
+date:
+- type: published
+  at: '1998'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: American Society of Mechanical Engineers
+    abbreviation:
+      content: ASME
+    identifier:
+    - type: uri
+      content: https://www.asme.org/
+edition:
+  content: '1998'
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+ext:
+  doctype:
+    content: standard
+  flavor: asme

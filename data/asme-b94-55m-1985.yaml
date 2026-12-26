@@ -1,0 +1,53 @@
+---
+id: ASMEB9455M1985
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Tool Life Testing with Single Point Turning Tools
+  type: title-main
+- language: en
+  script: Latn
+  content: Tool Life Testing with Single Point Turning Tools
+  type: main
+source:
+- type: src
+  content: https://www.asme.org/codes-standards/find-codes-standards/b94-55m-tool-life-testing-single-point-turning-tools?productKey=M0013U
+- type: product_id
+  content: M0013U
+docidentifier:
+- content: ASME B94.55M-1985
+  type: ASME
+  primary: true
+- content: M0013U
+  type: ASME-PRODUCT
+date:
+- type: published
+  at: '1985'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: American Society of Mechanical Engineers
+    abbreviation:
+      content: ASME
+    identifier:
+    - type: uri
+      content: https://www.asme.org/
+edition:
+  content: '1985'
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+ext:
+  doctype:
+    content: standard
+  flavor: asme

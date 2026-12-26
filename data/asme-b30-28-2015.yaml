@@ -1,0 +1,58 @@
+---
+id: ASMEB30282015
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Balance Lifting Units
+  type: title-main
+- language: en
+  script: Latn
+  content: Balance Lifting Units
+  type: main
+source:
+- type: src
+  content: https://www.asme.org/codes-standards/find-codes-standards/b30-28-balance-lifting-units?productKey=J18215
+- type: product_id
+  content: J18215
+docidentifier:
+- content: ASME B30.28-2015
+  type: ASME
+  primary: true
+- content: J18215
+  type: ASME-PRODUCT
+date:
+- type: published
+  at: '2015'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: American Society of Mechanical Engineers
+    abbreviation:
+      content: ASME
+    identifier:
+    - type: uri
+      content: https://www.asme.org/
+edition:
+  content: '2015'
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+relation:
+- type: successorOf
+  bibitem:
+    formattedref:
+      content: ASME B30.28-2010
+ext:
+  doctype:
+    content: standard
+  flavor: asme

@@ -1,0 +1,62 @@
+---
+id: ASMENM12020
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Thermoplastic Piping Systems
+  type: title-main
+- language: en
+  script: Latn
+  content: Thermoplastic Piping Systems
+  type: main
+source:
+- type: src
+  content: https://www.asme.org/codes-standards/find-codes-standards/nm-1-thermoplastic-piping-systems?productKey=A2902T
+- type: product_id
+  content: A2902T
+docidentifier:
+- content: ASME NM.1-2020
+  type: ASME
+  primary: true
+- content: A2902T
+  type: ASME-PRODUCT
+date:
+- type: published
+  at: '2020'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: American Society of Mechanical Engineers
+    abbreviation:
+      content: ASME
+    identifier:
+    - type: uri
+      content: https://www.asme.org/
+edition:
+  content: '2020'
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+relation:
+- type: hasSuccessor
+  bibitem:
+    formattedref:
+      content: ASME NM.1-2022
+- type: successorOf
+  bibitem:
+    formattedref:
+      content: ASME NM.1-2018
+ext:
+  doctype:
+    content: standard
+  flavor: asme

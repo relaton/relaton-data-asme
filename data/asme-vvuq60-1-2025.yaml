@@ -1,0 +1,55 @@
+---
+id: ASMEVVUQ6012025
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: VVUQ 60.1 Considerations and Questionnaire for Selecting Computational
+    Physics Simulation Software An ASME Guideline
+  type: title-main
+- language: en
+  script: Latn
+  content: VVUQ 60.1 Considerations and Questionnaire for Selecting Computational
+    Physics Simulation Software An ASME Guideline
+  type: main
+source:
+- type: src
+  content: https://www.asme.org/codes-standards/find-codes-standards/vvuq601-vvuq-60-1-considerations-and-questionnaire-for-selecting-computational-physics-simulation-software-an-asme-guideline?productKey=C0952Q
+- type: product_id
+  content: C0952Q
+docidentifier:
+- content: ASME VVUQ60.1-2025
+  type: ASME
+  primary: true
+- content: C0952Q
+  type: ASME-PRODUCT
+date:
+- type: published
+  at: '2025'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: American Society of Mechanical Engineers
+    abbreviation:
+      content: ASME
+    identifier:
+    - type: uri
+      content: https://www.asme.org/
+edition:
+  content: '2025'
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+ext:
+  doctype:
+    content: standard
+  flavor: asme

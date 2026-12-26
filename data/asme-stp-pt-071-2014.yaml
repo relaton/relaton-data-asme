@@ -1,0 +1,55 @@
+---
+id: ASMESTPPT0712014
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Stress Intensity Factor Solutions for Internal Cracks in Thick Walled Cylinder
+    Vessels
+  type: title-main
+- language: en
+  script: Latn
+  content: Stress Intensity Factor Solutions for Internal Cracks in Thick Walled Cylinder
+    Vessels
+  type: main
+source:
+- type: src
+  content: https://www.asme.org/codes-standards/find-codes-standards/stress-intensity-factor-solutions-for-internal-cracks-in-thick-walled-cylinder-vessels?productKey=A2611Q
+- type: product_id
+  content: A2611Q
+docidentifier:
+- content: ASME STP-PT-071-2014
+  type: ASME
+  primary: true
+- content: A2611Q
+  type: ASME-PRODUCT
+date:
+- type: published
+  at: '2014'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: American Society of Mechanical Engineers
+    abbreviation:
+      content: ASME
+    identifier:
+    - type: uri
+      content: https://www.asme.org/
+edition:
+  content: '2014'
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+ext:
+  doctype:
+    content: standard
+  flavor: asme

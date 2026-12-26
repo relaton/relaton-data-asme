@@ -1,0 +1,55 @@
+---
+id: ASMEB292002001
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Welded Steel Type Mill Chains Welded Steel Type Drag Chains Attachments
+    and Sprocket Teeth
+  type: title-main
+- language: en
+  script: Latn
+  content: Welded Steel Type Mill Chains Welded Steel Type Drag Chains Attachments
+    and Sprocket Teeth
+  type: main
+source:
+- type: src
+  content: https://www.asme.org/codes-standards/find-codes-standards/b29-200-welded-steel-type-mill-chains-welded-steel-type-drag-chains-attachments-srpocket-teeth?productKey=K1490Q
+- type: product_id
+  content: K1490Q
+docidentifier:
+- content: ASME B29.200-2001
+  type: ASME
+  primary: true
+- content: K1490Q
+  type: ASME-PRODUCT
+date:
+- type: published
+  at: '2001'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: American Society of Mechanical Engineers
+    abbreviation:
+      content: ASME
+    identifier:
+    - type: uri
+      content: https://www.asme.org/
+edition:
+  content: '2001'
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+ext:
+  doctype:
+    content: standard
+  flavor: asme

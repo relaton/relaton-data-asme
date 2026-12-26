@@ -1,0 +1,53 @@
+---
+id: ASMEA1742015
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Guide for Emergency Personnel
+  type: title-main
+- language: en
+  script: Latn
+  content: Guide for Emergency Personnel
+  type: main
+source:
+- type: src
+  content: https://www.asme.org/codes-standards/find-codes-standards/a17-4-guide-emergency-personnel?productKey=A12515
+- type: product_id
+  content: A12515
+docidentifier:
+- content: ASME A17.4-2015
+  type: ASME
+  primary: true
+- content: A12515
+  type: ASME-PRODUCT
+date:
+- type: published
+  at: '2015'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: American Society of Mechanical Engineers
+    abbreviation:
+      content: ASME
+    identifier:
+    - type: uri
+      content: https://www.asme.org/
+edition:
+  content: '2015'
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+ext:
+  doctype:
+    content: standard
+  flavor: asme

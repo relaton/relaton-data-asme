@@ -1,0 +1,53 @@
+---
+id: ASMESTPPT0542012
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Concentrated Solar Power (CSP) Codes and Standards Gap Analysis
+  type: title-main
+- language: en
+  script: Latn
+  content: Concentrated Solar Power (CSP) Codes and Standards Gap Analysis
+  type: main
+source:
+- type: src
+  content: https://www.asme.org/codes-standards/find-codes-standards/concentrated-solar-power-(csp)-codes-and-standards-gap-analysis?productKey=A2331Q
+- type: product_id
+  content: A2331Q
+docidentifier:
+- content: ASME STP-PT-054-2012
+  type: ASME
+  primary: true
+- content: A2331Q
+  type: ASME-PRODUCT
+date:
+- type: published
+  at: '2012'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: American Society of Mechanical Engineers
+    abbreviation:
+      content: ASME
+    identifier:
+    - type: uri
+      content: https://www.asme.org/
+edition:
+  content: '2012'
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+ext:
+  doctype:
+    content: standard
+  flavor: asme

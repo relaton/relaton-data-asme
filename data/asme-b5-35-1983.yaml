@@ -1,0 +1,55 @@
+---
+id: ASMEB5351983
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Machine Mounting Specifications for Abrasive Discs and Plate Mounted Wheels
+    with Errata
+  type: title-main
+- language: en
+  script: Latn
+  content: Machine Mounting Specifications for Abrasive Discs and Plate Mounted Wheels
+    with Errata
+  type: main
+source:
+- type: src
+  content: https://www.asme.org/codes-standards/find-codes-standards/b5-35-machine-mounting-specifications-abrasive-discs-plate-mounted-wheels-errata?productKey=M0003Q
+- type: product_id
+  content: M0003Q
+docidentifier:
+- content: ASME B5.35-1983
+  type: ASME
+  primary: true
+- content: M0003Q
+  type: ASME-PRODUCT
+date:
+- type: published
+  at: '1983'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: American Society of Mechanical Engineers
+    abbreviation:
+      content: ASME
+    identifier:
+    - type: uri
+      content: https://www.asme.org/
+edition:
+  content: '1983'
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+ext:
+  doctype:
+    content: standard
+  flavor: asme

@@ -1,0 +1,55 @@
+---
+id: ASMEB1816M2004
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Dimensional Requirements for Prevailing Torque TypeSteel Metric Hex Nuts
+    and Hex Flange Nuts
+  type: title-main
+- language: en
+  script: Latn
+  content: Dimensional Requirements for Prevailing Torque TypeSteel Metric Hex Nuts
+    and Hex Flange Nuts
+  type: main
+source:
+- type: src
+  content: https://www.asme.org/codes-standards/find-codes-standards/b18-16m-dimensional-requirements-prevailing-torque-type-steel-metric-hex-nuts-hex-flange-nuts?productKey=M1870Q
+- type: product_id
+  content: M1870Q
+docidentifier:
+- content: ASME B18.16M-2004
+  type: ASME
+  primary: true
+- content: M1870Q
+  type: ASME-PRODUCT
+date:
+- type: published
+  at: '2004'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: American Society of Mechanical Engineers
+    abbreviation:
+      content: ASME
+    identifier:
+    - type: uri
+      content: https://www.asme.org/
+edition:
+  content: '2004'
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+ext:
+  doctype:
+    content: standard
+  flavor: asme

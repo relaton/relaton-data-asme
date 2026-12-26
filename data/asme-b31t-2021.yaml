@@ -1,0 +1,62 @@
+---
+id: ASMEB31T2021
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Standard Toughness Requirements for Piping
+  type: title-main
+- language: en
+  script: Latn
+  content: Standard Toughness Requirements for Piping
+  type: main
+source:
+- type: src
+  content: https://www.asme.org/codes-standards/find-codes-standards/b31t-standard-toughness-requirements-piping?productKey=A2022T
+- type: product_id
+  content: A2022T
+docidentifier:
+- content: ASME B31T-2021
+  type: ASME
+  primary: true
+- content: A2022T
+  type: ASME-PRODUCT
+date:
+- type: published
+  at: '2021'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: American Society of Mechanical Engineers
+    abbreviation:
+      content: ASME
+    identifier:
+    - type: uri
+      content: https://www.asme.org/
+edition:
+  content: '2021'
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+relation:
+- type: hasSuccessor
+  bibitem:
+    formattedref:
+      content: ASME B31T-2024
+- type: successorOf
+  bibitem:
+    formattedref:
+      content: ASME B31T-2018
+ext:
+  doctype:
+    content: standard
+  flavor: asme

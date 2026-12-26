@@ -1,0 +1,53 @@
+---
+id: ASMEB5502015
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 7/24 Taper Tool to Spindle Connection for Automatic Tool Change
+  type: title-main
+- language: en
+  script: Latn
+  content: 7/24 Taper Tool to Spindle Connection for Automatic Tool Change
+  type: main
+source:
+- type: src
+  content: https://www.asme.org/codes-standards/find-codes-standards/b5-50-7-24-taper-tool-spindle-connection-automatic-tool-change?productKey=M0971Q
+- type: product_id
+  content: M0971Q
+docidentifier:
+- content: ASME B5.50-2015
+  type: ASME
+  primary: true
+- content: M0971Q
+  type: ASME-PRODUCT
+date:
+- type: published
+  at: '2015'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: American Society of Mechanical Engineers
+    abbreviation:
+      content: ASME
+    identifier:
+    - type: uri
+      content: https://www.asme.org/
+edition:
+  content: '2015'
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+ext:
+  doctype:
+    content: standard
+  flavor: asme

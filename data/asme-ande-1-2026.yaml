@@ -1,0 +1,60 @@
+---
+id: ASMEANDE12026
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: ASME Nondestructive Examination and Quality Control Central Qualification
+    and Certification Program
+  type: title-main
+- language: en
+  script: Latn
+  content: ASME Nondestructive Examination and Quality Control Central Qualification
+    and Certification Program
+  type: main
+source:
+- type: src
+  content: https://www.asme.org/codes-standards/find-codes-standards/asme-nondestructive-examination-and-quality-control-central-qualification-and-certification-program?productKey=A2652T
+- type: product_id
+  content: A2652T
+docidentifier:
+- content: ASME ANDE-1-2026
+  type: ASME
+  primary: true
+- content: A2652T
+  type: ASME-PRODUCT
+date:
+- type: published
+  at: '2026'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: American Society of Mechanical Engineers
+    abbreviation:
+      content: ASME
+    identifier:
+    - type: uri
+      content: https://www.asme.org/
+edition:
+  content: '2026'
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+relation:
+- type: successorOf
+  bibitem:
+    formattedref:
+      content: ASME ANDE-1-2020
+ext:
+  doctype:
+    content: standard
+  flavor: asme

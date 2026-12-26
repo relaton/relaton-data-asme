@@ -1,0 +1,53 @@
+---
+id: ASMEB12031976
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Dryseal Pipe Threads Inch
+  type: title-main
+- language: en
+  script: Latn
+  content: Dryseal Pipe Threads Inch
+  type: main
+source:
+- type: src
+  content: https://www.asme.org/codes-standards/find-codes-standards/b1-20-3-dryseal-pipe-threads-inch?productKey=N00076
+- type: product_id
+  content: N00076
+docidentifier:
+- content: ASME B1.20.3-1976
+  type: ASME
+  primary: true
+- content: N00076
+  type: ASME-PRODUCT
+date:
+- type: published
+  at: '1976'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: American Society of Mechanical Engineers
+    abbreviation:
+      content: ASME
+    identifier:
+    - type: uri
+      content: https://www.asme.org/
+edition:
+  content: '1976'
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+ext:
+  doctype:
+    content: standard
+  flavor: asme

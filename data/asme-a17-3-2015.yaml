@@ -1,0 +1,62 @@
+---
+id: ASMEA1732015
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Safety Code for Existing Elevators and Escalators
+  type: title-main
+- language: en
+  script: Latn
+  content: Safety Code for Existing Elevators and Escalators
+  type: main
+source:
+- type: src
+  content: https://www.asme.org/codes-standards/find-codes-standards/a17-3-safety-code-existing-elevators-escalators?productKey=A12323
+- type: product_id
+  content: A12323
+docidentifier:
+- content: ASME A17.3-2015
+  type: ASME
+  primary: true
+- content: A12323
+  type: ASME-PRODUCT
+date:
+- type: published
+  at: '2015'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: American Society of Mechanical Engineers
+    abbreviation:
+      content: ASME
+    identifier:
+    - type: uri
+      content: https://www.asme.org/
+edition:
+  content: '2015'
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+relation:
+- type: hasSuccessor
+  bibitem:
+    formattedref:
+      content: ASME A17.3-2017
+- type: successorOf
+  bibitem:
+    formattedref:
+      content: ASME A17.3-2011
+ext:
+  doctype:
+    content: standard
+  flavor: asme

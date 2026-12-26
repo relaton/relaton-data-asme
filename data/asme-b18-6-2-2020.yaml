@@ -1,0 +1,53 @@
+---
+id: ASMEB18622020
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Square Head Set Screws and Slotted Headless Set Screws (Inch Series)
+  type: title-main
+- language: en
+  script: Latn
+  content: Square Head Set Screws and Slotted Headless Set Screws (Inch Series)
+  type: main
+source:
+- type: src
+  content: https://www.asme.org/codes-standards/find-codes-standards/square-head-set-screws-and-slotted-headless-set-screws-(inch-series)?productKey=K0122Q
+- type: product_id
+  content: K0122Q
+docidentifier:
+- content: ASME B18.6.2-2020
+  type: ASME
+  primary: true
+- content: K0122Q
+  type: ASME-PRODUCT
+date:
+- type: published
+  at: '2020'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: American Society of Mechanical Engineers
+    abbreviation:
+      content: ASME
+    identifier:
+    - type: uri
+      content: https://www.asme.org/
+edition:
+  content: '2020'
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+ext:
+  doctype:
+    content: standard
+  flavor: asme

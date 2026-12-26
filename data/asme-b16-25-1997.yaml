@@ -1,0 +1,58 @@
+---
+id: ASMEB16251997
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Buttwelding Ends
+  type: title-main
+- language: en
+  script: Latn
+  content: Buttwelding Ends
+  type: main
+source:
+- type: src
+  content: https://www.asme.org/codes-standards/find-codes-standards/b16-25-buttwelding-ends?productKey=J0132Q
+- type: product_id
+  content: J0132Q
+docidentifier:
+- content: ASME B16.25-1997
+  type: ASME
+  primary: true
+- content: J0132Q
+  type: ASME-PRODUCT
+date:
+- type: published
+  at: '1997'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: American Society of Mechanical Engineers
+    abbreviation:
+      content: ASME
+    identifier:
+    - type: uri
+      content: https://www.asme.org/
+edition:
+  content: '1997'
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+relation:
+- type: hasSuccessor
+  bibitem:
+    formattedref:
+      content: ASME B16.25-2017
+ext:
+  doctype:
+    content: standard
+  flavor: asme

@@ -1,0 +1,53 @@
+---
+id: ASMENTB12013
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Training Program Reference Material for Use with ASME/ANS RA Sa
+  type: title-main
+- language: en
+  script: Latn
+  content: Training Program Reference Material for Use with ASME/ANS RA Sa
+  type: main
+source:
+- type: src
+  content: https://www.asme.org/codes-standards/find-codes-standards/training-program-reference-material-for-use-with-asme-ans-ra-sa?productKey=A23713
+- type: product_id
+  content: A23713
+docidentifier:
+- content: ASME NTB-1-2013
+  type: ASME
+  primary: true
+- content: A23713
+  type: ASME-PRODUCT
+date:
+- type: published
+  at: '2013'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: American Society of Mechanical Engineers
+    abbreviation:
+      content: ASME
+    identifier:
+    - type: uri
+      content: https://www.asme.org/
+edition:
+  content: '2013'
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+ext:
+  doctype:
+    content: standard
+  flavor: asme

@@ -1,0 +1,53 @@
+---
+id: ASMEB182112009
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Washers Helical Spring Lock Tooth Lock and Plain Washers (Inch Series)
+  type: title-main
+- language: en
+  script: Latn
+  content: Washers Helical Spring Lock Tooth Lock and Plain Washers (Inch Series)
+  type: main
+source:
+- type: src
+  content: https://www.asme.org/codes-standards/find-codes-standards/b18-21-1-washers-helical-spring-lock-tooth-lock-plain-washers?productKey=L29409
+- type: product_id
+  content: L29409
+docidentifier:
+- content: ASME B18.21.1-2009
+  type: ASME
+  primary: true
+- content: L29409
+  type: ASME-PRODUCT
+date:
+- type: published
+  at: '2009'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: American Society of Mechanical Engineers
+    abbreviation:
+      content: ASME
+    identifier:
+    - type: uri
+      content: https://www.asme.org/
+edition:
+  content: '2009'
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+ext:
+  doctype:
+    content: standard
+  flavor: asme

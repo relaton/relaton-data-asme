@@ -1,0 +1,53 @@
+---
+id: ASMEPTC1212015
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Closed Feedwater Heaters
+  type: title-main
+- language: en
+  script: Latn
+  content: Closed Feedwater Heaters
+  type: main
+source:
+- type: src
+  content: https://www.asme.org/codes-standards/find-codes-standards/closed-feedwater-heaters?productKey=C0131Q
+- type: product_id
+  content: C0131Q
+docidentifier:
+- content: ASME PTC12.1-2015
+  type: ASME
+  primary: true
+- content: C0131Q
+  type: ASME-PRODUCT
+date:
+- type: published
+  at: '2015'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: American Society of Mechanical Engineers
+    abbreviation:
+      content: ASME
+    identifier:
+    - type: uri
+      content: https://www.asme.org/
+edition:
+  content: '2015'
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+ext:
+  doctype:
+    content: standard
+  flavor: asme

@@ -1,0 +1,55 @@
+---
+id: ASMEPTB62013
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Guidelines for Strain Gaging of Pressure Vessels Subjected to External
+    Pressure Loading in the PVHO 1 Standard
+  type: title-main
+- language: en
+  script: Latn
+  content: Guidelines for Strain Gaging of Pressure Vessels Subjected to External
+    Pressure Loading in the PVHO 1 Standard
+  type: main
+source:
+- type: src
+  content: https://www.asme.org/codes-standards/find-codes-standards/guidelines-for-strain-gaging-of-pressure-vessels-subjected-to-external-pressure-loading-in-the-pvho-1-standard?productKey=A2461Q
+- type: product_id
+  content: A2461Q
+docidentifier:
+- content: ASME PTB-6-2013
+  type: ASME
+  primary: true
+- content: A2461Q
+  type: ASME-PRODUCT
+date:
+- type: published
+  at: '2013'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: American Society of Mechanical Engineers
+    abbreviation:
+      content: ASME
+    identifier:
+    - type: uri
+      content: https://www.asme.org/
+edition:
+  content: '2013'
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+ext:
+  doctype:
+    content: standard
+  flavor: asme

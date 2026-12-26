@@ -1,0 +1,60 @@
+---
+id: ASMEBPVCXII2021
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: BPVC Section XII Rules for Construction and Continued Service of Transport
+    Tanks
+  type: title-main
+- language: en
+  script: Latn
+  content: BPVC Section XII Rules for Construction and Continued Service of Transport
+    Tanks
+  type: main
+source:
+- type: src
+  content: https://www.asme.org/codes-standards/find-codes-standards/bpvc-xii-bpvc-section-xii-rules-construction-continued-service-transport-tanks?productKey=500012
+- type: product_id
+  content: '500012'
+docidentifier:
+- content: ASME BPVC.XII-2021
+  type: ASME
+  primary: true
+- content: '500012'
+  type: ASME-PRODUCT
+date:
+- type: published
+  at: '2021'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: American Society of Mechanical Engineers
+    abbreviation:
+      content: ASME
+    identifier:
+    - type: uri
+      content: https://www.asme.org/
+edition:
+  content: '2021'
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+relation:
+- type: hasSuccessor
+  bibitem:
+    formattedref:
+      content: ASME BPVC.XII-2023
+ext:
+  doctype:
+    content: boiler-and-pressure-vessel-code
+  flavor: asme

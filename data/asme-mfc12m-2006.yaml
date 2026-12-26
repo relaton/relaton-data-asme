@@ -1,0 +1,55 @@
+---
+id: ASMEMFC12M2006
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Measurement of Fluid Flow in Closed Conduits Using Multiport Averaging
+    Pitot Primary Elements
+  type: title-main
+- language: en
+  script: Latn
+  content: Measurement of Fluid Flow in Closed Conduits Using Multiport Averaging
+    Pitot Primary Elements
+  type: main
+source:
+- type: src
+  content: https://www.asme.org/codes-standards/find-codes-standards/measurement-of-fluid-flow-in-closed-conduits-using-multiport-averaging-pitot-primary-elements?productKey=K1520Q
+- type: product_id
+  content: K1520Q
+docidentifier:
+- content: ASME MFC12M-2006
+  type: ASME
+  primary: true
+- content: K1520Q
+  type: ASME-PRODUCT
+date:
+- type: published
+  at: '2006'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: American Society of Mechanical Engineers
+    abbreviation:
+      content: ASME
+    identifier:
+    - type: uri
+      content: https://www.asme.org/
+edition:
+  content: '2006'
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+ext:
+  doctype:
+    content: standard
+  flavor: asme

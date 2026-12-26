@@ -1,0 +1,53 @@
+---
+id: ASMEMFC62013
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Measurement of Fluid Flow in Pipes Using Vortex Flowmeters
+  type: title-main
+- language: en
+  script: Latn
+  content: Measurement of Fluid Flow in Pipes Using Vortex Flowmeters
+  type: main
+source:
+- type: src
+  content: https://www.asme.org/codes-standards/find-codes-standards/measurement-of-fluid-flow-in-pipes-using-vortex-flowmeters?productKey=K1171Q
+- type: product_id
+  content: K1171Q
+docidentifier:
+- content: ASME MFC-6-2013
+  type: ASME
+  primary: true
+- content: K1171Q
+  type: ASME-PRODUCT
+date:
+- type: published
+  at: '2013'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: American Society of Mechanical Engineers
+    abbreviation:
+      content: ASME
+    identifier:
+    - type: uri
+      content: https://www.asme.org/
+edition:
+  content: '2013'
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+ext:
+  doctype:
+    content: standard
+  flavor: asme

@@ -1,0 +1,53 @@
+---
+id: ASMEMFC14M2003
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Measurement of Fluid Flow Using Small Bore Precision Orifice Meters
+  type: title-main
+- language: en
+  script: Latn
+  content: Measurement of Fluid Flow Using Small Bore Precision Orifice Meters
+  type: main
+source:
+- type: src
+  content: https://www.asme.org/codes-standards/find-codes-standards/measurement-of-fluid-flow-using-small-bore-precision-orifice-meters?productKey=K1370R
+- type: product_id
+  content: K1370R
+docidentifier:
+- content: ASME MFC-14M-2003
+  type: ASME
+  primary: true
+- content: K1370R
+  type: ASME-PRODUCT
+date:
+- type: published
+  at: '2003'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: American Society of Mechanical Engineers
+    abbreviation:
+      content: ASME
+    identifier:
+    - type: uri
+      content: https://www.asme.org/
+edition:
+  content: '2003'
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+ext:
+  doctype:
+    content: standard
+  flavor: asme

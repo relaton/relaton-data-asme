@@ -1,0 +1,53 @@
+---
+id: ASMEPTC1971980
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Measurement of Shaft Power
+  type: title-main
+- language: en
+  script: Latn
+  content: Measurement of Shaft Power
+  type: main
+source:
+- type: src
+  content: https://www.asme.org/codes-standards/find-codes-standards/measurement-of-shaft-power?productKey=D0000P
+- type: product_id
+  content: D0000P
+docidentifier:
+- content: ASME PTC19.7-1980
+  type: ASME
+  primary: true
+- content: D0000P
+  type: ASME-PRODUCT
+date:
+- type: published
+  at: '1980'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: American Society of Mechanical Engineers
+    abbreviation:
+      content: ASME
+    identifier:
+    - type: uri
+      content: https://www.asme.org/
+edition:
+  content: '1980'
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+ext:
+  doctype:
+    content: standard
+  flavor: asme

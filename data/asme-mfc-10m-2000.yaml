@@ -1,0 +1,53 @@
+---
+id: ASMEMFC10M2000
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Method for Establishing Installation Effects on Flow Meters
+  type: title-main
+- language: en
+  script: Latn
+  content: Method for Establishing Installation Effects on Flow Meters
+  type: main
+source:
+- type: src
+  content: https://www.asme.org/codes-standards/find-codes-standards/method-for-establishing-installation-effects-on-flow-meters?productKey=K1230Q
+- type: product_id
+  content: K1230Q
+docidentifier:
+- content: ASME MFC-10M-2000
+  type: ASME
+  primary: true
+- content: K1230Q
+  type: ASME-PRODUCT
+date:
+- type: published
+  at: '2000'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: American Society of Mechanical Engineers
+    abbreviation:
+      content: ASME
+    identifier:
+    - type: uri
+      content: https://www.asme.org/
+edition:
+  content: '2000'
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+ext:
+  doctype:
+    content: standard
+  flavor: asme

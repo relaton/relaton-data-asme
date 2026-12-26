@@ -1,0 +1,55 @@
+---
+id: ASSE1016ASMEA1121016CSAB125162017
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Performance Requirements for Automatic Compensating Valves for Individual
+    Showers
+  type: title-main
+- language: en
+  script: Latn
+  content: Performance Requirements for Automatic Compensating Valves for Individual
+    Showers
+  type: main
+source:
+- type: src
+  content: https://www.asme.org/codes-standards/find-codes-standards/performance-requirements-for-automatic-compensating-valves-for-individual-showers?productKey=J1851T
+- type: product_id
+  content: J1851T
+docidentifier:
+- content: ASSE 1016/ASME A112.1016/CSA B125.16-2017
+  type: ASME
+  primary: true
+- content: J1851T
+  type: ASME-PRODUCT
+date:
+- type: published
+  at: '2017'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: American Society of Mechanical Engineers
+    abbreviation:
+      content: ASME
+    identifier:
+    - type: uri
+      content: https://www.asme.org/
+edition:
+  content: '2017'
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+ext:
+  doctype:
+    content: standard
+  flavor: asme

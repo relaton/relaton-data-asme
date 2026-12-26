@@ -1,0 +1,64 @@
+---
+id: ASMEBPVCIII52021
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: BPVC Section III Rules for Construction of Nuclear Facility Components
+    Division 5 High Temperature Reactors
+  type: title-main
+- language: en
+  script: Latn
+  content: BPVC Section III Rules for Construction of Nuclear Facility Components
+    Division 5 High Temperature Reactors
+  type: main
+source:
+- type: src
+  content: https://www.asme.org/codes-standards/find-codes-standards/bpvc-iii-5-bpvc-section-iii-rules-construction-nuclear-facility-components-division-5-high-temperature-reactors?productKey=500035
+- type: product_id
+  content: '500035'
+docidentifier:
+- content: ASME BPVC.III.5-2021
+  type: ASME
+  primary: true
+- content: '500035'
+  type: ASME-PRODUCT
+date:
+- type: published
+  at: '2021'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: American Society of Mechanical Engineers
+    abbreviation:
+      content: ASME
+    identifier:
+    - type: uri
+      content: https://www.asme.org/
+edition:
+  content: '2021'
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+relation:
+- type: hasSuccessor
+  bibitem:
+    formattedref:
+      content: ASME BPVC.III.5-2023
+- type: successorOf
+  bibitem:
+    formattedref:
+      content: ASME BPVC.III.5-2019
+ext:
+  doctype:
+    content: boiler-and-pressure-vessel-code
+  flavor: asme

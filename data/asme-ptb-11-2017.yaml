@@ -1,0 +1,53 @@
+---
+id: ASMEPTB112017
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Guide for ASME BPVC Section I Stamp Holders
+  type: title-main
+- language: en
+  script: Latn
+  content: Guide for ASME BPVC Section I Stamp Holders
+  type: main
+source:
+- type: src
+  content: https://www.asme.org/codes-standards/find-codes-standards/guide-for-asme-bpvc-section-i-stamp-holders?productKey=A2771Q
+- type: product_id
+  content: A2771Q
+docidentifier:
+- content: ASME PTB-11-2017
+  type: ASME
+  primary: true
+- content: A2771Q
+  type: ASME-PRODUCT
+date:
+- type: published
+  at: '2017'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: American Society of Mechanical Engineers
+    abbreviation:
+      content: ASME
+    identifier:
+    - type: uri
+      content: https://www.asme.org/
+edition:
+  content: '2017'
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+ext:
+  doctype:
+    content: standard
+  flavor: asme

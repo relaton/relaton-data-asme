@@ -1,0 +1,55 @@
+---
+id: ASMESTPSA0922020
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Comparison Report between ASME A17.1/B44 and ISO 8100 1/2 Requirements
+    for Electric Elevators
+  type: title-main
+- language: en
+  script: Latn
+  content: Comparison Report between ASME A17.1/B44 and ISO 8100 1/2 Requirements
+    for Electric Elevators
+  type: main
+source:
+- type: src
+  content: https://www.asme.org/codes-standards/find-codes-standards/comparison-report-between-asme-a17-1-b44-and-iso-8100-1-2-requirements-for-electric-elevators?productKey=A3052Q
+- type: product_id
+  content: A3052Q
+docidentifier:
+- content: ASME STP-SA-092-2020
+  type: ASME
+  primary: true
+- content: A3052Q
+  type: ASME-PRODUCT
+date:
+- type: published
+  at: '2020'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: American Society of Mechanical Engineers
+    abbreviation:
+      content: ASME
+    identifier:
+    - type: uri
+      content: https://www.asme.org/
+edition:
+  content: '2020'
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+ext:
+  doctype:
+    content: standard
+  flavor: asme

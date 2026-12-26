@@ -1,0 +1,55 @@
+---
+id: ASMESTPPT0032005
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: STP PT 003 Hydrogen Standardization Interim Report for Tanks Piping and
+    Pipelines
+  type: title-main
+- language: en
+  script: Latn
+  content: STP PT 003 Hydrogen Standardization Interim Report for Tanks Piping and
+    Pipelines
+  type: main
+source:
+- type: src
+  content: https://www.asme.org/codes-standards/find-codes-standards/stp-pt-003-hydrogen-standardization-interim-report-for-tanks-piping-and-pipelines?productKey=A1580Q
+- type: product_id
+  content: A1580Q
+docidentifier:
+- content: ASME STP/PT-003-2005
+  type: ASME
+  primary: true
+- content: A1580Q
+  type: ASME-PRODUCT
+date:
+- type: published
+  at: '2005'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: American Society of Mechanical Engineers
+    abbreviation:
+      content: ASME
+    identifier:
+    - type: uri
+      content: https://www.asme.org/
+edition:
+  content: '2005'
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+ext:
+  doctype:
+    content: standard
+  flavor: asme

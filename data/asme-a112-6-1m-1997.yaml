@@ -1,0 +1,53 @@
+---
+id: ASMEA11261M1997
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Floor Affixed Supports for Off The Floor Plumbing Fixtures for Public Use
+  type: title-main
+- language: en
+  script: Latn
+  content: Floor Affixed Supports for Off The Floor Plumbing Fixtures for Public Use
+  type: main
+source:
+- type: src
+  content: https://www.asme.org/codes-standards/find-codes-standards/a112-6-1m-floor-affixed-supports-off-floor-plumbing-fixtures-public-use?productKey=J0439P
+- type: product_id
+  content: J0439P
+docidentifier:
+- content: ASME A112.6.1M-1997
+  type: ASME
+  primary: true
+- content: J0439P
+  type: ASME-PRODUCT
+date:
+- type: published
+  at: '1997'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: American Society of Mechanical Engineers
+    abbreviation:
+      content: ASME
+    identifier:
+    - type: uri
+      content: https://www.asme.org/
+edition:
+  content: '1997'
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+ext:
+  doctype:
+    content: standard
+  flavor: asme

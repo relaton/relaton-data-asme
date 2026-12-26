@@ -1,0 +1,53 @@
+---
+id: ASMEY14321M1994
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Chassis Frames Passenger Car and Light Truck GroundVehicle Practices
+  type: title-main
+- language: en
+  script: Latn
+  content: Chassis Frames Passenger Car and Light Truck GroundVehicle Practices
+  type: main
+source:
+- type: src
+  content: https://www.asme.org/codes-standards/find-codes-standards/y14-32-1m-chassis-frames-passenger-car-light-truck-groundvehicle-practices?productKey=N1339P
+- type: product_id
+  content: N1339P
+docidentifier:
+- content: ASME Y14.32.1M-1994
+  type: ASME
+  primary: true
+- content: N1339P
+  type: ASME-PRODUCT
+date:
+- type: published
+  at: '1994'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: American Society of Mechanical Engineers
+    abbreviation:
+      content: ASME
+    identifier:
+    - type: uri
+      content: https://www.asme.org/
+edition:
+  content: '1994'
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+ext:
+  doctype:
+    content: standard
+  flavor: asme

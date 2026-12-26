@@ -1,0 +1,53 @@
+---
+id: ASMEMFC162014
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Measurement of Liquid Flow in Closed Conduits with Electromagnetic Flowmeters
+  type: title-main
+- language: en
+  script: Latn
+  content: Measurement of Liquid Flow in Closed Conduits with Electromagnetic Flowmeters
+  type: main
+source:
+- type: src
+  content: https://www.asme.org/codes-standards/find-codes-standards/measurement-of-liquid-flow-in-closed-conduits-with-electromagnetic-flowmeters?productKey=K1381Q
+- type: product_id
+  content: K1381Q
+docidentifier:
+- content: ASME MFC-16-2014
+  type: ASME
+  primary: true
+- content: K1381Q
+  type: ASME-PRODUCT
+date:
+- type: published
+  at: '2014'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: American Society of Mechanical Engineers
+    abbreviation:
+      content: ASME
+    identifier:
+    - type: uri
+      content: https://www.asme.org/
+edition:
+  content: '2014'
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+ext:
+  doctype:
+    content: standard
+  flavor: asme

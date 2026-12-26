@@ -1,0 +1,60 @@
+---
+id: ASMEBPVCIIIA2015
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: BPVC Section III Rules for Construction of Nuclear Facility Components
+    Appendices
+  type: title-main
+- language: en
+  script: Latn
+  content: BPVC Section III Rules for Construction of Nuclear Facility Components
+    Appendices
+  type: main
+source:
+- type: src
+  content: https://www.asme.org/codes-standards/find-codes-standards/bpvc-iii-bpvc-section-iii-rules-construction-nuclear-facility-components-appendices?productKey=50003A
+- type: product_id
+  content: 50003A
+docidentifier:
+- content: ASME BPVC.III.A-2015
+  type: ASME
+  primary: true
+- content: 50003A
+  type: ASME-PRODUCT
+date:
+- type: published
+  at: '2015'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: American Society of Mechanical Engineers
+    abbreviation:
+      content: ASME
+    identifier:
+    - type: uri
+      content: https://www.asme.org/
+edition:
+  content: '2015'
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+relation:
+- type: hasSuccessor
+  bibitem:
+    formattedref:
+      content: ASME BPVC.III.A-2017
+ext:
+  doctype:
+    content: boiler-and-pressure-vessel-code
+  flavor: asme

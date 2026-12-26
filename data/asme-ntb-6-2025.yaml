@@ -1,0 +1,57 @@
+---
+id: ASMENTB62025
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: NTB-6 Guidance Document—Use of Explicit Finite Element Analysis for the
+    Evaluation of Radioactive Material Transport Packages and Storge Casks in Energy
+    Limited Impact Events
+  type: title-main
+- language: en
+  script: Latn
+  content: NTB-6 Guidance Document—Use of Explicit Finite Element Analysis for the
+    Evaluation of Radioactive Material Transport Packages and Storge Casks in Energy
+    Limited Impact Events
+  type: main
+source:
+- type: src
+  content: https://www.asme.org/codes-standards/find-codes-standards/ntb6-ntb-6-guidance-document—use-of-explicit-finite-element-analysis-for-the-evaluation-of-radioactive-material-transport-packages-and-storge-casks-in-energy-limited-impact-events?productKey=A3212Q
+- type: product_id
+  content: A3212Q
+docidentifier:
+- content: ASME NTB-6-2025
+  type: ASME
+  primary: true
+- content: A3212Q
+  type: ASME-PRODUCT
+date:
+- type: published
+  at: '2025'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: American Society of Mechanical Engineers
+    abbreviation:
+      content: ASME
+    identifier:
+    - type: uri
+      content: https://www.asme.org/
+edition:
+  content: '2025'
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+ext:
+  doctype:
+    content: standard
+  flavor: asme

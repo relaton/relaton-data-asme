@@ -1,0 +1,55 @@
+---
+id: ASMEB18212012
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Square Hex Heavy Hex and Askew Head Bolts and Hex Heavy Hex Hex Flange
+    Lobed Head and Lag Screws (Inch Series)
+  type: title-main
+- language: en
+  script: Latn
+  content: Square Hex Heavy Hex and Askew Head Bolts and Hex Heavy Hex Hex Flange
+    Lobed Head and Lag Screws (Inch Series)
+  type: main
+source:
+- type: src
+  content: https://www.asme.org/codes-standards/find-codes-standards/b18-2-1-square-hex-heavy-hex-askew-head-bolts-hex-heavy-hex-hex-flange-lobed-head-lag-screws?productKey=M04412
+- type: product_id
+  content: M04412
+docidentifier:
+- content: ASME B18.2.1-2012
+  type: ASME
+  primary: true
+- content: M04412
+  type: ASME-PRODUCT
+date:
+- type: published
+  at: '2012'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: American Society of Mechanical Engineers
+    abbreviation:
+      content: ASME
+    identifier:
+    - type: uri
+      content: https://www.asme.org/
+edition:
+  content: '2012'
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+ext:
+  doctype:
+    content: standard
+  flavor: asme

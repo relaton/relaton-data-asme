@@ -1,0 +1,55 @@
+---
+id: ASMERAM12020
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Reliability Availability and Maintainability of Equipment and Systems in
+    Power Plants
+  type: title-main
+- language: en
+  script: Latn
+  content: Reliability Availability and Maintainability of Equipment and Systems in
+    Power Plants
+  type: main
+source:
+- type: src
+  content: https://www.asme.org/codes-standards/find-codes-standards/reliability-availability-and-maintainability-of-equipment-and-systems-in-power-plants?productKey=C0792Q
+- type: product_id
+  content: C0792Q
+docidentifier:
+- content: ASME RAM-1-2020
+  type: ASME
+  primary: true
+- content: C0792Q
+  type: ASME-PRODUCT
+date:
+- type: published
+  at: '2020'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: American Society of Mechanical Engineers
+    abbreviation:
+      content: ASME
+    identifier:
+    - type: uri
+      content: https://www.asme.org/
+edition:
+  content: '2020'
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+ext:
+  doctype:
+    content: standard
+  flavor: asme

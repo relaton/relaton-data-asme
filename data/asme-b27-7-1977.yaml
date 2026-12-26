@@ -1,0 +1,53 @@
+---
+id: ASMEB2771977
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: General Purpose Tapered and Reduced Cross Section Retaining Rings Metric
+  type: title-main
+- language: en
+  script: Latn
+  content: General Purpose Tapered and Reduced Cross Section Retaining Rings Metric
+  type: main
+source:
+- type: src
+  content: https://www.asme.org/codes-standards/find-codes-standards/b27-7-general-purpose-tapered-reduced-cross-section-retaining-rings-metric?productKey=L0005R
+- type: product_id
+  content: L0005R
+docidentifier:
+- content: ASME B27.7-1977
+  type: ASME
+  primary: true
+- content: L0005R
+  type: ASME-PRODUCT
+date:
+- type: published
+  at: '1977'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: American Society of Mechanical Engineers
+    abbreviation:
+      content: ASME
+    identifier:
+    - type: uri
+      content: https://www.asme.org/
+edition:
+  content: '1977'
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+ext:
+  doctype:
+    content: standard
+  flavor: asme

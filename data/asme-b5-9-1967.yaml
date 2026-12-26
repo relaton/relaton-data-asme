@@ -1,0 +1,55 @@
+---
+id: ASMEB591967
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Spindle Noses for Tool Room Lathes Engine Lathes Turret Lathes and Automatic
+    Lathes
+  type: title-main
+- language: en
+  script: Latn
+  content: Spindle Noses for Tool Room Lathes Engine Lathes Turret Lathes and Automatic
+    Lathes
+  type: main
+source:
+- type: src
+  content: https://www.asme.org/codes-standards/find-codes-standards/b5-9-spindle-noses-tool-room-lathes-engine-lathes-turret-lathes-automatic-lathes?productKey=M0001P
+- type: product_id
+  content: M0001P
+docidentifier:
+- content: ASME B5.9-1967
+  type: ASME
+  primary: true
+- content: M0001P
+  type: ASME-PRODUCT
+date:
+- type: published
+  at: '1967'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: American Society of Mechanical Engineers
+    abbreviation:
+      content: ASME
+    identifier:
+    - type: uri
+      content: https://www.asme.org/
+edition:
+  content: '1967'
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+ext:
+  doctype:
+    content: standard
+  flavor: asme

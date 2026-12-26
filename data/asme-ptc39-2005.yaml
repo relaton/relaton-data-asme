@@ -1,0 +1,53 @@
+---
+id: ASMEPTC392005
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Steam Traps
+  type: title-main
+- language: en
+  script: Latn
+  content: Steam Traps
+  type: main
+source:
+- type: src
+  content: https://www.asme.org/codes-standards/find-codes-standards/steam-traps?productKey=C0480Q
+- type: product_id
+  content: C0480Q
+docidentifier:
+- content: ASME PTC39-2005
+  type: ASME
+  primary: true
+- content: C0480Q
+  type: ASME-PRODUCT
+date:
+- type: published
+  at: '2005'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: American Society of Mechanical Engineers
+    abbreviation:
+      content: ASME
+    identifier:
+    - type: uri
+      content: https://www.asme.org/
+edition:
+  content: '2005'
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+ext:
+  doctype:
+    content: standard
+  flavor: asme

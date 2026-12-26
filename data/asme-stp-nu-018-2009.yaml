@@ -1,0 +1,55 @@
+---
+id: ASMESTPNU0182009
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Creep Fatigue Data and Existing Evaluation Procedures for Grade 91 and
+    Hastelloy XR
+  type: title-main
+- language: en
+  script: Latn
+  content: Creep Fatigue Data and Existing Evaluation Procedures for Grade 91 and
+    Hastelloy XR
+  type: main
+source:
+- type: src
+  content: https://www.asme.org/codes-standards/find-codes-standards/creep-fatigue-data-and-existing-evaluation-procedures-for-grade-91-and-hastelloy-xr?productKey=A1840Q
+- type: product_id
+  content: A1840Q
+docidentifier:
+- content: ASME STP-NU-018-2009
+  type: ASME
+  primary: true
+- content: A1840Q
+  type: ASME-PRODUCT
+date:
+- type: published
+  at: '2009'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: American Society of Mechanical Engineers
+    abbreviation:
+      content: ASME
+    identifier:
+    - type: uri
+      content: https://www.asme.org/
+edition:
+  content: '2009'
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+ext:
+  doctype:
+    content: standard
+  flavor: asme

@@ -1,0 +1,60 @@
+---
+id: ASMEB16442023
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Manually Operated Metallic Gas Valves for Use in Aboveground Piping Systems
+    Up to 5 psi
+  type: title-main
+- language: en
+  script: Latn
+  content: Manually Operated Metallic Gas Valves for Use in Aboveground Piping Systems
+    Up to 5 psi
+  type: main
+source:
+- type: src
+  content: https://www.asme.org/codes-standards/find-codes-standards/b16-44-manually-operated-metallic-gas-valves-use-ground-piping-systems-5-psi?productKey=J1402Q
+- type: product_id
+  content: J1402Q
+docidentifier:
+- content: ASME B16.44-2023
+  type: ASME
+  primary: true
+- content: J1402Q
+  type: ASME-PRODUCT
+date:
+- type: published
+  at: '2023'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: American Society of Mechanical Engineers
+    abbreviation:
+      content: ASME
+    identifier:
+    - type: uri
+      content: https://www.asme.org/
+edition:
+  content: '2023'
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+relation:
+- type: successorOf
+  bibitem:
+    formattedref:
+      content: ASME B16.44-2012
+ext:
+  doctype:
+    content: standard
+  flavor: asme

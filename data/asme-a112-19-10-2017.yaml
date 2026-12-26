@@ -1,0 +1,53 @@
+---
+id: ASMEA11219102017
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Retrofit Dual Flush Devices for Water Closets
+  type: title-main
+- language: en
+  script: Latn
+  content: Retrofit Dual Flush Devices for Water Closets
+  type: main
+source:
+- type: src
+  content: https://www.asme.org/codes-standards/find-codes-standards/retrofit-dual-flush-devices-for-water-closets?productKey=J1381T
+- type: product_id
+  content: J1381T
+docidentifier:
+- content: ASME A112.19.10-2017
+  type: ASME
+  primary: true
+- content: J1381T
+  type: ASME-PRODUCT
+date:
+- type: published
+  at: '2017'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: American Society of Mechanical Engineers
+    abbreviation:
+      content: ASME
+    identifier:
+    - type: uri
+      content: https://www.asme.org/
+edition:
+  content: '2017'
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+ext:
+  doctype:
+    content: standard
+  flavor: asme

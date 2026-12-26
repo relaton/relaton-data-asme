@@ -1,0 +1,53 @@
+---
+id: ASMESTPPT02912012
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: External Pressure Design in Creep Range
+  type: title-main
+- language: en
+  script: Latn
+  content: External Pressure Design in Creep Range
+  type: main
+source:
+- type: src
+  content: https://www.asme.org/codes-standards/find-codes-standards/external-pressure-design-in-creep-range?productKey=A1971Q
+- type: product_id
+  content: A1971Q
+docidentifier:
+- content: ASME STP-PT-029-1-2012
+  type: ASME
+  primary: true
+- content: A1971Q
+  type: ASME-PRODUCT
+date:
+- type: published
+  at: '2012'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: American Society of Mechanical Engineers
+    abbreviation:
+      content: ASME
+    identifier:
+    - type: uri
+      content: https://www.asme.org/
+edition:
+  content: '2012'
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+ext:
+  doctype:
+    content: standard
+  flavor: asme

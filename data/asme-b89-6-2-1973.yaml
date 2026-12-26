@@ -1,0 +1,53 @@
+---
+id: ASMEB89621973
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Temperature and Humidity Environment for Dimensional Measurement
+  type: title-main
+- language: en
+  script: Latn
+  content: Temperature and Humidity Environment for Dimensional Measurement
+  type: main
+source:
+- type: src
+  content: https://www.asme.org/codes-standards/find-codes-standards/temperature-and-humidity-environment-for-dimensional-measurement?productKey=L00047
+- type: product_id
+  content: L00047
+docidentifier:
+- content: ASME B89.6.2-1973
+  type: ASME
+  primary: true
+- content: L00047
+  type: ASME-PRODUCT
+date:
+- type: published
+  at: '1973'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: American Society of Mechanical Engineers
+    abbreviation:
+      content: ASME
+    identifier:
+    - type: uri
+      content: https://www.asme.org/
+edition:
+  content: '1973'
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+ext:
+  doctype:
+    content: standard
+  flavor: asme

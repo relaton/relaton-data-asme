@@ -1,0 +1,62 @@
+---
+id: ASMENM22020
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Glass Fiber Reinforced Thermosetting Resin Piping Systems
+  type: title-main
+- language: en
+  script: Latn
+  content: Glass Fiber Reinforced Thermosetting Resin Piping Systems
+  type: main
+source:
+- type: src
+  content: https://www.asme.org/codes-standards/find-codes-standards/nm-2-glass-fiber-reinforced-thermosetting-resin-piping-systems?productKey=A2912T
+- type: product_id
+  content: A2912T
+docidentifier:
+- content: ASME NM.2-2020
+  type: ASME
+  primary: true
+- content: A2912T
+  type: ASME-PRODUCT
+date:
+- type: published
+  at: '2020'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: American Society of Mechanical Engineers
+    abbreviation:
+      content: ASME
+    identifier:
+    - type: uri
+      content: https://www.asme.org/
+edition:
+  content: '2020'
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+relation:
+- type: hasSuccessor
+  bibitem:
+    formattedref:
+      content: ASME NM.2-2022
+- type: successorOf
+  bibitem:
+    formattedref:
+      content: ASME NM.2-2018
+ext:
+  doctype:
+    content: standard
+  flavor: asme

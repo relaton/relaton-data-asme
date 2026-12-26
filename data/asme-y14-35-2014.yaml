@@ -1,0 +1,58 @@
+---
+id: ASMEY14352014
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Revision of Engineering Drawings and Associated Documents
+  type: title-main
+- language: en
+  script: Latn
+  content: Revision of Engineering Drawings and Associated Documents
+  type: main
+source:
+- type: src
+  content: https://www.asme.org/codes-standards/find-codes-standards/y14-35-revision-engineering-drawings-associated-documents?productKey=N1302Q
+- type: product_id
+  content: N1302Q
+docidentifier:
+- content: ASME Y14.35-2014
+  type: ASME
+  primary: true
+- content: N1302Q
+  type: ASME-PRODUCT
+date:
+- type: published
+  at: '2014'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: American Society of Mechanical Engineers
+    abbreviation:
+      content: ASME
+    identifier:
+    - type: uri
+      content: https://www.asme.org/
+edition:
+  content: '2014'
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+relation:
+- type: hasSuccessor
+  bibitem:
+    formattedref:
+      content: ASME Y14.35-2025
+ext:
+  doctype:
+    content: standard
+  flavor: asme

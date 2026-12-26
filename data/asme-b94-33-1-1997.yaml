@@ -1,0 +1,53 @@
+---
+id: ASMEB943311997
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: B94.33.1 Jig Bushings (Metric)
+  type: title-main
+- language: en
+  script: Latn
+  content: B94.33.1 Jig Bushings (Metric)
+  type: main
+source:
+- type: src
+  content: https://www.asme.org/codes-standards/find-codes-standards/b94331-b94-33-1-jig-bushings-(metric)?productKey=M0179P
+- type: product_id
+  content: M0179P
+docidentifier:
+- content: ASME B94.33.1-1997
+  type: ASME
+  primary: true
+- content: M0179P
+  type: ASME-PRODUCT
+date:
+- type: published
+  at: '1997'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: American Society of Mechanical Engineers
+    abbreviation:
+      content: ASME
+    identifier:
+    - type: uri
+      content: https://www.asme.org/
+edition:
+  content: '1997'
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+ext:
+  doctype:
+    content: standard
+  flavor: asme

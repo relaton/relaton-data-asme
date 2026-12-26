@@ -1,0 +1,53 @@
+---
+id: ASMEEA4G2010
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Guidance for ASME EA 4 Energy Assessment for Compressed Air Systems
+  type: title-main
+- language: en
+  script: Latn
+  content: Guidance for ASME EA 4 Energy Assessment for Compressed Air Systems
+  type: main
+source:
+- type: src
+  content: https://www.asme.org/codes-standards/find-codes-standards/guidance-for-asme-ea-4-energy-assessment-for-compressed-air-systems?productKey=E1451Q
+- type: product_id
+  content: E1451Q
+docidentifier:
+- content: ASME EA-4G-2010
+  type: ASME
+  primary: true
+- content: E1451Q
+  type: ASME-PRODUCT
+date:
+- type: published
+  at: '2010'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: American Society of Mechanical Engineers
+    abbreviation:
+      content: ASME
+    identifier:
+    - type: uri
+      content: https://www.asme.org/
+edition:
+  content: '2010'
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+ext:
+  doctype:
+    content: standard
+  flavor: asme

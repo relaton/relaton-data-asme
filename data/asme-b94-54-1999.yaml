@@ -1,0 +1,53 @@
+---
+id: ASMEB94541999
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Specifications for Hole Saws Hole Saw Arbors and HoleSaw Accessories
+  type: title-main
+- language: en
+  script: Latn
+  content: Specifications for Hole Saws Hole Saw Arbors and HoleSaw Accessories
+  type: main
+source:
+- type: src
+  content: https://www.asme.org/codes-standards/find-codes-standards/b94-54-specifications-hole-saws-hole-saw-arbors-hole-saw-accessories?productKey=M1359P
+- type: product_id
+  content: M1359P
+docidentifier:
+- content: ASME B94.54-1999
+  type: ASME
+  primary: true
+- content: M1359P
+  type: ASME-PRODUCT
+date:
+- type: published
+  at: '1999'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: American Society of Mechanical Engineers
+    abbreviation:
+      content: ASME
+    identifier:
+    - type: uri
+      content: https://www.asme.org/
+edition:
+  content: '1999'
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+ext:
+  doctype:
+    content: standard
+  flavor: asme

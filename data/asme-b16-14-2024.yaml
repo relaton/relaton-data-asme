@@ -1,0 +1,58 @@
+---
+id: ASMEB16142024
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Ferrous Pipe Plugs Bushings and Locknuts with Pipe Threads
+  type: title-main
+- language: en
+  script: Latn
+  content: Ferrous Pipe Plugs Bushings and Locknuts with Pipe Threads
+  type: main
+source:
+- type: src
+  content: https://www.asme.org/codes-standards/find-codes-standards/b16-14-ferrous-pipe-plugs-bushings-locknuts-pipe-threads?productKey=J0322Q
+- type: product_id
+  content: J0322Q
+docidentifier:
+- content: ASME B16.14-2024
+  type: ASME
+  primary: true
+- content: J0322Q
+  type: ASME-PRODUCT
+date:
+- type: published
+  at: '2024'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: American Society of Mechanical Engineers
+    abbreviation:
+      content: ASME
+    identifier:
+    - type: uri
+      content: https://www.asme.org/
+edition:
+  content: '2024'
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+relation:
+- type: successorOf
+  bibitem:
+    formattedref:
+      content: ASME B16.14-2018
+ext:
+  doctype:
+    content: standard
+  flavor: asme

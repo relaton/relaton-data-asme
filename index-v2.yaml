@@ -1,0 +1,6630 @@
+---
+- :id:
+    _type: pubid:asme:standard
+    number: '14414'
+    publisher: ISO/ASME
+    year: '2015'
+    joint_publisher: ISO/ASME
+  :file: data/iso-asme-14414-2015.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: '14414'
+    publisher: ISO/ASME
+    year: '2019'
+    joint_publisher: ISO/ASME
+  :file: data/iso-asme-14414-2019.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: A112.1.2
+    publisher: ASME
+    year: '2012'
+  :file: data/asme-a112-1-2-2012.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: A112.1.3
+    publisher: ASME
+    year: '2000'
+  :file: data/asme-a112-1-3-2000.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: A112.14.1
+    publisher: ASME
+    year: '2003'
+  :file: data/asme-a112-14-1-2003.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: A112.14.3
+    publisher: ASME
+    year: '2022'
+    csa_number: B481.1
+  :file: data/asme-a112-14-3-csa-b481-1-2022.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: A112.14.4
+    publisher: ASME
+    year: '2022'
+    csa_number: B481.5
+  :file: data/asme-a112-14-4-csa-b481-5-2022.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: A112.14.6
+    publisher: ASME
+    year: '2010'
+  :file: data/asme-a112-14-6-2010.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: A112.18.1
+    publisher: ASME
+    year: '2012'
+    csa_number: B125.1
+  :file: data/asme-a112-18-1-csa-b125-1-2012.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: A112.18.1
+    publisher: ASME
+    year: '2018'
+    csa_number: B125.1
+  :file: data/asme-a112-18-1-csa-b125-1-2018.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: A112.18.1
+    publisher: ASME
+    year: '2024'
+    csa_number: B125.1
+  :file: data/asme-a112-18-1-csa-b125-1-2024.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: A112.18.2
+    publisher: ASME
+    year: '2020'
+    csa_number: B125.2
+  :file: data/asme-a112-18-2-csa-b125-2-2020.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: A112.18.3
+    publisher: ASME
+    year: '2002'
+  :file: data/asme-a112-18-3-2002.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: A112.18.6
+    publisher: ASME
+    year: '2017'
+    csa_number: B125.6
+  :file: data/asme-a112-18-6-csa-b125-6-2017.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: A112.18.8
+    publisher: ASME
+    year: '2020'
+  :file: data/asme-a112-18-8-2020.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: A112.18.9
+    publisher: ASME
+    year: '2011'
+  :file: data/asme-a112-18-9-2011.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: A112.19.1
+    publisher: ASME
+    year: '2018'
+    csa_number: B45.2
+  :file: data/asme-a112-19-1-csa-b45-2-2018.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: A112.19.1
+    publisher: ASME
+    year: '2024'
+    csa_number: B45.2
+  :file: data/asme-a112-19-1-csa-b45-2-2024.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: A112.19.10
+    publisher: ASME
+    year: '2017'
+  :file: data/asme-a112-19-10-2017.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: A112.19.12
+    publisher: ASME
+    year: '2006'
+  :file: data/asme-a112-19-12-2006.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: A112.19.12
+    publisher: ASME
+    year: '2014'
+  :file: data/asme-a112-19-12-2014.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: A112.19.14
+    publisher: ASME
+    year: '2013'
+  :file: data/asme-a112-19-14-2013.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: A112.19.15
+    publisher: ASME
+    year: '2012'
+  :file: data/asme-a112-19-15-2012.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: A112.19.17
+    publisher: ASME
+    year: '2010'
+  :file: data/asme-a112-19-17-2010.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: A112.19.19
+    publisher: ASME
+    year: '2016'
+  :file: data/asme-a112-19-19-2016.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: A112.19.2
+    publisher: ASME
+    year: '2018'
+    csa_number: B45.1
+  :file: data/asme-a112-19-2-csa-b45-1-2018.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: A112.19.2
+    publisher: ASME
+    year: '2024'
+    csa_number: B45.1
+  :file: data/asme-a112-19-2-csa-b45-1-2024.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: A112.19.3
+    publisher: ASME
+    year: '2022'
+    csa_number: B45.4
+  :file: data/asme-a112-19-3-csa-b45-4-2022.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: A112.19.4M
+    publisher: ASME
+    year: '1994'
+  :file: data/asme-a112-19-4m-1994.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: A112.19.6
+    publisher: ASME
+    year: '1995'
+  :file: data/asme-a112-19-6-1995.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: A112.19.7
+    publisher: ASME
+    year: '2020'
+    csa_number: B45.10
+  :file: data/asme-a112-19-7-csa-b45-10-2020.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: A112.19.9M
+    publisher: ASME
+    year: '1991'
+  :file: data/asme-a112-19-9m-1991.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: A112.21.2M
+    publisher: ASME
+    year: '1983'
+  :file: data/asme-a112-21-2m-1983.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: A112.21.3M
+    publisher: ASME
+    year: '1985'
+  :file: data/asme-a112-21-3m-1985.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: A112.3.1
+    publisher: ASME
+    year: '2007'
+  :file: data/asme-a112-3-1-2007.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: A112.3.4
+    publisher: ASME
+    year: '2018'
+  :file: data/asme-a112-3-4-2018.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: A112.36.2
+    publisher: ASME
+    year: '2022'
+    csa_number: B79.2
+  :file: data/asme-a112-36-2-csa-b79-2-2022.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: A112.4.1
+    publisher: ASME
+    year: '2009'
+  :file: data/asme-a112-4-1-2009.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: A112.4.14
+    publisher: ASME
+    year: '2022'
+    csa_number: B125.14
+  :file: data/asme-a112-4-14-csa-b125-14-2022.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: A112.4.3
+    publisher: ASME
+    year: '1999'
+  :file: data/asme-a112-4-3-1999.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: A112.4.4
+    publisher: ASME
+    year: '2017'
+  :file: data/asme-a112-4-4-2017.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: A112.6.1M
+    publisher: ASME
+    year: '1997'
+  :file: data/asme-a112-6-1m-1997.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: A112.6.2
+    publisher: ASME
+    year: '2017'
+  :file: data/asme-a112-6-2-2017.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: A112.6.3
+    publisher: ASME
+    year: '2022'
+    csa_number: B79.3
+  :file: data/asme-a112-6-3-csa-b79-3-2022.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: A112.6.4
+    publisher: ASME
+    year: '2022'
+    csa_number: B79.4
+  :file: data/asme-a112-6-4-csa-b79-4-2022.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: A112.6.7
+    publisher: ASME
+    year: '2022'
+    csa_number: B79.7
+  :file: data/asme-a112-6-7-csa-b79-7-2022.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: A112.6.8
+    publisher: ASME
+    year: '2022'
+    csa_number: B79.8
+  :file: data/asme-a112-6-8-csa-b79-8-2022.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: A112.6.9
+    publisher: ASME
+    year: '2022'
+    csa_number: B79.9
+  :file: data/asme-a112-6-9-csa-b79-9-2022.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: A120.1
+    publisher: ASME
+    year: '2008'
+  :file: data/asme-a120-1-2008.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: A120.1
+    publisher: ASME
+    year: '2014'
+  :file: data/asme-a120-1-2014.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: A120.1
+    publisher: ASME
+    year: '2021'
+  :file: data/asme-a120-1-2021.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: A13.1
+    publisher: ASME
+    year: '2007'
+  :file: data/asme-a13-1-2007.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: A13.1
+    publisher: ASME
+    year: '2015'
+  :file: data/asme-a13-1-2015.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: A13.1
+    publisher: ASME
+    year: '2020'
+  :file: data/asme-a13-1-2020.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: A13.1
+    publisher: ASME
+    year: '2023'
+  :file: data/asme-a13-1-2023.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: A13.1
+    publisher: ASME
+    year: '2026'
+  :file: data/asme-a13-1-2026.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: A17.1
+    publisher: ASME
+    year: '2007'
+    csa_number: B44
+  :file: data/asme-a17-1-csa-b44-2007.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: A17.1
+    publisher: ASME
+    year: '2010'
+    csa_number: B44
+  :file: data/asme-a17-1-csa-b44-2010.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: A17.1
+    publisher: ASME
+    year: '2013'
+    csa_number: B44
+  :file: data/asme-a17-1-csa-b44-2013.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: A17.1
+    publisher: ASME
+    year: '2016'
+    csa_number: B44
+  :file: data/asme-a17-1-csa-b44-2016.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: A17.1
+    publisher: ASME
+    year: '2019'
+    csa_number: B44
+  :file: data/asme-a17-1-csa-b44-2019.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: A17.1
+    publisher: ASME
+    year: '2022'
+    csa_number: B44
+  :file: data/asme-a17-1-csa-b44-2022.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: A17.1
+    publisher: ASME
+    year: '2025'
+    csa_number: B44
+  :file: data/asme-a17-1-csa-b44-2025.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: A17.1
+    publisher: ASME
+    year: '2010'
+    csa_number: B44
+    handbook: true
+  :file: data/asme-a17-1-csa-b44-handbook-2010.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: A17.1
+    publisher: ASME
+    year: '2013'
+    csa_number: B44
+    handbook: true
+  :file: data/asme-a17-1-csa-b44-handbook-2013.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: A17.1
+    publisher: ASME
+    year: '2016'
+    csa_number: B44
+    handbook: true
+  :file: data/asme-a17-1-csa-b44-handbook-2016.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: A17.1
+    publisher: ASME
+    year: '2019'
+    csa_number: B44
+    handbook: true
+  :file: data/asme-a17-1-csa-b44-handbook-2019.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: A17.1
+    publisher: ASME
+    year: '2022'
+    csa_number: B44
+    handbook: true
+  :file: data/asme-a17-1-csa-b44-handbook-2022.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: A17.2
+    publisher: ASME
+    year: '2010'
+  :file: data/asme-a17-2-2010.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: A17.2
+    publisher: ASME
+    year: '2012'
+  :file: data/asme-a17-2-2012.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: A17.2
+    publisher: ASME
+    year: '2014'
+  :file: data/asme-a17-2-2014.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: A17.2
+    publisher: ASME
+    year: '2017'
+  :file: data/asme-a17-2-2017.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: A17.2
+    publisher: ASME
+    year: '2020'
+  :file: data/asme-a17-2-2020.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: A17.2
+    publisher: ASME
+    year: '2023'
+  :file: data/asme-a17-2-2023.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: A17.3
+    publisher: ASME
+    year: '2008'
+  :file: data/asme-a17-3-2008.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: A17.3
+    publisher: ASME
+    year: '2011'
+  :file: data/asme-a17-3-2011.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: A17.3
+    publisher: ASME
+    year: '2015'
+  :file: data/asme-a17-3-2015.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: A17.3
+    publisher: ASME
+    year: '2017'
+  :file: data/asme-a17-3-2017.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: A17.3
+    publisher: ASME
+    year: '2020'
+  :file: data/asme-a17-3-2020.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: A17.3
+    publisher: ASME
+    year: '2023'
+  :file: data/asme-a17-3-2023.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: A17.4
+    publisher: ASME
+    year: '2015'
+  :file: data/asme-a17-4-2015.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: A17.5
+    publisher: ASME
+    year: '2011'
+    csa_number: B44.1
+  :file: data/asme-a17-5-csa-b44-1-2011.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: A17.5
+    publisher: ASME
+    year: '2014'
+    csa_number: B44.1
+  :file: data/asme-a17-5-csa-b44-1-2014.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: A17.5
+    publisher: ASME
+    year: '2019'
+    csa_number: B44.1
+  :file: data/asme-a17-5-csa-b44-1-2019.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: A17.5
+    publisher: ASME
+    year: '2025'
+    csa_number: B44.1
+  :file: data/asme-a17-5-csa-b44-1-2025.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: A17.6
+    publisher: ASME
+    year: '2010'
+  :file: data/asme-a17-6-2010.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: A17.6
+    publisher: ASME
+    year: '2017'
+  :file: data/asme-a17-6-2017.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: A17.6
+    publisher: ASME
+    year: '2022'
+  :file: data/asme-a17-6-2022.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: A17.7
+    publisher: ASME
+    year: '2007'
+    csa_number: B44.7
+  :file: data/asme-a17-7-csa-b44-7-2007.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: A17.7
+    publisher: ASME
+    year: '2025'
+    csa_number: B44.7
+  :file: data/asme-a17-7-csa-b44-7-2025.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: A17.8
+    publisher: ASME
+    year: '2016'
+    csa_number: B44.8
+  :file: data/asme-a17-8-csa-b44-8-2016.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: A17.8
+    publisher: ASME
+    year: '2021'
+    csa_number: B44.8
+  :file: data/asme-a17-8-csa-b44-8-2021.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: A17.9
+    publisher: ASME
+    year: '2023'
+  :file: data/asme-a17-9-2023.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: A18.1
+    publisher: ASME
+    year: '2008'
+  :file: data/asme-a18-1-2008.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: A18.1
+    publisher: ASME
+    year: '2011'
+  :file: data/asme-a18-1-2011.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: A18.1
+    publisher: ASME
+    year: '2014'
+  :file: data/asme-a18-1-2014.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: A18.1
+    publisher: ASME
+    year: '2017'
+  :file: data/asme-a18-1-2017.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: A18.1
+    publisher: ASME
+    year: '2020'
+  :file: data/asme-a18-1-2020.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: A18.1
+    publisher: ASME
+    year: '2023'
+  :file: data/asme-a18-1-2023.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: A90.1
+    publisher: ASME
+    year: '2015'
+  :file: data/asme-a90-1-2015.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: A90.1
+    publisher: ASME
+    year: '2023'
+  :file: data/asme-a90-1-2023.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: AED-1
+    publisher: ASME
+    year: '2018'
+  :file: data/asme-aed-1-2018.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: AED-1
+    publisher: ASME
+    year: '2023'
+  :file: data/asme-aed-1-2023.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: AG-1
+    publisher: ASME
+    year: '2015'
+  :file: data/asme-ag-1-2015.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: AG-1
+    publisher: ASME
+    year: '2017'
+  :file: data/asme-ag-1-2017.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: AG-1
+    publisher: ASME
+    year: '2019'
+  :file: data/asme-ag-1-2019.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: AG-1
+    publisher: ASME
+    year: '2023'
+  :file: data/asme-ag-1-2023.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: ANDE-1
+    publisher: ASME
+    year: '2015'
+  :file: data/asme-ande-1-2015.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: ANDE-1
+    publisher: ASME
+    year: '2020'
+  :file: data/asme-ande-1-2020.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: ANDE-1
+    publisher: ASME
+    year: '2026'
+  :file: data/asme-ande-1-2026.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: ASP
+    publisher: ASME
+    year: '2010'
+  :file: data/asme-asp-2010.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B1.1
+    publisher: ASME
+    year: '2019'
+  :file: data/asme-b1-1-2019.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B1.1
+    publisher: ASME
+    year: '2024'
+  :file: data/asme-b1-1-2024.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B1.10M
+    publisher: ASME
+    year: '2004'
+  :file: data/asme-b1-10m-2004.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B1.11
+    publisher: ASME
+    year: '1958'
+  :file: data/asme-b1-11-1958.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B1.12
+    publisher: ASME
+    year: '1987'
+  :file: data/asme-b1-12-1987.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B1.13M
+    publisher: ASME
+    year: '2005'
+  :file: data/asme-b1-13m-2005.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B1.15
+    publisher: ASME
+    year: '1995'
+  :file: data/asme-b1-15-1995.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B1.16M
+    publisher: ASME
+    year: '1984'
+  :file: data/asme-b1-16m-1984.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B1.2
+    publisher: ASME
+    year: '1983'
+  :file: data/asme-b1-2-1983.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B1.2
+    publisher: ASME
+    year: '2025'
+  :file: data/asme-b1-2-2025.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B1.20.1
+    publisher: ASME
+    year: '1983'
+  :file: data/asme-b1-20-1-1983.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B1.20.1
+    publisher: ASME
+    year: '2013'
+  :file: data/asme-b1-20-1-2013.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B1.20.3
+    publisher: ASME
+    year: '1976'
+  :file: data/asme-b1-20-3-1976.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B1.20.5
+    publisher: ASME
+    year: '1991'
+  :file: data/asme-b1-20-5-1991.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B1.20.7
+    publisher: ASME
+    year: '1991'
+  :file: data/asme-b1-20-7-1991.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B1.21M
+    publisher: ASME
+    year: '1997'
+  :file: data/asme-b1-21m-1997.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B1.22M
+    publisher: ASME
+    year: '1985'
+  :file: data/asme-b1-22m-1985.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B1.25
+    publisher: ASME
+    year: '2019'
+  :file: data/asme-b1-25-2019.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B1.3
+    publisher: ASME
+    year: '2007'
+  :file: data/asme-b1-3-2007.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B1.30
+    publisher: ASME
+    year: '2002'
+  :file: data/asme-b1-30-2002.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B1.30
+    publisher: ASME
+    year: '2024'
+  :file: data/asme-b1-30-2024.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B1.5
+    publisher: ASME
+    year: '1997'
+  :file: data/asme-b1-5-1997.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B1.7
+    publisher: ASME
+    year: '2006'
+  :file: data/asme-b1-7-2006.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B1.8
+    publisher: ASME
+    year: '1988'
+  :file: data/asme-b1-8-1988.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B1.9
+    publisher: ASME
+    year: '1973'
+  :file: data/asme-b1-9-1973.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B107.100
+    publisher: ASME
+    year: '2023'
+  :file: data/asme-b107-100-2023.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B107.110
+    publisher: ASME
+    year: '2019'
+  :file: data/asme-b107-110-2019.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B107.14M
+    publisher: ASME
+    year: '1994'
+  :file: data/asme-b107-14m-1994.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B107.17
+    publisher: ASME
+    year: '2020'
+  :file: data/asme-b107-17-2020.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B107.300
+    publisher: ASME
+    year: '2021'
+  :file: data/asme-b107-300-2021.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B107.4
+    publisher: ASME
+    year: '2019'
+  :file: data/asme-b107-4-2019.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B107.400
+    publisher: ASME
+    year: '2018'
+  :file: data/asme-b107-400-2018.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B107.410
+    publisher: ASME
+    year: '2018'
+  :file: data/asme-b107-410-2018.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B107.500
+    publisher: ASME
+    year: '2020'
+  :file: data/asme-b107-500-2020.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B107.56
+    publisher: ASME
+    year: '2018'
+  :file: data/asme-b107-56-2018.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B107.600
+    publisher: ASME
+    year: '2016'
+  :file: data/asme-b107-600-2016.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B133.3
+    publisher: ASME
+    year: '1981'
+  :file: data/asme-b133-3-1981.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B133.4
+    publisher: ASME
+    year: '1978'
+  :file: data/asme-b133-4-1978.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B133.7M
+    publisher: ASME
+    year: '1985'
+  :file: data/asme-b133-7m-1985.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B133.8
+    publisher: ASME
+    year: '2011'
+  :file: data/asme-b133-8-2011.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B133.9
+    publisher: ASME
+    year: '1994'
+  :file: data/asme-b133-9-1994.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B16.1
+    publisher: ASME
+    year: '2005'
+  :file: data/asme-b16-1-2005.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B16.1
+    publisher: ASME
+    year: '2015'
+  :file: data/asme-b16-1-2015.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B16.1
+    publisher: ASME
+    year: '2020'
+  :file: data/asme-b16-1-2020.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B16.1
+    publisher: ASME
+    year: '2026'
+  :file: data/asme-b16-1-2026.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B16.10
+    publisher: ASME
+    year: '2009'
+  :file: data/asme-b16-10-2009.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B16.10
+    publisher: ASME
+    year: '2017'
+  :file: data/asme-b16-10-2017.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B16.10
+    publisher: ASME
+    year: '2022'
+  :file: data/asme-b16-10-2022.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B16.11
+    publisher: ASME
+    year: '2005'
+  :file: data/asme-b16-11-2005.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B16.11
+    publisher: ASME
+    year: '2011'
+  :file: data/asme-b16-11-2011.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B16.11
+    publisher: ASME
+    year: '2016'
+  :file: data/asme-b16-11-2016.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B16.11
+    publisher: ASME
+    year: '2021'
+  :file: data/asme-b16-11-2021.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B16.12
+    publisher: ASME
+    year: '2009'
+  :file: data/asme-b16-12-2009.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B16.12
+    publisher: ASME
+    year: '2019'
+  :file: data/asme-b16-12-2019.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B16.12
+    publisher: ASME
+    year: '2025'
+  :file: data/asme-b16-12-2025.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B16.14
+    publisher: ASME
+    year: '2018'
+  :file: data/asme-b16-14-2018.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B16.14
+    publisher: ASME
+    year: '2024'
+  :file: data/asme-b16-14-2024.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B16.15
+    publisher: ASME
+    year: '2006'
+  :file: data/asme-b16-15-2006.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B16.15
+    publisher: ASME
+    year: '2011'
+  :file: data/asme-b16-15-2011.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B16.15
+    publisher: ASME
+    year: '2013'
+  :file: data/asme-b16-15-2013.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B16.15
+    publisher: ASME
+    year: '2018'
+  :file: data/asme-b16-15-2018.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B16.15
+    publisher: ASME
+    year: '2024'
+  :file: data/asme-b16-15-2024.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B16.18
+    publisher: ASME
+    year: '2018'
+  :file: data/asme-b16-18-2018.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B16.18
+    publisher: ASME
+    year: '2021'
+  :file: data/asme-b16-18-2021.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B16.20
+    publisher: ASME
+    year: '2000'
+  :file: data/asme-b16-20-2000.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B16.20
+    publisher: ASME
+    year: '2012'
+  :file: data/asme-b16-20-2012.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B16.20
+    publisher: ASME
+    year: '2017'
+  :file: data/asme-b16-20-2017.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B16.20
+    publisher: ASME
+    year: '2023'
+  :file: data/asme-b16-20-2023.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B16.21
+    publisher: ASME
+    year: '2011'
+  :file: data/asme-b16-21-2011.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B16.21
+    publisher: ASME
+    year: '2016'
+  :file: data/asme-b16-21-2016.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B16.21
+    publisher: ASME
+    year: '2021'
+  :file: data/asme-b16-21-2021.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B16.22
+    publisher: ASME
+    year: '2001'
+  :file: data/asme-b16-22-2001.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B16.22
+    publisher: ASME
+    year: '2012'
+  :file: data/asme-b16-22-2012.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B16.22
+    publisher: ASME
+    year: '2013'
+  :file: data/asme-b16-22-2013.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B16.22
+    publisher: ASME
+    year: '2018'
+  :file: data/asme-b16-22-2018.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B16.22
+    publisher: ASME
+    year: '2021'
+  :file: data/asme-b16-22-2021.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B16.23
+    publisher: ASME
+    year: '2016'
+  :file: data/asme-b16-23-2016.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B16.24
+    publisher: ASME
+    year: '2016'
+  :file: data/asme-b16-24-2016.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B16.24
+    publisher: ASME
+    year: '2021'
+  :file: data/asme-b16-24-2021.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B16.25
+    publisher: ASME
+    year: '1997'
+  :file: data/asme-b16-25-1997.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B16.25
+    publisher: ASME
+    year: '2017'
+  :file: data/asme-b16-25-2017.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B16.25
+    publisher: ASME
+    year: '2022'
+  :file: data/asme-b16-25-2022.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B16.26
+    publisher: ASME
+    year: '2018'
+  :file: data/asme-b16-26-2018.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B16.26
+    publisher: ASME
+    year: '2024'
+  :file: data/asme-b16-26-2024.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B16.29
+    publisher: ASME
+    year: '2007'
+  :file: data/asme-b16-29-2007.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B16.29
+    publisher: ASME
+    year: '2017'
+  :file: data/asme-b16-29-2017.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B16.29
+    publisher: ASME
+    year: '2022'
+  :file: data/asme-b16-29-2022.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B16.3
+    publisher: ASME
+    year: '2016'
+  :file: data/asme-b16-3-2016.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B16.3
+    publisher: ASME
+    year: '2021'
+  :file: data/asme-b16-3-2021.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B16.33
+    publisher: ASME
+    year: '2012'
+  :file: data/asme-b16-33-2012.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B16.33
+    publisher: ASME
+    year: '2024'
+  :file: data/asme-b16-33-2024.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B16.34
+    publisher: ASME
+    year: '2004'
+  :file: data/asme-b16-34-2004.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B16.34
+    publisher: ASME
+    year: '2017'
+  :file: data/asme-b16-34-2017.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B16.34
+    publisher: ASME
+    year: '2020'
+  :file: data/asme-b16-34-2020.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B16.34
+    publisher: ASME
+    year: '2025'
+  :file: data/asme-b16-34-2025.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B16.36
+    publisher: ASME
+    year: '2015'
+  :file: data/asme-b16-36-2015.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B16.36
+    publisher: ASME
+    year: '2020'
+  :file: data/asme-b16-36-2020.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B16.36
+    publisher: ASME
+    year: '2025'
+  :file: data/asme-b16-36-2025.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B16.38
+    publisher: ASME
+    year: '2012'
+  :file: data/asme-b16-38-2012.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B16.38
+    publisher: ASME
+    year: '2023'
+  :file: data/asme-b16-38-2023.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B16.39
+    publisher: ASME
+    year: '2009'
+  :file: data/asme-b16-39-2009.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B16.39
+    publisher: ASME
+    year: '2014'
+  :file: data/asme-b16-39-2014.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B16.39
+    publisher: ASME
+    year: '2019'
+  :file: data/asme-b16-39-2019.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B16.39
+    publisher: ASME
+    year: '2025'
+  :file: data/asme-b16-39-2025.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B16.4
+    publisher: ASME
+    year: '2016'
+  :file: data/asme-b16-4-2016.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B16.4
+    publisher: ASME
+    year: '2021'
+  :file: data/asme-b16-4-2021.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B16.40
+    publisher: ASME
+    year: '2008'
+  :file: data/asme-b16-40-2008.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B16.40
+    publisher: ASME
+    year: '2019'
+  :file: data/asme-b16-40-2019.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B16.40
+    publisher: ASME
+    year: '2024'
+  :file: data/asme-b16-40-2024.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B16.42
+    publisher: ASME
+    year: '2011'
+  :file: data/asme-b16-42-2011.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B16.42
+    publisher: ASME
+    year: '2016'
+  :file: data/asme-b16-42-2016.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B16.42
+    publisher: ASME
+    year: '2021'
+  :file: data/asme-b16-42-2021.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B16.44
+    publisher: ASME
+    year: '2002'
+  :file: data/asme-b16-44-2002.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B16.44
+    publisher: ASME
+    year: '2012'
+  :file: data/asme-b16-44-2012.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B16.44
+    publisher: ASME
+    year: '2023'
+  :file: data/asme-b16-44-2023.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B16.47
+    publisher: ASME
+    year: '2006'
+  :file: data/asme-b16-47-2006.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B16.47
+    publisher: ASME
+    year: '2011'
+  :file: data/asme-b16-47-2011.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B16.47
+    publisher: ASME
+    year: '2017'
+  :file: data/asme-b16-47-2017.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B16.47
+    publisher: ASME
+    year: '2020'
+  :file: data/asme-b16-47-2020.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B16.47
+    publisher: ASME
+    year: '2025'
+  :file: data/asme-b16-47-2025.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B16.48
+    publisher: ASME
+    year: '2015'
+  :file: data/asme-b16-48-2015.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B16.48
+    publisher: ASME
+    year: '2020'
+  :file: data/asme-b16-48-2020.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B16.48
+    publisher: ASME
+    year: '2025'
+  :file: data/asme-b16-48-2025.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B16.49
+    publisher: ASME
+    year: '2017'
+  :file: data/asme-b16-49-2017.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B16.49
+    publisher: ASME
+    year: '2023'
+  :file: data/asme-b16-49-2023.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B16.5
+    publisher: ASME
+    year: '2003'
+  :file: data/asme-b16-5-2003.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B16.5
+    publisher: ASME
+    year: '2013'
+  :file: data/asme-b16-5-2013.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B16.5
+    publisher: ASME
+    year: '2017'
+  :file: data/asme-b16-5-2017.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B16.5
+    publisher: ASME
+    year: '2020'
+  :file: data/asme-b16-5-2020.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B16.5
+    publisher: ASME
+    year: '2025'
+  :file: data/asme-b16-5-2025.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B16.50
+    publisher: ASME
+    year: '2001'
+  :file: data/asme-b16-50-2001.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B16.50
+    publisher: ASME
+    year: '2013'
+  :file: data/asme-b16-50-2013.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B16.50
+    publisher: ASME
+    year: '2018'
+  :file: data/asme-b16-50-2018.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B16.50
+    publisher: ASME
+    year: '2021'
+  :file: data/asme-b16-50-2021.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B16.51
+    publisher: ASME
+    year: '2011'
+  :file: data/asme-b16-51-2011.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B16.51
+    publisher: ASME
+    year: '2013'
+  :file: data/asme-b16-51-2013.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B16.51
+    publisher: ASME
+    year: '2018'
+  :file: data/asme-b16-51-2018.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B16.51
+    publisher: ASME
+    year: '2021'
+  :file: data/asme-b16-51-2021.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B16.52
+    publisher: ASME
+    year: '2018'
+  :file: data/asme-b16-52-2018.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B16.52
+    publisher: ASME
+    year: '2024'
+  :file: data/asme-b16-52-2024.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B16.9
+    publisher: ASME
+    year: '2003'
+  :file: data/asme-b16-9-2003.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B16.9
+    publisher: ASME
+    year: '2007'
+  :file: data/asme-b16-9-2007.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B16.9
+    publisher: ASME
+    year: '2012'
+  :file: data/asme-b16-9-2012.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B16.9
+    publisher: ASME
+    year: '2018'
+  :file: data/asme-b16-9-2018.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B16.9
+    publisher: ASME
+    year: '2024'
+  :file: data/asme-b16-9-2024.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B17.1
+    publisher: ASME
+    year: '1967'
+  :file: data/asme-b17-1-1967.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B17.2
+    publisher: ASME
+    year: '1967'
+  :file: data/asme-b17-2-1967.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B18.1.1
+    publisher: ASME
+    year: '1972'
+  :file: data/asme-b18-1-1-1972.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B18.1.2
+    publisher: ASME
+    year: '1972'
+  :file: data/asme-b18-1-2-1972.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B18.1.3M
+    publisher: ASME
+    year: '1983'
+  :file: data/asme-b18-1-3m-1983.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B18.10
+    publisher: ASME
+    year: '2006'
+  :file: data/asme-b18-10-2006.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B18.11
+    publisher: ASME
+    year: '1961'
+  :file: data/asme-b18-11-1961.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B18.12
+    publisher: ASME
+    year: '2012'
+  :file: data/asme-b18-12-2012.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B18.12
+    publisher: ASME
+    year: '2020'
+  :file: data/asme-b18-12-2020.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B18.13
+    publisher: ASME
+    year: '2017'
+  :file: data/asme-b18-13-2017.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B18.13.1M
+    publisher: ASME
+    year: '2011'
+  :file: data/asme-b18-13-1m-2011.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B18.15
+    publisher: ASME
+    year: '2015'
+  :file: data/asme-b18-15-2015.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B18.15
+    publisher: ASME
+    year: '2025'
+  :file: data/asme-b18-15-2025.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B18.16.4
+    publisher: ASME
+    year: '2008'
+  :file: data/asme-b18-16-4-2008.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B18.16.6
+    publisher: ASME
+    year: '2017'
+  :file: data/asme-b18-16-6-2017.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B18.16M
+    publisher: ASME
+    year: '2004'
+  :file: data/asme-b18-16m-2004.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B18.18
+    publisher: ASME
+    year: '2017'
+  :file: data/asme-b18-18-2017.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B18.18.1
+    publisher: ASME
+    year: '1987'
+  :file: data/asme-b18-18-1-1987.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B18.2.1
+    publisher: ASME
+    year: '2012'
+  :file: data/asme-b18-2-1-2012.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B18.2.2
+    publisher: ASME
+    year: '2015'
+  :file: data/asme-b18-2-2-2015.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B18.2.2
+    publisher: ASME
+    year: '2022'
+  :file: data/asme-b18-2-2-2022.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B18.2.3.1M
+    publisher: ASME
+    year: '1999'
+  :file: data/asme-b18-2-3-1m-1999.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B18.2.3.2M
+    publisher: ASME
+    year: '2005'
+  :file: data/asme-b18-2-3-2m-2005.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B18.2.3.4M
+    publisher: ASME
+    year: '2001'
+  :file: data/asme-b18-2-3-4m-2001.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B18.2.3.5M
+    publisher: ASME
+    year: '1979'
+  :file: data/asme-b18-2-3-5m-1979.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B18.2.3.6M
+    publisher: ASME
+    year: '1979'
+  :file: data/asme-b18-2-3-6m-1979.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B18.2.3.9M
+    publisher: ASME
+    year: '2001'
+  :file: data/asme-b18-2-3-9m-2001.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B18.2.5M
+    publisher: ASME
+    year: '2013'
+  :file: data/asme-b18-2-5m-2013.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B18.2.6
+    publisher: ASME
+    year: '2019'
+  :file: data/asme-b18-2-6-2019.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B18.2.6M
+    publisher: ASME
+    year: '2012'
+  :file: data/asme-b18-2-6m-2012.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B18.2.8
+    publisher: ASME
+    year: '1999'
+  :file: data/asme-b18-2-8-1999.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B18.2.9
+    publisher: ASME
+    year: '2010'
+  :file: data/asme-b18-2-9-2010.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B18.21.1
+    publisher: ASME
+    year: '2009'
+  :file: data/asme-b18-21-1-2009.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B18.21.3
+    publisher: ASME
+    year: '2008'
+  :file: data/asme-b18-21-3-2008.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B18.22M
+    publisher: ASME
+    year: '1981'
+  :file: data/asme-b18-22m-1981.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B18.24
+    publisher: ASME
+    year: '2023'
+  :file: data/asme-b18-24-2023.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B18.27
+    publisher: ASME
+    year: '1998'
+  :file: data/asme-b18-27-1998.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B18.29.1
+    publisher: ASME
+    year: '2010'
+  :file: data/asme-b18-29-1-2010.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B18.29.2M
+    publisher: ASME
+    year: '2005'
+  :file: data/asme-b18-29-2m-2005.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B18.3
+    publisher: ASME
+    year: '2012'
+  :file: data/asme-b18-3-2012.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B18.3
+    publisher: ASME
+    year: '2026'
+  :file: data/asme-b18-3-2026.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B18.3.1M
+    publisher: ASME
+    year: '1986'
+  :file: data/asme-b18-3-1m-1986.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B18.3.2M
+    publisher: ASME
+    year: '1979'
+  :file: data/asme-b18-3-2m-1979.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B18.3.3M
+    publisher: ASME
+    year: '1986'
+  :file: data/asme-b18-3-3m-1986.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B18.3.4M
+    publisher: ASME
+    year: '1986'
+  :file: data/asme-b18-3-4m-1986.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B18.3.5M
+    publisher: ASME
+    year: '1986'
+  :file: data/asme-b18-3-5m-1986.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B18.3.6M
+    publisher: ASME
+    year: '1986'
+  :file: data/asme-b18-3-6m-1986.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B18.30.1M
+    publisher: ASME
+    year: '2000'
+  :file: data/asme-b18-30-1m-2000.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B18.31.1M
+    publisher: ASME
+    year: '2008'
+  :file: data/asme-b18-31-1m-2008.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B18.31.2
+    publisher: ASME
+    year: '2014'
+  :file: data/asme-b18-31-2-2014.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B18.31.3
+    publisher: ASME
+    year: '2014'
+  :file: data/asme-b18-31-3-2014.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B18.31.4M
+    publisher: ASME
+    year: '2009'
+  :file: data/asme-b18-31-4m-2009.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B18.31.5
+    publisher: ASME
+    year: '2011'
+  :file: data/asme-b18-31-5-2011.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B18.5
+    publisher: ASME
+    year: '2012'
+  :file: data/asme-b18-5-2012.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B18.5.2.1M
+    publisher: ASME
+    year: '2006'
+  :file: data/asme-b18-5-2-1m-2006.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B18.6.1
+    publisher: ASME
+    year: '1981'
+  :file: data/asme-b18-6-1-1981.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B18.6.2
+    publisher: ASME
+    year: '2020'
+  :file: data/asme-b18-6-2-2020.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B18.6.3
+    publisher: ASME
+    year: '2013'
+  :file: data/asme-b18-6-3-2013.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B18.6.3
+    publisher: ASME
+    year: '2024'
+  :file: data/asme-b18-6-3-2024.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B18.6.4
+    publisher: ASME
+    year: '1998'
+  :file: data/asme-b18-6-4-1998.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B18.6.8
+    publisher: ASME
+    year: '2010'
+  :file: data/asme-b18-6-8-2010.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B18.6.9
+    publisher: ASME
+    year: '2010'
+  :file: data/asme-b18-6-9-2010.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B18.7
+    publisher: ASME
+    year: '2007'
+  :file: data/asme-b18-7-2007.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B18.7.1M
+    publisher: ASME
+    year: '2007'
+  :file: data/asme-b18-7-1m-2007.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B18.8.1
+    publisher: ASME
+    year: '2014'
+  :file: data/asme-b18-8-1-2014.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B18.8.2
+    publisher: ASME
+    year: '2020'
+  :file: data/asme-b18-8-2-2020.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B18.8.2
+    publisher: ASME
+    year: '2026'
+  :file: data/asme-b18-8-2-2026.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B18.8.200M
+    publisher: ASME
+    year: '2000'
+  :file: data/asme-b18-8-200m-2000.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B18.9
+    publisher: ASME
+    year: '2012'
+  :file: data/asme-b18-9-2012.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B20.1
+    publisher: ASME
+    year: '2003'
+  :file: data/asme-b20-1-2003.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B20.1
+    publisher: ASME
+    year: '2009'
+  :file: data/asme-b20-1-2009.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B20.1
+    publisher: ASME
+    year: '2012'
+  :file: data/asme-b20-1-2012.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B20.1
+    publisher: ASME
+    year: '2015'
+  :file: data/asme-b20-1-2015.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B20.1
+    publisher: ASME
+    year: '2018'
+  :file: data/asme-b20-1-2018.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B20.1
+    publisher: ASME
+    year: '2021'
+  :file: data/asme-b20-1-2021.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B20.1
+    publisher: ASME
+    year: '2024'
+  :file: data/asme-b20-1-2024.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B27.6
+    publisher: ASME
+    year: '1972'
+  :file: data/asme-b27-6-1972.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B27.7
+    publisher: ASME
+    year: '1977'
+  :file: data/asme-b27-7-1977.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B29.1
+    publisher: ASME
+    year: '2011'
+  :file: data/asme-b29-1-2011.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B29.100
+    publisher: ASME
+    year: '2011'
+  :file: data/asme-b29-100-2011.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B29.10M
+    publisher: ASME
+    year: '1997'
+  :file: data/asme-b29-10m-1997.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B29.12M
+    publisher: ASME
+    year: '1997'
+  :file: data/asme-b29-12m-1997.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B29.15M
+    publisher: ASME
+    year: '1997'
+  :file: data/asme-b29-15m-1997.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B29.200
+    publisher: ASME
+    year: '2001'
+  :file: data/asme-b29-200-2001.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B29.22
+    publisher: ASME
+    year: '2001'
+  :file: data/asme-b29-22-2001.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B29.24
+    publisher: ASME
+    year: '2002'
+  :file: data/asme-b29-24-2002.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B29.26
+    publisher: ASME
+    year: '2013'
+  :file: data/asme-b29-26-2013.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B29.28
+    publisher: ASME
+    year: '2015'
+  :file: data/asme-b29-28-2015.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B29.2M
+    publisher: ASME
+    year: '2007'
+  :file: data/asme-b29-2m-2007.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B29.300
+    publisher: ASME
+    year: '2015'
+  :file: data/asme-b29-300-2015.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B29.8
+    publisher: ASME
+    year: '2010'
+  :file: data/asme-b29-8-2010.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B30.1
+    publisher: ASME
+    year: '2015'
+  :file: data/asme-b30-1-2015.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B30.1
+    publisher: ASME
+    year: '2020'
+  :file: data/asme-b30-1-2020.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B30.1
+    publisher: ASME
+    year: '2026'
+  :file: data/asme-b30-1-2026.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B30.10
+    publisher: ASME
+    year: '2009'
+  :file: data/asme-b30-10-2009.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B30.10
+    publisher: ASME
+    year: '2014'
+  :file: data/asme-b30-10-2014.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B30.10
+    publisher: ASME
+    year: '2019'
+  :file: data/asme-b30-10-2019.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B30.10
+    publisher: ASME
+    year: '2024'
+  :file: data/asme-b30-10-2024.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B30.12
+    publisher: ASME
+    year: '2011'
+  :file: data/asme-b30-12-2011.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B30.12
+    publisher: ASME
+    year: '2024'
+  :file: data/asme-b30-12-2024.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B30.13
+    publisher: ASME
+    year: '2011'
+  :file: data/asme-b30-13-2011.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B30.13
+    publisher: ASME
+    year: '2017'
+  :file: data/asme-b30-13-2017.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B30.13
+    publisher: ASME
+    year: '2022'
+  :file: data/asme-b30-13-2022.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B30.14
+    publisher: ASME
+    year: '2015'
+  :file: data/asme-b30-14-2015.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B30.14
+    publisher: ASME
+    year: '2025'
+  :file: data/asme-b30-14-2025.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B30.16
+    publisher: ASME
+    year: '2012'
+  :file: data/asme-b30-16-2012.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B30.16
+    publisher: ASME
+    year: '2017'
+  :file: data/asme-b30-16-2017.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B30.16
+    publisher: ASME
+    year: '2022'
+  :file: data/asme-b30-16-2022.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B30.17
+    publisher: ASME
+    year: '2015'
+  :file: data/asme-b30-17-2015.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B30.17
+    publisher: ASME
+    year: '2020'
+  :file: data/asme-b30-17-2020.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B30.17
+    publisher: ASME
+    year: '2026'
+  :file: data/asme-b30-17-2026.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B30.18
+    publisher: ASME
+    year: '2016'
+  :file: data/asme-b30-18-2016.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B30.18
+    publisher: ASME
+    year: '2021'
+  :file: data/asme-b30-18-2021.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B30.18
+    publisher: ASME
+    year: '2026'
+  :file: data/asme-b30-18-2026.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B30.19
+    publisher: ASME
+    year: '2016'
+  :file: data/asme-b30-19-2016.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B30.2
+    publisher: ASME
+    year: '2011'
+  :file: data/asme-b30-2-2011.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B30.2
+    publisher: ASME
+    year: '2016'
+  :file: data/asme-b30-2-2016.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B30.2
+    publisher: ASME
+    year: '2022'
+  :file: data/asme-b30-2-2022.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B30.20
+    publisher: ASME
+    year: '2010'
+  :file: data/asme-b30-20-2010.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B30.20
+    publisher: ASME
+    year: '2013'
+  :file: data/asme-b30-20-2013.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B30.20
+    publisher: ASME
+    year: '2018'
+  :file: data/asme-b30-20-2018.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B30.20
+    publisher: ASME
+    year: '2021'
+  :file: data/asme-b30-20-2021.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B30.20
+    publisher: ASME
+    year: '2025'
+  :file: data/asme-b30-20-2025.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B30.21
+    publisher: ASME
+    year: '2014'
+  :file: data/asme-b30-21-2014.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B30.21
+    publisher: ASME
+    year: '2025'
+  :file: data/asme-b30-21-2025.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B30.22
+    publisher: ASME
+    year: '2016'
+  :file: data/asme-b30-22-2016.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B30.22
+    publisher: ASME
+    year: '2023'
+  :file: data/asme-b30-22-2023.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B30.23
+    publisher: ASME
+    year: '2011'
+  :file: data/asme-b30-23-2011.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B30.23
+    publisher: ASME
+    year: '2016'
+  :file: data/asme-b30-23-2016.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B30.23
+    publisher: ASME
+    year: '2022'
+  :file: data/asme-b30-23-2022.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B30.24
+    publisher: ASME
+    year: '2018'
+  :file: data/asme-b30-24-2018.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B30.25
+    publisher: ASME
+    year: '2018'
+  :file: data/asme-b30-25-2018.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B30.26
+    publisher: ASME
+    year: '2010'
+  :file: data/asme-b30-26-2010.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B30.26
+    publisher: ASME
+    year: '2015'
+  :file: data/asme-b30-26-2015.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B30.26
+    publisher: ASME
+    year: '2026'
+  :file: data/asme-b30-26-2026.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B30.27
+    publisher: ASME
+    year: '2009'
+  :file: data/asme-b30-27-2009.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B30.27
+    publisher: ASME
+    year: '2014'
+  :file: data/asme-b30-27-2014.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B30.27
+    publisher: ASME
+    year: '2019'
+  :file: data/asme-b30-27-2019.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B30.27
+    publisher: ASME
+    year: '2025'
+  :file: data/asme-b30-27-2025.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B30.28
+    publisher: ASME
+    year: '2010'
+  :file: data/asme-b30-28-2010.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B30.28
+    publisher: ASME
+    year: '2015'
+  :file: data/asme-b30-28-2015.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B30.29
+    publisher: ASME
+    year: '2012'
+  :file: data/asme-b30-29-2012.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B30.29
+    publisher: ASME
+    year: '2018'
+  :file: data/asme-b30-29-2018.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B30.3
+    publisher: ASME
+    year: '2012'
+  :file: data/asme-b30-3-2012.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B30.3
+    publisher: ASME
+    year: '2016'
+  :file: data/asme-b30-3-2016.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B30.3
+    publisher: ASME
+    year: '2019'
+  :file: data/asme-b30-3-2019.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B30.3
+    publisher: ASME
+    year: '2025'
+  :file: data/asme-b30-3-2025.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B30.30
+    publisher: ASME
+    year: '2019'
+  :file: data/asme-b30-30-2019.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B30.30
+    publisher: ASME
+    year: '2023'
+  :file: data/asme-b30-30-2023.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B30.32
+    publisher: ASME
+    year: '2021'
+  :file: data/asme-b30-32-2021.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B30.4
+    publisher: ASME
+    year: '2010'
+  :file: data/asme-b30-4-2010.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B30.4
+    publisher: ASME
+    year: '2015'
+  :file: data/asme-b30-4-2015.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B30.4
+    publisher: ASME
+    year: '2020'
+  :file: data/asme-b30-4-2020.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B30.5
+    publisher: ASME
+    year: '2007'
+  :file: data/asme-b30-5-2007.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B30.5
+    publisher: ASME
+    year: '2011'
+  :file: data/asme-b30-5-2011.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B30.5
+    publisher: ASME
+    year: '2014'
+    language: SPANISH
+  :file: data/asme-b30-5-2014-spanish.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B30.5
+    publisher: ASME
+    year: '2014'
+  :file: data/asme-b30-5-2014.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B30.5
+    publisher: ASME
+    year: '2018'
+  :file: data/asme-b30-5-2018.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B30.5
+    publisher: ASME
+    year: '2021'
+  :file: data/asme-b30-5-2021.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B30.5
+    publisher: ASME
+    year: '2025'
+  :file: data/asme-b30-5-2025.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B30.6
+    publisher: ASME
+    year: '2015'
+  :file: data/asme-b30-6-2015.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B30.6
+    publisher: ASME
+    year: '2020'
+  :file: data/asme-b30-6-2020.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B30.6
+    publisher: ASME
+    year: '2025'
+  :file: data/asme-b30-6-2025.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B30.7
+    publisher: ASME
+    year: '2011'
+  :file: data/asme-b30-7-2011.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B30.7
+    publisher: ASME
+    year: '2016'
+  :file: data/asme-b30-7-2016.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B30.7
+    publisher: ASME
+    year: '2021'
+  :file: data/asme-b30-7-2021.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B30.7
+    publisher: ASME
+    year: '2026'
+  :file: data/asme-b30-7-2026.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B30.8
+    publisher: ASME
+    year: '2010'
+  :file: data/asme-b30-8-2010.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B30.8
+    publisher: ASME
+    year: '2015'
+  :file: data/asme-b30-8-2015.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B30.8
+    publisher: ASME
+    year: '2020'
+  :file: data/asme-b30-8-2020.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B30.9
+    publisher: ASME
+    year: '2010'
+  :file: data/asme-b30-9-2010.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B30.9
+    publisher: ASME
+    year: '2014'
+  :file: data/asme-b30-9-2014.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B30.9
+    publisher: ASME
+    year: '2018'
+  :file: data/asme-b30-9-2018.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B30.9
+    publisher: ASME
+    year: '2021'
+  :file: data/asme-b30-9-2021.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B30.9
+    publisher: ASME
+    year: '2025'
+  :file: data/asme-b30-9-2025.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B31.1
+    publisher: ASME
+    year: '2010'
+  :file: data/asme-b31-1-2010.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B31.1
+    publisher: ASME
+    year: '2012'
+  :file: data/asme-b31-1-2012.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B31.1
+    publisher: ASME
+    year: '2014'
+  :file: data/asme-b31-1-2014.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B31.1
+    publisher: ASME
+    year: '2016'
+  :file: data/asme-b31-1-2016.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B31.1
+    publisher: ASME
+    year: '2018'
+  :file: data/asme-b31-1-2018.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B31.1
+    publisher: ASME
+    year: '2020'
+  :file: data/asme-b31-1-2020.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B31.1
+    publisher: ASME
+    year: '2022'
+  :file: data/asme-b31-1-2022.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B31.1
+    publisher: ASME
+    year: '2024'
+  :file: data/asme-b31-1-2024.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B31.1
+    publisher: ASME
+    year: '2026'
+  :file: data/asme-b31-1-2026.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B31.11
+    publisher: ASME
+    year: '2002'
+  :file: data/asme-b31-11-2002.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B31.12
+    publisher: ASME
+    year: '2011'
+  :file: data/asme-b31-12-2011.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B31.12
+    publisher: ASME
+    year: '2014'
+  :file: data/asme-b31-12-2014.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B31.12
+    publisher: ASME
+    year: '2019'
+  :file: data/asme-b31-12-2019.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B31.12
+    publisher: ASME
+    year: '2023'
+  :file: data/asme-b31-12-2023.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B31.3
+    publisher: ASME
+    year: '2006'
+  :file: data/asme-b31-3-2006.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B31.3
+    publisher: ASME
+    year: '2008'
+  :file: data/asme-b31-3-2008.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B31.3
+    publisher: ASME
+    year: '2010'
+  :file: data/asme-b31-3-2010.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B31.3
+    publisher: ASME
+    year: '2012'
+  :file: data/asme-b31-3-2012.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B31.3
+    publisher: ASME
+    year: '2014'
+  :file: data/asme-b31-3-2014.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B31.3
+    publisher: ASME
+    year: '2016'
+  :file: data/asme-b31-3-2016.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B31.3
+    publisher: ASME
+    year: '2018'
+  :file: data/asme-b31-3-2018.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B31.3
+    publisher: ASME
+    year: '2020'
+  :file: data/asme-b31-3-2020.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B31.3
+    publisher: ASME
+    year: '2022'
+  :file: data/asme-b31-3-2022.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B31.3
+    publisher: ASME
+    year: '2024'
+  :file: data/asme-b31-3-2024.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B31.4
+    publisher: ASME
+    year: '2006'
+  :file: data/asme-b31-4-2006.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B31.4
+    publisher: ASME
+    year: '2009'
+  :file: data/asme-b31-4-2009.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B31.4
+    publisher: ASME
+    year: '2012'
+  :file: data/asme-b31-4-2012.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B31.4
+    publisher: ASME
+    year: '2016'
+  :file: data/asme-b31-4-2016.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B31.4
+    publisher: ASME
+    year: '2019'
+  :file: data/asme-b31-4-2019.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B31.4
+    publisher: ASME
+    year: '2022'
+  :file: data/asme-b31-4-2022.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B31.4
+    publisher: ASME
+    year: '2025'
+  :file: data/asme-b31-4-2025.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B31.5
+    publisher: ASME
+    year: '2013'
+  :file: data/asme-b31-5-2013.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B31.5
+    publisher: ASME
+    year: '2016'
+  :file: data/asme-b31-5-2016.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B31.5
+    publisher: ASME
+    year: '2019'
+  :file: data/asme-b31-5-2019.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B31.5
+    publisher: ASME
+    year: '2022'
+  :file: data/asme-b31-5-2022.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B31.8
+    publisher: ASME
+    year: '2007'
+  :file: data/asme-b31-8-2007.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B31.8
+    publisher: ASME
+    year: '2012'
+  :file: data/asme-b31-8-2012.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B31.8
+    publisher: ASME
+    year: '2014'
+  :file: data/asme-b31-8-2014.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B31.8
+    publisher: ASME
+    year: '2016'
+    language: SPANISH
+  :file: data/asme-b31-8-2016-spanish.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B31.8
+    publisher: ASME
+    year: '2016'
+  :file: data/asme-b31-8-2016.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B31.8
+    publisher: ASME
+    year: '2018'
+  :file: data/asme-b31-8-2018.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B31.8
+    publisher: ASME
+    year: '2020'
+  :file: data/asme-b31-8-2020.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B31.8
+    publisher: ASME
+    year: '2022'
+  :file: data/asme-b31-8-2022.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B31.8
+    publisher: ASME
+    year: '2025'
+  :file: data/asme-b31-8-2025.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B31.8S
+    publisher: ASME
+    year: '2010'
+  :file: data/asme-b31-8s-2010.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B31.8S
+    publisher: ASME
+    year: '2012'
+  :file: data/asme-b31-8s-2012.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B31.8S
+    publisher: ASME
+    year: '2014'
+  :file: data/asme-b31-8s-2014.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B31.8S
+    publisher: ASME
+    year: '2016'
+  :file: data/asme-b31-8s-2016.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B31.8S
+    publisher: ASME
+    year: '2018'
+  :file: data/asme-b31-8s-2018.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B31.8S
+    publisher: ASME
+    year: '2020'
+  :file: data/asme-b31-8s-2020.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B31.8S
+    publisher: ASME
+    year: '2022'
+  :file: data/asme-b31-8s-2022.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B31.8S
+    publisher: ASME
+    year: '2025'
+  :file: data/asme-b31-8s-2025.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B31.9
+    publisher: ASME
+    year: '2011'
+  :file: data/asme-b31-9-2011.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B31.9
+    publisher: ASME
+    year: '2014'
+  :file: data/asme-b31-9-2014.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B31.9
+    publisher: ASME
+    year: '2017'
+  :file: data/asme-b31-9-2017.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B31.9
+    publisher: ASME
+    year: '2020'
+  :file: data/asme-b31-9-2020.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B31.9
+    publisher: ASME
+    year: '2025'
+  :file: data/asme-b31-9-2025.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B31E
+    publisher: ASME
+    year: '2008'
+  :file: data/asme-b31e-2008.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B31G
+    publisher: ASME
+    year: '2009'
+  :file: data/asme-b31g-2009.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B31G
+    publisher: ASME
+    year: '2012'
+  :file: data/asme-b31g-2012.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B31G
+    publisher: ASME
+    year: '2023'
+  :file: data/asme-b31g-2023.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B31J
+    publisher: ASME
+    year: '2017'
+  :file: data/asme-b31j-2017.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B31J
+    publisher: ASME
+    year: '2023'
+  :file: data/asme-b31j-2023.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B31P
+    publisher: ASME
+    year: '2017'
+  :file: data/asme-b31p-2017.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B31P
+    publisher: ASME
+    year: '2023'
+  :file: data/asme-b31p-2023.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B31Q
+    publisher: ASME
+    year: '2014'
+  :file: data/asme-b31q-2014.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B31Q
+    publisher: ASME
+    year: '2016'
+  :file: data/asme-b31q-2016.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B31Q
+    publisher: ASME
+    year: '2018'
+  :file: data/asme-b31q-2018.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B31Q
+    publisher: ASME
+    year: '2021'
+  :file: data/asme-b31q-2021.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B31Q
+    publisher: ASME
+    year: '2025'
+  :file: data/asme-b31q-2025.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B31T
+    publisher: ASME
+    year: '2015'
+  :file: data/asme-b31t-2015.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B31T
+    publisher: ASME
+    year: '2018'
+  :file: data/asme-b31t-2018.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B31T
+    publisher: ASME
+    year: '2021'
+  :file: data/asme-b31t-2021.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B31T
+    publisher: ASME
+    year: '2024'
+  :file: data/asme-b31t-2024.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B32.100
+    publisher: ASME
+    year: '2016'
+  :file: data/asme-b32-100-2016.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B36.10
+    publisher: ASME
+    year: '2022'
+  :file: data/asme-b36-10-2022.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B36.10
+    publisher: ASME
+    year: '2026'
+  :file: data/asme-b36-10-2026.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B36.10M
+    publisher: ASME
+    year: '2018'
+  :file: data/asme-b36-10m-2018.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B36.19
+    publisher: ASME
+    year: '2022'
+  :file: data/asme-b36-19-2022.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B36.19
+    publisher: ASME
+    year: '2026'
+  :file: data/asme-b36-19-2026.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B36.19M
+    publisher: ASME
+    year: '2018'
+  :file: data/asme-b36-19m-2018.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B4.1
+    publisher: ASME
+    year: '1967'
+  :file: data/asme-b4-1-1967.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B4.2
+    publisher: ASME
+    year: '1978'
+  :file: data/asme-b4-2-1978.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B4.3
+    publisher: ASME
+    year: '1978'
+  :file: data/asme-b4-3-1978.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B40.100
+    publisher: ASME
+    year: '2013'
+  :file: data/asme-b40-100-2013.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B40.100
+    publisher: ASME
+    year: '2022'
+  :file: data/asme-b40-100-2022.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B40.200
+    publisher: ASME
+    year: '2008'
+  :file: data/asme-b40-200-2008.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B46.1
+    publisher: ASME
+    year: '1995'
+  :file: data/asme-b46-1-1995.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B46.1
+    publisher: ASME
+    year: '2002'
+  :file: data/asme-b46-1-2002.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B46.1
+    publisher: ASME
+    year: '2009'
+  :file: data/asme-b46-1-2009.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B46.1
+    publisher: ASME
+    year: '2019'
+  :file: data/asme-b46-1-2019.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B47.1
+    publisher: ASME
+    year: '2007'
+  :file: data/asme-b47-1-2007.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B5.10
+    publisher: ASME
+    year: '1994'
+  :file: data/asme-b5-10-1994.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B5.18
+    publisher: ASME
+    year: '1972'
+  :file: data/asme-b5-18-1972.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B5.1M
+    publisher: ASME
+    year: '1985'
+  :file: data/asme-b5-1m-1985.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B5.35
+    publisher: ASME
+    year: '1983'
+  :file: data/asme-b5-35-1983.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B5.40
+    publisher: ASME
+    year: '1977'
+  :file: data/asme-b5-40-1977.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B5.48
+    publisher: ASME
+    year: '1977'
+  :file: data/asme-b5-48-1977.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B5.50
+    publisher: ASME
+    year: '2015'
+  :file: data/asme-b5-50-2015.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B5.52
+    publisher: ASME
+    year: '2003'
+  :file: data/asme-b5-52-2003.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B5.54
+    publisher: ASME
+    year: '2005'
+  :file: data/asme-b5-54-2005.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B5.55M
+    publisher: ASME
+    year: '1994'
+  :file: data/asme-b5-55m-1994.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B5.56M
+    publisher: ASME
+    year: '1994'
+  :file: data/asme-b5-56m-1994.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B5.57
+    publisher: ASME
+    year: '2012'
+  :file: data/asme-b5-57-2012.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B5.60
+    publisher: ASME
+    year: '2014'
+  :file: data/asme-b5-60-2014.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B5.61
+    publisher: ASME
+    year: '2003'
+  :file: data/asme-b5-61-2003.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B5.62M
+    publisher: ASME
+    year: '2016'
+  :file: data/asme-b5-62m-2016.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B5.64
+    publisher: ASME
+    year: '2022'
+  :file: data/asme-b5-64-2022.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B5.8
+    publisher: ASME
+    year: '2001'
+  :file: data/asme-b5-8-2001.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B5.9
+    publisher: ASME
+    year: '1967'
+  :file: data/asme-b5-9-1967.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B73.1
+    publisher: ASME
+    year: '2020'
+  :file: data/asme-b73-1-2020.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B73.1
+    publisher: ASME
+    year: '2026'
+  :file: data/asme-b73-1-2026.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B73.2
+    publisher: ASME
+    year: '2016'
+  :file: data/asme-b73-2-2016.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B73.2
+    publisher: ASME
+    year: '2023'
+  :file: data/asme-b73-2-2023.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B73.3
+    publisher: ASME
+    year: '2022'
+  :file: data/asme-b73-3-2022.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B89.1.10M
+    publisher: ASME
+    year: '2001'
+  :file: data/asme-b89-1-10m-2001.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B89.1.13
+    publisher: ASME
+    year: '2013'
+  :file: data/asme-b89-1-13-2013.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B89.1.14
+    publisher: ASME
+    year: '2018'
+  :file: data/asme-b89-1-14-2018.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B89.1.17
+    publisher: ASME
+    year: '2002'
+  :file: data/asme-b89-1-17-2002.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B89.1.2M
+    publisher: ASME
+    year: '1991'
+  :file: data/asme-b89-1-2m-1991.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B89.1.5
+    publisher: ASME
+    year: '1998'
+  :file: data/asme-b89-1-5-1998.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B89.1.6
+    publisher: ASME
+    year: '2002'
+  :file: data/asme-b89-1-6-2002.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B89.1.7
+    publisher: ASME
+    year: '2009'
+  :file: data/asme-b89-1-7-2009.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B89.1.8
+    publisher: ASME
+    year: '2011'
+  :file: data/asme-b89-1-8-2011.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B89.1.9
+    publisher: ASME
+    year: '2023'
+  :file: data/asme-b89-1-9-2023.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B89.3.1
+    publisher: ASME
+    year: '1972'
+  :file: data/asme-b89-3-1-1972.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B89.3.4
+    publisher: ASME
+    year: '2010'
+  :file: data/asme-b89-3-4-2010.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B89.3.7
+    publisher: ASME
+    year: '2013'
+  :file: data/asme-b89-3-7-2013.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B89.4.10
+    publisher: ASME
+    year: '2021'
+  :file: data/asme-b89-4-10-2021.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B89.4.10360.2
+    publisher: ASME
+    year: '2008'
+  :file: data/asme-b89-4-10360-2-2008.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B89.4.19
+    publisher: ASME
+    year: '2021'
+  :file: data/asme-b89-4-19-2021.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B89.4.21.1
+    publisher: ASME
+    year: '2020'
+  :file: data/asme-b89-4-21-1-2020.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B89.4.22
+    publisher: ASME
+    year: '2004'
+  :file: data/asme-b89-4-22-2004.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B89.4.23
+    publisher: ASME
+    year: '2020'
+  :file: data/asme-b89-4-23-2020.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B89.4.23
+    publisher: ASME
+    year: '2025'
+  :file: data/asme-b89-4-23-2025.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B89.6.2
+    publisher: ASME
+    year: '1973'
+  :file: data/asme-b89-6-2-1973.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B89.7.1
+    publisher: ASME
+    year: '2016'
+  :file: data/asme-b89-7-1-2016.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B89.7.2
+    publisher: ASME
+    year: '2014'
+  :file: data/asme-b89-7-2-2014.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B89.7.3.1
+    publisher: ASME
+    year: '2001'
+  :file: data/asme-b89-7-3-1-2001.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B89.7.3.2
+    publisher: ASME
+    year: '2007'
+  :file: data/asme-b89-7-3-2-2007.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B89.7.3.3
+    publisher: ASME
+    year: '2002'
+  :file: data/asme-b89-7-3-3-2002.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B89.7.4.1
+    publisher: ASME
+    year: '2005'
+  :file: data/asme-b89-7-4-1-2005.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B89.7.5
+    publisher: ASME
+    year: '2006'
+  :file: data/asme-b89-7-5-2006.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B89.7.6
+    publisher: ASME
+    year: '2019'
+  :file: data/asme-b89-7-6-2019.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B94.11M
+    publisher: ASME
+    year: '1993'
+  :file: data/asme-b94-11m-1993.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B94.19
+    publisher: ASME
+    year: '1997'
+  :file: data/asme-b94-19-1997.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B94.2
+    publisher: ASME
+    year: '1995'
+  :file: data/asme-b94-2-1995.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B94.21
+    publisher: ASME
+    year: '1968'
+  :file: data/asme-b94-21-1968.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B94.33
+    publisher: ASME
+    year: '1996'
+  :file: data/asme-b94-33-1996.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B94.33.1
+    publisher: ASME
+    year: '1997'
+  :file: data/asme-b94-33-1-1997.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B94.49
+    publisher: ASME
+    year: '1975'
+  :file: data/asme-b94-49-1975.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B94.51M
+    publisher: ASME
+    year: '1999'
+  :file: data/asme-b94-51m-1999.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B94.52M
+    publisher: ASME
+    year: '1999'
+  :file: data/asme-b94-52m-1999.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B94.53
+    publisher: ASME
+    year: '1978'
+  :file: data/asme-b94-53-1978.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B94.54
+    publisher: ASME
+    year: '1999'
+  :file: data/asme-b94-54-1999.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B94.55M
+    publisher: ASME
+    year: '1985'
+  :file: data/asme-b94-55m-1985.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B94.6
+    publisher: ASME
+    year: '1984'
+  :file: data/asme-b94-6-1984.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B94.7
+    publisher: ASME
+    year: '1980'
+  :file: data/asme-b94-7-1980.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: B94.9
+    publisher: ASME
+    year: '2008'
+  :file: data/asme-b94-9-2008.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: BPE
+    publisher: ASME
+    year: '2012'
+  :file: data/asme-bpe-2012.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: BPE
+    publisher: ASME
+    year: '2014'
+  :file: data/asme-bpe-2014.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: BPE
+    publisher: ASME
+    year: '2016'
+  :file: data/asme-bpe-2016.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: BPE
+    publisher: ASME
+    year: '2019'
+  :file: data/asme-bpe-2019.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: BPE
+    publisher: ASME
+    year: '2022'
+  :file: data/asme-bpe-2022.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: BPE
+    publisher: ASME
+    year: '2024'
+  :file: data/asme-bpe-2024.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: BPE
+    publisher: ASME
+    year: '2026'
+  :file: data/asme-bpe-2026.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: BPE-EP
+    publisher: ASME
+    year: '2024'
+  :file: data/asme-bpe-ep-2024.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: BPE-EP
+    publisher: ASME
+    year: '2026'
+  :file: data/asme-bpe-ep-2026.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: BPE-MP
+    publisher: ASME
+    year: '2024'
+  :file: data/asme-bpe-mp-2024.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: BPE-MP
+    publisher: ASME
+    year: '2026'
+  :file: data/asme-bpe-mp-2026.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: BPVC-CC-BPV
+    publisher: ASME
+    year: '2019'
+  :file: data/asme-bpvc-cc-bpv-2019.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: BPVC-CC-NUC
+    publisher: ASME
+    year: '2019'
+  :file: data/asme-bpvc-cc-nuc-2019.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: BPVC.CC.BPV
+    publisher: ASME
+    year: '2021'
+  :file: data/asme-bpvc-cc-bpv-2021.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: BPVC.CC.BPV
+    publisher: ASME
+    year: '2023'
+  :file: data/asme-bpvc-cc-bpv-2023.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: BPVC.CC.BPV
+    publisher: ASME
+    year: '2025'
+  :file: data/asme-bpvc-cc-bpv-2025.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: BPVC.CC.BPV.I
+    publisher: ASME
+    year: '2019'
+  :file: data/asme-bpvc-cc-bpv-i-2019.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: BPVC.CC.BPV.I
+    publisher: ASME
+    year: '2021'
+  :file: data/asme-bpvc-cc-bpv-i-2021.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: BPVC.CC.BPV.I
+    publisher: ASME
+    year: '2023'
+  :file: data/asme-bpvc-cc-bpv-i-2023.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: BPVC.CC.BPV.IV
+    publisher: ASME
+    year: '2019'
+  :file: data/asme-bpvc-cc-bpv-iv-2019.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: BPVC.CC.BPV.IV
+    publisher: ASME
+    year: '2021'
+  :file: data/asme-bpvc-cc-bpv-iv-2021.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: BPVC.CC.BPV.IV
+    publisher: ASME
+    year: '2023'
+  :file: data/asme-bpvc-cc-bpv-iv-2023.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: BPVC.CC.BPV.VIII
+    publisher: ASME
+    year: '2019'
+  :file: data/asme-bpvc-cc-bpv-viii-2019.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: BPVC.CC.BPV.VIII
+    publisher: ASME
+    year: '2021'
+  :file: data/asme-bpvc-cc-bpv-viii-2021.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: BPVC.CC.BPV.VIII
+    publisher: ASME
+    year: '2023'
+  :file: data/asme-bpvc-cc-bpv-viii-2023.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: BPVC.CC.NC
+    publisher: ASME
+    year: '2019'
+  :file: data/asme-bpvc-cc-nc-2019.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: BPVC.CC.NC
+    publisher: ASME
+    year: '2021'
+  :file: data/asme-bpvc-cc-nc-2021.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: BPVC.CC.NC
+    publisher: ASME
+    year: '2023'
+  :file: data/asme-bpvc-cc-nc-2023.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: BPVC.CC.NC
+    publisher: ASME
+    year: '2025'
+  :file: data/asme-bpvc-cc-nc-2025.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: BPVC.CC.NC.III
+    publisher: ASME
+    year: '2019'
+  :file: data/asme-bpvc-cc-nc-iii-2019.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: BPVC.CC.NC.III
+    publisher: ASME
+    year: '2021'
+  :file: data/asme-bpvc-cc-nc-iii-2021.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: BPVC.CC.NC.III
+    publisher: ASME
+    year: '2023'
+  :file: data/asme-bpvc-cc-nc-iii-2023.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: BPVC.CC.NC.XI
+    publisher: ASME
+    year: '2019'
+  :file: data/asme-bpvc-cc-nc-xi-2019.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: BPVC.CC.NC.XI
+    publisher: ASME
+    year: '2023'
+  :file: data/asme-bpvc-cc-nc-xi-2023.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: BPVC.I
+    publisher: ASME
+    year: '2021'
+  :file: data/asme-bpvc-i-2021.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: BPVC.I
+    publisher: ASME
+    year: '2023'
+  :file: data/asme-bpvc-i-2023.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: BPVC.I
+    publisher: ASME
+    year: '2025'
+  :file: data/asme-bpvc-i-2025.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: BPVC.II.A
+    publisher: ASME
+    year: '2021'
+  :file: data/asme-bpvc-ii-a-2021.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: BPVC.II.A
+    publisher: ASME
+    year: '2023'
+  :file: data/asme-bpvc-ii-a-2023.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: BPVC.II.A
+    publisher: ASME
+    year: '2025'
+  :file: data/asme-bpvc-ii-a-2025.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: BPVC.II.B
+    publisher: ASME
+    year: '2021'
+  :file: data/asme-bpvc-ii-b-2021.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: BPVC.II.B
+    publisher: ASME
+    year: '2023'
+  :file: data/asme-bpvc-ii-b-2023.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: BPVC.II.B
+    publisher: ASME
+    year: '2025'
+  :file: data/asme-bpvc-ii-b-2025.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: BPVC.II.C
+    publisher: ASME
+    year: '2021'
+  :file: data/asme-bpvc-ii-c-2021.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: BPVC.II.C
+    publisher: ASME
+    year: '2023'
+  :file: data/asme-bpvc-ii-c-2023.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: BPVC.II.C
+    publisher: ASME
+    year: '2025'
+  :file: data/asme-bpvc-ii-c-2025.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: BPVC.II.D.C
+    publisher: ASME
+    year: '2021'
+  :file: data/asme-bpvc-ii-d-c-2021.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: BPVC.II.D.C
+    publisher: ASME
+    year: '2023'
+  :file: data/asme-bpvc-ii-d-c-2023.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: BPVC.II.D.C
+    publisher: ASME
+    year: '2025'
+  :file: data/asme-bpvc-ii-d-c-2025.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: BPVC.II.D.M
+    publisher: ASME
+    year: '2021'
+  :file: data/asme-bpvc-ii-d-m-2021.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: BPVC.II.D.M
+    publisher: ASME
+    year: '2023'
+  :file: data/asme-bpvc-ii-d-m-2023.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: BPVC.II.D.M
+    publisher: ASME
+    year: '2025'
+  :file: data/asme-bpvc-ii-d-m-2025.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: BPVC.III.1.N
+    publisher: ASME
+    year: '2015'
+  :file: data/asme-bpvc-iii-1-n-2015.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: BPVC.III.1.NB
+    publisher: ASME
+    year: '2015'
+  :file: data/asme-bpvc-iii-1-nb-2015.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: BPVC.III.1.NB
+    publisher: ASME
+    year: '2017'
+  :file: data/asme-bpvc-iii-1-nb-2017.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: BPVC.III.1.NB
+    publisher: ASME
+    year: '2019'
+  :file: data/asme-bpvc-iii-1-nb-2019.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: BPVC.III.1.NB
+    publisher: ASME
+    year: '2021'
+  :file: data/asme-bpvc-iii-1-nb-2021.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: BPVC.III.1.NB
+    publisher: ASME
+    year: '2023'
+  :file: data/asme-bpvc-iii-1-nb-2023.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: BPVC.III.1.NB
+    publisher: ASME
+    year: '2025'
+  :file: data/asme-bpvc-iii-1-nb-2025.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: BPVC.III.1.NC
+    publisher: ASME
+    year: '2013'
+  :file: data/asme-bpvc-iii-1-nc-2013.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: BPVC.III.1.NC
+    publisher: ASME
+    year: '2017'
+  :file: data/asme-bpvc-iii-1-nc-2017.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: BPVC.III.1.NC
+    publisher: ASME
+    year: '2019'
+  :file: data/asme-bpvc-iii-1-nc-2019.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: BPVC.III.1.NCD
+    publisher: ASME
+    year: '2021'
+  :file: data/asme-bpvc-iii-1-ncd-2021.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: BPVC.III.1.NCD
+    publisher: ASME
+    year: '2023'
+  :file: data/asme-bpvc-iii-1-ncd-2023.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: BPVC.III.1.NCD
+    publisher: ASME
+    year: '2025'
+  :file: data/asme-bpvc-iii-1-ncd-2025.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: BPVC.III.1.ND
+    publisher: ASME
+    year: '2017'
+  :file: data/asme-bpvc-iii-1-nd-2017.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: BPVC.III.1.ND
+    publisher: ASME
+    year: '2019'
+  :file: data/asme-bpvc-iii-1-nd-2019.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: BPVC.III.1.NE
+    publisher: ASME
+    year: '2017'
+  :file: data/asme-bpvc-iii-1-ne-2017.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: BPVC.III.1.NE
+    publisher: ASME
+    year: '2019'
+  :file: data/asme-bpvc-iii-1-ne-2019.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: BPVC.III.1.NE
+    publisher: ASME
+    year: '2021'
+  :file: data/asme-bpvc-iii-1-ne-2021.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: BPVC.III.1.NE
+    publisher: ASME
+    year: '2023'
+  :file: data/asme-bpvc-iii-1-ne-2023.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: BPVC.III.1.NE
+    publisher: ASME
+    year: '2025'
+  :file: data/asme-bpvc-iii-1-ne-2025.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: BPVC.III.1.NF
+    publisher: ASME
+    year: '2017'
+  :file: data/asme-bpvc-iii-1-nf-2017.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: BPVC.III.1.NF
+    publisher: ASME
+    year: '2019'
+  :file: data/asme-bpvc-iii-1-nf-2019.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: BPVC.III.1.NF
+    publisher: ASME
+    year: '2021'
+  :file: data/asme-bpvc-iii-1-nf-2021.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: BPVC.III.1.NF
+    publisher: ASME
+    year: '2023'
+  :file: data/asme-bpvc-iii-1-nf-2023.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: BPVC.III.1.NF
+    publisher: ASME
+    year: '2025'
+  :file: data/asme-bpvc-iii-1-nf-2025.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: BPVC.III.1.NG
+    publisher: ASME
+    year: '2019'
+  :file: data/asme-bpvc-iii-1-ng-2019.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: BPVC.III.1.NG
+    publisher: ASME
+    year: '2021'
+  :file: data/asme-bpvc-iii-1-ng-2021.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: BPVC.III.1.NG
+    publisher: ASME
+    year: '2023'
+  :file: data/asme-bpvc-iii-1-ng-2023.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: BPVC.III.1.NG
+    publisher: ASME
+    year: '2025'
+  :file: data/asme-bpvc-iii-1-ng-2025.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: BPVC.III.2
+    publisher: ASME
+    year: '2017'
+  :file: data/asme-bpvc-iii-2-2017.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: BPVC.III.2
+    publisher: ASME
+    year: '2019'
+  :file: data/asme-bpvc-iii-2-2019.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: BPVC.III.2
+    publisher: ASME
+    year: '2021'
+  :file: data/asme-bpvc-iii-2-2021.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: BPVC.III.2
+    publisher: ASME
+    year: '2023'
+  :file: data/asme-bpvc-iii-2-2023.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: BPVC.III.2
+    publisher: ASME
+    year: '2025'
+  :file: data/asme-bpvc-iii-2-2025.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: BPVC.III.3
+    publisher: ASME
+    year: '2017'
+  :file: data/asme-bpvc-iii-3-2017.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: BPVC.III.3
+    publisher: ASME
+    year: '2019'
+  :file: data/asme-bpvc-iii-3-2019.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: BPVC.III.3
+    publisher: ASME
+    year: '2021'
+  :file: data/asme-bpvc-iii-3-2021.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: BPVC.III.3
+    publisher: ASME
+    year: '2023'
+  :file: data/asme-bpvc-iii-3-2023.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: BPVC.III.3
+    publisher: ASME
+    year: '2025'
+  :file: data/asme-bpvc-iii-3-2025.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: BPVC.III.4
+    publisher: ASME
+    year: '2023'
+  :file: data/asme-bpvc-iii-4-2023.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: BPVC.III.4
+    publisher: ASME
+    year: '2025'
+  :file: data/asme-bpvc-iii-4-2025.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: BPVC.III.5
+    publisher: ASME
+    year: '2015'
+  :file: data/asme-bpvc-iii-5-2015.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: BPVC.III.5
+    publisher: ASME
+    year: '2017'
+  :file: data/asme-bpvc-iii-5-2017.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: BPVC.III.5
+    publisher: ASME
+    year: '2019'
+  :file: data/asme-bpvc-iii-5-2019.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: BPVC.III.5
+    publisher: ASME
+    year: '2021'
+  :file: data/asme-bpvc-iii-5-2021.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: BPVC.III.5
+    publisher: ASME
+    year: '2023'
+  :file: data/asme-bpvc-iii-5-2023.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: BPVC.III.5
+    publisher: ASME
+    year: '2025'
+  :file: data/asme-bpvc-iii-5-2025.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: BPVC.III.A
+    publisher: ASME
+    year: '2015'
+  :file: data/asme-bpvc-iii-a-2015.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: BPVC.III.A
+    publisher: ASME
+    year: '2017'
+  :file: data/asme-bpvc-iii-a-2017.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: BPVC.III.A
+    publisher: ASME
+    year: '2019'
+  :file: data/asme-bpvc-iii-a-2019.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: BPVC.III.A
+    publisher: ASME
+    year: '2021'
+  :file: data/asme-bpvc-iii-a-2021.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: BPVC.III.A
+    publisher: ASME
+    year: '2023'
+  :file: data/asme-bpvc-iii-a-2023.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: BPVC.III.A
+    publisher: ASME
+    year: '2025'
+  :file: data/asme-bpvc-iii-a-2025.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: BPVC.III.NCA
+    publisher: ASME
+    year: '2017'
+  :file: data/asme-bpvc-iii-nca-2017.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: BPVC.III.NCA
+    publisher: ASME
+    year: '2019'
+  :file: data/asme-bpvc-iii-nca-2019.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: BPVC.III.NCA
+    publisher: ASME
+    year: '2021'
+  :file: data/asme-bpvc-iii-nca-2021.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: BPVC.III.NCA
+    publisher: ASME
+    year: '2023'
+  :file: data/asme-bpvc-iii-nca-2023.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: BPVC.III.NCA
+    publisher: ASME
+    year: '2025'
+  :file: data/asme-bpvc-iii-nca-2025.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: BPVC.IV
+    publisher: ASME
+    year: '2017'
+  :file: data/asme-bpvc-iv-2017.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: BPVC.IV
+    publisher: ASME
+    year: '2021'
+  :file: data/asme-bpvc-iv-2021.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: BPVC.IV
+    publisher: ASME
+    year: '2023'
+  :file: data/asme-bpvc-iv-2023.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: BPVC.IV
+    publisher: ASME
+    year: '2025'
+  :file: data/asme-bpvc-iv-2025.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: BPVC.IX
+    publisher: ASME
+    year: '2021'
+  :file: data/asme-bpvc-ix-2021.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: BPVC.IX
+    publisher: ASME
+    year: '2023'
+  :file: data/asme-bpvc-ix-2023.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: BPVC.IX
+    publisher: ASME
+    year: '2025'
+  :file: data/asme-bpvc-ix-2025.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: BPVC.SSC.I.II.V.IX
+    publisher: ASME
+    year: '2021'
+  :file: data/asme-bpvc-ssc-i-ii-v-ix-2021.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: BPVC.SSC.I.II.V.IX.XIII
+    publisher: ASME
+    year: '2023'
+  :file: data/asme-bpvc-ssc-i-ii-v-ix-xiii-2023.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: BPVC.SSC.III.II.V.IX
+    publisher: ASME
+    year: '2021'
+  :file: data/asme-bpvc-ssc-iii-ii-v-ix-2021.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: BPVC.SSC.III.II.V.IX.XIII
+    publisher: ASME
+    year: '2023'
+  :file: data/asme-bpvc-ssc-iii-ii-v-ix-xiii-2023.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: BPVC.SSC.IV.II.V.IX
+    publisher: ASME
+    year: '2021'
+  :file: data/asme-bpvc-ssc-iv-ii-v-ix-2021.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: BPVC.SSC.IV.II.V.IX.XIII
+    publisher: ASME
+    year: '2023'
+  :file: data/asme-bpvc-ssc-iv-ii-v-ix-xiii-2023.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: BPVC.SSC.VIII.XII.II.V.IX
+    publisher: ASME
+    year: '2021'
+  :file: data/asme-bpvc-ssc-viii-xii-ii-v-ix-2021.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: BPVC.SSC.VIII.XII.II.V.IX.XIII
+    publisher: ASME
+    year: '2023'
+  :file: data/asme-bpvc-ssc-viii-xii-ii-v-ix-xiii-2023.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: BPVC.SSC.X.II.V
+    publisher: ASME
+    year: '2021'
+  :file: data/asme-bpvc-ssc-x-ii-v-2021.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: BPVC.SSC.X.II.V.XIII
+    publisher: ASME
+    year: '2023'
+  :file: data/asme-bpvc-ssc-x-ii-v-xiii-2023.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: BPVC.SSC.XI.II.V.IX
+    publisher: ASME
+    year: '2021'
+  :file: data/asme-bpvc-ssc-xi-ii-v-ix-2021.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: BPVC.SSC.XI.II.V.IX
+    publisher: ASME
+    year: '2023'
+  :file: data/asme-bpvc-ssc-xi-ii-v-ix-2023.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: BPVC.V
+    publisher: ASME
+    year: '2021'
+  :file: data/asme-bpvc-v-2021.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: BPVC.V
+    publisher: ASME
+    year: '2023'
+  :file: data/asme-bpvc-v-2023.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: BPVC.V
+    publisher: ASME
+    year: '2025'
+  :file: data/asme-bpvc-v-2025.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: BPVC.VI
+    publisher: ASME
+    year: '2017'
+  :file: data/asme-bpvc-vi-2017.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: BPVC.VI
+    publisher: ASME
+    year: '2021'
+  :file: data/asme-bpvc-vi-2021.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: BPVC.VI
+    publisher: ASME
+    year: '2023'
+  :file: data/asme-bpvc-vi-2023.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: BPVC.VI
+    publisher: ASME
+    year: '2025'
+  :file: data/asme-bpvc-vi-2025.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: BPVC.VII
+    publisher: ASME
+    year: '2017'
+  :file: data/asme-bpvc-vii-2017.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: BPVC.VII
+    publisher: ASME
+    year: '2019'
+  :file: data/asme-bpvc-vii-2019.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: BPVC.VII
+    publisher: ASME
+    year: '2021'
+  :file: data/asme-bpvc-vii-2021.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: BPVC.VII
+    publisher: ASME
+    year: '2023'
+  :file: data/asme-bpvc-vii-2023.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: BPVC.VII
+    publisher: ASME
+    year: '2025'
+  :file: data/asme-bpvc-vii-2025.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: BPVC.VIII.1
+    publisher: ASME
+    year: '2019'
+  :file: data/asme-bpvc-viii-1-2019.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: BPVC.VIII.1
+    publisher: ASME
+    year: '2021'
+  :file: data/asme-bpvc-viii-1-2021.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: BPVC.VIII.1
+    publisher: ASME
+    year: '2023'
+  :file: data/asme-bpvc-viii-1-2023.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: BPVC.VIII.1
+    publisher: ASME
+    year: '2025'
+  :file: data/asme-bpvc-viii-1-2025.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: BPVC.VIII.1_ES
+    publisher: ASME
+    year: '2013'
+  :file: data/asme-bpvc-viii-1-es-2013.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: BPVC.VIII.2
+    publisher: ASME
+    year: '2021'
+  :file: data/asme-bpvc-viii-2-2021.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: BPVC.VIII.2
+    publisher: ASME
+    year: '2023'
+  :file: data/asme-bpvc-viii-2-2023.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: BPVC.VIII.2
+    publisher: ASME
+    year: '2025'
+  :file: data/asme-bpvc-viii-2-2025.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: BPVC.VIII.3
+    publisher: ASME
+    year: '2021'
+  :file: data/asme-bpvc-viii-3-2021.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: BPVC.VIII.3
+    publisher: ASME
+    year: '2023'
+  :file: data/asme-bpvc-viii-3-2023.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: BPVC.VIII.3
+    publisher: ASME
+    year: '2025'
+  :file: data/asme-bpvc-viii-3-2025.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: BPVC.X
+    publisher: ASME
+    year: '2021'
+  :file: data/asme-bpvc-x-2021.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: BPVC.X
+    publisher: ASME
+    year: '2023'
+  :file: data/asme-bpvc-x-2023.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: BPVC.X
+    publisher: ASME
+    year: '2025'
+  :file: data/asme-bpvc-x-2025.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: BPVC.XI
+    publisher: ASME
+    year: '2017'
+  :file: data/asme-bpvc-xi-2017.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: BPVC.XI.1
+    publisher: ASME
+    year: '2019'
+  :file: data/asme-bpvc-xi-1-2019.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: BPVC.XI.1
+    publisher: ASME
+    year: '2021'
+  :file: data/asme-bpvc-xi-1-2021.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: BPVC.XI.1
+    publisher: ASME
+    year: '2023'
+  :file: data/asme-bpvc-xi-1-2023.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: BPVC.XI.1
+    publisher: ASME
+    year: '2025'
+  :file: data/asme-bpvc-xi-1-2025.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: BPVC.XI.2
+    publisher: ASME
+    year: '2019'
+  :file: data/asme-bpvc-xi-2-2019.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: BPVC.XI.2
+    publisher: ASME
+    year: '2021'
+  :file: data/asme-bpvc-xi-2-2021.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: BPVC.XI.2
+    publisher: ASME
+    year: '2023'
+  :file: data/asme-bpvc-xi-2-2023.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: BPVC.XI.2
+    publisher: ASME
+    year: '2025'
+  :file: data/asme-bpvc-xi-2-2025.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: BPVC.XII
+    publisher: ASME
+    year: '2021'
+  :file: data/asme-bpvc-xii-2021.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: BPVC.XII
+    publisher: ASME
+    year: '2023'
+  :file: data/asme-bpvc-xii-2023.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: BPVC.XII
+    publisher: ASME
+    year: '2025'
+  :file: data/asme-bpvc-xii-2025.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: BPVC.XIII
+    publisher: ASME
+    year: '2021'
+  :file: data/asme-bpvc-xiii-2021.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: BPVC.XIII
+    publisher: ASME
+    year: '2023'
+  :file: data/asme-bpvc-xiii-2023.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: BPVC.XIII
+    publisher: ASME
+    year: '2025'
+  :file: data/asme-bpvc-xiii-2025.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: BPVCBINDER
+    publisher: ASME
+    year: '2025'
+  :file: data/asme-bpvcbinder-2025.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: BTH-1
+    publisher: ASME
+    year: '2008'
+  :file: data/asme-bth-1-2008.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: BTH-1
+    publisher: ASME
+    year: '2011'
+  :file: data/asme-bth-1-2011.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: BTH-1
+    publisher: ASME
+    year: '2014'
+  :file: data/asme-bth-1-2014.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: BTH-1
+    publisher: ASME
+    year: '2017'
+  :file: data/asme-bth-1-2017.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: BTH-1
+    publisher: ASME
+    year: '2020'
+  :file: data/asme-bth-1-2020.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: BTH-1
+    publisher: ASME
+    year: '2023'
+  :file: data/asme-bth-1-2023.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: CA-1
+    publisher: ASME
+    year: '2013'
+  :file: data/asme-ca-1-2013.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: CA-1
+    publisher: ASME
+    year: '2020'
+  :file: data/asme-ca-1-2020.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: CA-1
+    publisher: ASME
+    year: '2022'
+  :file: data/asme-ca-1-2022.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: CA-1
+    publisher: ASME
+    year: '2025'
+  :file: data/asme-ca-1-2025.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: CSD-1
+    publisher: ASME
+    year: '2009'
+  :file: data/asme-csd-1-2009.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: CSD-1
+    publisher: ASME
+    year: '2012'
+  :file: data/asme-csd-1-2012.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: CSD-1
+    publisher: ASME
+    year: '2015'
+  :file: data/asme-csd-1-2015.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: CSD-1
+    publisher: ASME
+    year: '2018'
+  :file: data/asme-csd-1-2018.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: CSD-1
+    publisher: ASME
+    year: '2021'
+  :file: data/asme-csd-1-2021.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: CSD-1
+    publisher: ASME
+    year: '2024'
+  :file: data/asme-csd-1-2024.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: EA-1
+    publisher: ASME
+    year: '2009'
+  :file: data/asme-ea-1-2009.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: EA-10
+    publisher: ASME
+    year: '2026'
+  :file: data/asme-ea-10-2026.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: EA-1G
+    publisher: ASME
+    year: '2010'
+  :file: data/asme-ea-1g-2010.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: EA-2
+    publisher: ASME
+    year: '2009'
+  :file: data/asme-ea-2-2009.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: EA-2G
+    publisher: ASME
+    year: '2010'
+  :file: data/asme-ea-2g-2010.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: EA-3
+    publisher: ASME
+    year: '2009'
+  :file: data/asme-ea-3-2009.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: EA-3G
+    publisher: ASME
+    year: '2010'
+  :file: data/asme-ea-3g-2010.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: EA-4
+    publisher: ASME
+    year: '2010'
+  :file: data/asme-ea-4-2010.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: EA-4G
+    publisher: ASME
+    year: '2010'
+  :file: data/asme-ea-4g-2010.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: FE.1
+    publisher: ASME
+    year: '2018'
+  :file: data/asme-fe-1-2018.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: FFS-1
+    publisher: ASME
+    year: '2016'
+  :file: data/asme-ffs-1-2016.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: FFS-1
+    publisher: ASME
+    year: '2021'
+  :file: data/asme-ffs-1-2021.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: HRT-1
+    publisher: ASME
+    year: '2016'
+  :file: data/asme-hrt-1-2016.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: HST-1
+    publisher: ASME
+    year: '2023'
+  :file: data/asme-hst-1-2023.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: HST-2
+    publisher: ASME
+    year: '2018'
+  :file: data/asme-hst-2-2018.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: HST-2
+    publisher: ASME
+    year: '2023'
+  :file: data/asme-hst-2-2023.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: HST-3
+    publisher: ASME
+    year: '2022'
+  :file: data/asme-hst-3-2022.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: HST-4
+    publisher: ASME
+    year: '2021'
+  :file: data/asme-hst-4-2021.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: HST-5
+    publisher: ASME
+    year: '2020'
+  :file: data/asme-hst-5-2020.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: HST-5
+    publisher: ASME
+    year: '2024'
+  :file: data/asme-hst-5-2024.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: HST-6
+    publisher: ASME
+    year: '2020'
+  :file: data/asme-hst-6-2020.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: IAM-1
+    publisher: ASME
+    year: '2025'
+  :file: data/asme-iam-1-2025.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: MBE-1
+    publisher: ASME
+    year: '2022'
+  :file: data/asme-mbe-1-2022.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: MFC-1
+    publisher: ASME
+    year: '2014'
+  :file: data/asme-mfc-1-2014.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: MFC-10M
+    publisher: ASME
+    year: '2000'
+  :file: data/asme-mfc-10m-2000.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: MFC-11
+    publisher: ASME
+    year: '2006'
+  :file: data/asme-mfc-11-2006.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: MFC-14M
+    publisher: ASME
+    year: '2003'
+  :file: data/asme-mfc-14m-2003.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: MFC-16
+    publisher: ASME
+    year: '2014'
+  :file: data/asme-mfc-16-2014.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: MFC-18M
+    publisher: ASME
+    year: '2001'
+  :file: data/asme-mfc-18m-2001.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: MFC-19G
+    publisher: ASME
+    year: '2008'
+  :file: data/asme-mfc-19g-2008.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: MFC-21.1
+    publisher: ASME
+    year: '2015'
+  :file: data/asme-mfc-21-1-2015.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: MFC-21.2
+    publisher: ASME
+    year: '2010'
+  :file: data/asme-mfc-21-2-2010.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: MFC-22
+    publisher: ASME
+    year: '2007'
+  :file: data/asme-mfc-22-2007.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: MFC-26
+    publisher: ASME
+    year: '2011'
+  :file: data/asme-mfc-26-2011.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: MFC-3M
+    publisher: ASME
+    year: '1989'
+  :file: data/asme-mfc-3m-1989.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: MFC-3M
+    publisher: ASME
+    year: '2004'
+  :file: data/asme-mfc-3m-2004.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: MFC-5.1
+    publisher: ASME
+    year: '2011'
+  :file: data/asme-mfc-5-1-2011.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: MFC-5.3
+    publisher: ASME
+    year: '2013'
+  :file: data/asme-mfc-5-3-2013.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: MFC-6
+    publisher: ASME
+    year: '2013'
+  :file: data/asme-mfc-6-2013.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: MFC-7
+    publisher: ASME
+    year: '2016'
+  :file: data/asme-mfc-7-2016.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: MFC-8M
+    publisher: ASME
+    year: '2001'
+  :file: data/asme-mfc-8m-2001.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: MFC-9M
+    publisher: ASME
+    year: '1988'
+  :file: data/asme-mfc-9m-1988.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: MFC.4M
+    publisher: ASME
+    year: '1986'
+  :file: data/asme-mfc-4m-1986.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: MFC12M
+    publisher: ASME
+    year: '2006'
+  :file: data/asme-mfc12m-2006.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: MUS-1
+    publisher: ASME
+    year: '2024'
+  :file: data/asme-mus-1-2024.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: N278.1
+    publisher: ASME
+    year: '1975'
+  :file: data/asme-n278-1-1975.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: N511
+    publisher: ASME
+    year: '2007'
+  :file: data/asme-n511-2007.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: N511
+    publisher: ASME
+    year: '2017'
+  :file: data/asme-n511-2017.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: N511
+    publisher: ASME
+    year: '2022'
+  :file: data/asme-n511-2022.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: NM.1
+    publisher: ASME
+    year: '2018'
+  :file: data/asme-nm-1-2018.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: NM.1
+    publisher: ASME
+    year: '2020'
+  :file: data/asme-nm-1-2020.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: NM.1
+    publisher: ASME
+    year: '2022'
+  :file: data/asme-nm-1-2022.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: NM.2
+    publisher: ASME
+    year: '2018'
+  :file: data/asme-nm-2-2018.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: NM.2
+    publisher: ASME
+    year: '2020'
+  :file: data/asme-nm-2-2020.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: NM.2
+    publisher: ASME
+    year: '2022'
+  :file: data/asme-nm-2-2022.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: NM.3.1
+    publisher: ASME
+    year: '2018'
+  :file: data/asme-nm-3-1-2018.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: NM.3.1
+    publisher: ASME
+    year: '2020'
+  :file: data/asme-nm-3-1-2020.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: NM.3.1
+    publisher: ASME
+    year: '2022'
+  :file: data/asme-nm-3-1-2022.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: NM.3.2
+    publisher: ASME
+    year: '2018'
+  :file: data/asme-nm-3-2-2018.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: NM.3.2
+    publisher: ASME
+    year: '2020'
+  :file: data/asme-nm-3-2-2020.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: NM.3.2
+    publisher: ASME
+    year: '2022'
+  :file: data/asme-nm-3-2-2022.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: NM.3.3
+    publisher: ASME
+    year: '2018'
+  :file: data/asme-nm-3-3-2018.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: NM.3.3
+    publisher: ASME
+    year: '2020'
+  :file: data/asme-nm-3-3-2020.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: NM.3.3
+    publisher: ASME
+    year: '2022'
+  :file: data/asme-nm-3-3-2022.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: NML-1
+    publisher: ASME
+    year: '2019'
+  :file: data/asme-nml-1-2019.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: NML-1
+    publisher: ASME
+    year: '2024'
+  :file: data/asme-nml-1-2024.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: NOG-1
+    publisher: ASME
+    year: '2004'
+  :file: data/asme-nog-1-2004.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: NOG-1
+    publisher: ASME
+    year: '2015'
+  :file: data/asme-nog-1-2015.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: NOG-1
+    publisher: ASME
+    year: '2020'
+  :file: data/asme-nog-1-2020.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: NOG-1
+    publisher: ASME
+    year: '2025'
+  :file: data/asme-nog-1-2025.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: NQA
+    publisher: ASME
+    year: '1993'
+  :file: data/asme-nqa-1993.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: NQA-1
+    publisher: ASME
+    year: '2012'
+  :file: data/asme-nqa-1-2012.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: NQA-1
+    publisher: ASME
+    year: '2015'
+  :file: data/asme-nqa-1-2015.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: NQA-1
+    publisher: ASME
+    year: '2017'
+  :file: data/asme-nqa-1-2017.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: NQA-1
+    publisher: ASME
+    year: '2019'
+  :file: data/asme-nqa-1-2019.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: NQA-1
+    publisher: ASME
+    year: '2022'
+  :file: data/asme-nqa-1-2022.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: NQA-1
+    publisher: ASME
+    year: '2024'
+  :file: data/asme-nqa-1-2024.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: NQA-1
+    publisher: ASME
+    year: '2026'
+  :file: data/asme-nqa-1-2026.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: NQA.TR
+    publisher: ASME
+    year: '2020'
+  :file: data/asme-nqa-tr-2020.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: NTB-1
+    publisher: ASME
+    year: '2013'
+  :file: data/asme-ntb-1-2013.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: NTB-2
+    publisher: ASME
+    year: '2019'
+  :file: data/asme-ntb-2-2019.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: NTB-3
+    publisher: ASME
+    year: '2020'
+  :file: data/asme-ntb-3-2020.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: NTB-4
+    publisher: ASME
+    year: '2021'
+  :file: data/asme-ntb-4-2021.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: NTB-5
+    publisher: ASME
+    year: '2022'
+  :file: data/asme-ntb-5-2022.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: NTB-6
+    publisher: ASME
+    year: '2025'
+  :file: data/asme-ntb-6-2025.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: NUM-1
+    publisher: ASME
+    year: '2016'
+  :file: data/asme-num-1-2016.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: NUM-1
+    publisher: ASME
+    year: '2023'
+  :file: data/asme-num-1-2023.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: OM
+    publisher: ASME
+    year: '2012'
+  :file: data/asme-om-2012.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: OM
+    publisher: ASME
+    year: '2017'
+  :file: data/asme-om-2017.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: OM
+    publisher: ASME
+    year: '2020'
+  :file: data/asme-om-2020.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: OM
+    publisher: ASME
+    year: '2022'
+  :file: data/asme-om-2022.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: OM-2
+    publisher: ASME
+    year: '2024'
+  :file: data/asme-om-2-2024.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: P30.1
+    publisher: ASME
+    year: '2014'
+  :file: data/asme-p30-1-2014.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: P30.1
+    publisher: ASME
+    year: '2019'
+  :file: data/asme-p30-1-2019.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: P30.1
+    publisher: ASME
+    year: '2024'
+  :file: data/asme-p30-1-2024.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: PALD
+    publisher: ASME
+    year: '2009'
+  :file: data/asme-pald-2009.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: PASE
+    publisher: ASME
+    year: '2014'
+  :file: data/asme-pase-2014.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: PASE
+    publisher: ASME
+    year: '2019'
+  :file: data/asme-pase-2019.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: PASE
+    publisher: ASME
+    year: '2024'
+  :file: data/asme-pase-2024.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: PCC-1
+    publisher: ASME
+    year: '2000'
+  :file: data/asme-pcc-1-2000.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: PCC-1
+    publisher: ASME
+    year: '2013'
+  :file: data/asme-pcc-1-2013.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: PCC-1
+    publisher: ASME
+    year: '2019'
+  :file: data/asme-pcc-1-2019.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: PCC-1
+    publisher: ASME
+    year: '2022'
+  :file: data/asme-pcc-1-2022.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: PCC-1
+    publisher: ASME
+    year: '2026'
+  :file: data/asme-pcc-1-2026.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: PCC-2
+    publisher: ASME
+    year: '2015'
+  :file: data/asme-pcc-2-2015.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: PCC-2
+    publisher: ASME
+    year: '2018'
+  :file: data/asme-pcc-2-2018.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: PCC-2
+    publisher: ASME
+    year: '2022'
+  :file: data/asme-pcc-2-2022.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: PCC-2
+    publisher: ASME
+    year: '2026'
+  :file: data/asme-pcc-2-2026.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: PCC-3
+    publisher: ASME
+    year: '2017'
+  :file: data/asme-pcc-3-2017.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: PCC-3
+    publisher: ASME
+    year: '2022'
+  :file: data/asme-pcc-3-2022.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: PDS-1.1
+    publisher: ASME
+    year: '2013'
+  :file: data/asme-pds-1-1-2013.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: PDS-1.1
+    publisher: ASME
+    year: '2023'
+  :file: data/asme-pds-1-1-2023.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: PHM-1
+    publisher: ASME
+    year: '2025'
+  :file: data/asme-phm-1-2025.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: POM101
+    publisher: ASME
+    year: '2013'
+  :file: data/asme-pom101-2013.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: POM102
+    publisher: ASME
+    year: '2014'
+  :file: data/asme-pom102-2014.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: PSD-1
+    publisher: ASME
+    year: '2026'
+  :file: data/asme-psd-1-2026.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: PTB-1
+    publisher: ASME
+    year: '2014'
+  :file: data/asme-ptb-1-2014.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: PTB-10
+    publisher: ASME
+    year: '2015'
+  :file: data/asme-ptb-10-2015.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: PTB-11
+    publisher: ASME
+    year: '2017'
+  :file: data/asme-ptb-11-2017.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: PTB-12
+    publisher: ASME
+    year: '2017'
+  :file: data/asme-ptb-12-2017.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: PTB-13
+    publisher: ASME
+    year: '2021'
+  :file: data/asme-ptb-13-2021.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: PTB-15
+    publisher: ASME
+    year: '2023'
+  :file: data/asme-ptb-15-2023.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: PTB-2
+    publisher: ASME
+    year: '2022'
+  :file: data/asme-ptb-2-2022.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: PTB-3
+    publisher: ASME
+    year: '2022'
+  :file: data/asme-ptb-3-2022.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: PTB-4
+    publisher: ASME
+    year: '2021'
+  :file: data/asme-ptb-4-2021.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: PTB-5
+    publisher: ASME
+    year: '2013'
+  :file: data/asme-ptb-5-2013.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: PTB-5
+    publisher: ASME
+    year: '2019'
+  :file: data/asme-ptb-5-2019.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: PTB-6
+    publisher: ASME
+    year: '2013'
+  :file: data/asme-ptb-6-2013.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: PTB-7
+    publisher: ASME
+    year: '2014'
+  :file: data/asme-ptb-7-2014.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: PTB-8
+    publisher: ASME
+    year: '2014'
+  :file: data/asme-ptb-8-2014.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: PTB-9
+    publisher: ASME
+    year: '2014'
+  :file: data/asme-ptb-9-2014.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: PTC1
+    publisher: ASME
+    year: '2015'
+  :file: data/asme-ptc1-2015.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: PTC1
+    publisher: ASME
+    year: '2022'
+  :file: data/asme-ptc1-2022.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: PTC10
+    publisher: ASME
+    year: '2022'
+  :file: data/asme-ptc10-2022.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: PTC11
+    publisher: ASME
+    year: '2008'
+  :file: data/asme-ptc11-2008.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: PTC12.1
+    publisher: ASME
+    year: '2015'
+  :file: data/asme-ptc12-1-2015.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: PTC12.2
+    publisher: ASME
+    year: '2010'
+  :file: data/asme-ptc12-2-2010.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: PTC12.3
+    publisher: ASME
+    year: '1997'
+  :file: data/asme-ptc12-3-1997.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: PTC12.4
+    publisher: ASME
+    year: '1992'
+  :file: data/asme-ptc12-4-1992.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: PTC12.5
+    publisher: ASME
+    year: '2000'
+  :file: data/asme-ptc12-5-2000.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: PTC13
+    publisher: ASME
+    year: '2018'
+  :file: data/asme-ptc13-2018.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: PTC17
+    publisher: ASME
+    year: '1973'
+  :file: data/asme-ptc17-1973.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: PTC18
+    publisher: ASME
+    year: '2020'
+  :file: data/asme-ptc18-2020.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: PTC19.1
+    publisher: ASME
+    year: '2018'
+  :file: data/asme-ptc19-1-2018.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: PTC19.10
+    publisher: ASME
+    year: '1981'
+  :file: data/asme-ptc19-10-1981.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: PTC19.11
+    publisher: ASME
+    year: '2008'
+  :file: data/asme-ptc19-11-2008.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: PTC19.2
+    publisher: ASME
+    year: '2010'
+  :file: data/asme-ptc19-2-2010.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: PTC19.22
+    publisher: ASME
+    year: '2007'
+  :file: data/asme-ptc19-22-2007.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: PTC19.23
+    publisher: ASME
+    year: '1980'
+  :file: data/asme-ptc19-23-1980.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: PTC19.3
+    publisher: ASME
+    year: '1974'
+  :file: data/asme-ptc19-3-1974.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: PTC19.3
+    publisher: ASME
+    year: '2024'
+  :file: data/asme-ptc19-3-2024.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: PTC19.3
+    publisher: ASME
+    year: '2010'
+    ptc_suffix: TW
+  :file: data/asme-ptc19-3-tw-2010.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: PTC19.3
+    publisher: ASME
+    year: '2016'
+    ptc_suffix: TW
+  :file: data/asme-ptc19-3-tw-2016.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: PTC19.5
+    publisher: ASME
+    year: '2022'
+  :file: data/asme-ptc19-5-2022.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: PTC19.6
+    publisher: ASME
+    year: '2018'
+  :file: data/asme-ptc19-6-2018.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: PTC19.7
+    publisher: ASME
+    year: '1980'
+  :file: data/asme-ptc19-7-1980.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: PTC2
+    publisher: ASME
+    year: '2001'
+  :file: data/asme-ptc2-2001.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: PTC20.2
+    publisher: ASME
+    year: '1965'
+  :file: data/asme-ptc20-2-1965.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: PTC21
+    publisher: ASME
+    year: '1991'
+  :file: data/asme-ptc21-1991.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: PTC22
+    publisher: ASME
+    year: '2005'
+  :file: data/asme-ptc22-2005.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: PTC22
+    publisher: ASME
+    year: '2014'
+  :file: data/asme-ptc22-2014.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: PTC22
+    publisher: ASME
+    year: '2023'
+  :file: data/asme-ptc22-2023.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: PTC23
+    publisher: ASME
+    year: '2003'
+  :file: data/asme-ptc23-2003.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: PTC24
+    publisher: ASME
+    year: '1976'
+  :file: data/asme-ptc24-1976.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: PTC25
+    publisher: ASME
+    year: '2014'
+  :file: data/asme-ptc25-2014.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: PTC25
+    publisher: ASME
+    year: '2018'
+  :file: data/asme-ptc25-2018.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: PTC25
+    publisher: ASME
+    year: '2023'
+  :file: data/asme-ptc25-2023.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: PTC28
+    publisher: ASME
+    year: '1965'
+  :file: data/asme-ptc28-1965.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: PTC29
+    publisher: ASME
+    year: '2005'
+  :file: data/asme-ptc29-2005.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: PTC30
+    publisher: ASME
+    year: '1991'
+  :file: data/asme-ptc30-1991.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: PTC30.1
+    publisher: ASME
+    year: '2007'
+  :file: data/asme-ptc30-1-2007.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: PTC31
+    publisher: ASME
+    year: '2011'
+  :file: data/asme-ptc31-2011.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: PTC32.1
+    publisher: ASME
+    year: '1969'
+  :file: data/asme-ptc32-1-1969.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: PTC34
+    publisher: ASME
+    year: '2017'
+  :file: data/asme-ptc34-2017.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: PTC36
+    publisher: ASME
+    year: '2018'
+  :file: data/asme-ptc36-2018.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: PTC38
+    publisher: ASME
+    year: '1980'
+  :file: data/asme-ptc38-1980.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: PTC39
+    publisher: ASME
+    year: '2005'
+  :file: data/asme-ptc39-2005.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: PTC4
+    publisher: ASME
+    year: '2013'
+  :file: data/asme-ptc4-2013.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: PTC4.2
+    publisher: ASME
+    year: '1969'
+  :file: data/asme-ptc4-2-1969.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: PTC4.3
+    publisher: ASME
+    year: '2017'
+  :file: data/asme-ptc4-3-2017.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: PTC4.4
+    publisher: ASME
+    year: '2008'
+  :file: data/asme-ptc4-4-2008.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: PTC4.4
+    publisher: ASME
+    year: '2023'
+  :file: data/asme-ptc4-4-2023.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: PTC40
+    publisher: ASME
+    year: '2017'
+  :file: data/asme-ptc40-2017.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: PTC42
+    publisher: ASME
+    year: '1988'
+  :file: data/asme-ptc42-1988.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: PTC46
+    publisher: ASME
+    year: '1996'
+  :file: data/asme-ptc46-1996.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: PTC46
+    publisher: ASME
+    year: '2015'
+  :file: data/asme-ptc46-2015.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: PTC47
+    publisher: ASME
+    year: '2020'
+  :file: data/asme-ptc47-2020.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: PTC47.1
+    publisher: ASME
+    year: '2017'
+  :file: data/asme-ptc47-1-2017.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: PTC47.2
+    publisher: ASME
+    year: '2019'
+  :file: data/asme-ptc47-2-2019.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: PTC47.4
+    publisher: ASME
+    year: '2015'
+  :file: data/asme-ptc47-4-2015.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: PTC50
+    publisher: ASME
+    year: '2002'
+  :file: data/asme-ptc50-2002.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: PTC51
+    publisher: ASME
+    year: '2011'
+  :file: data/asme-ptc51-2011.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: PTC52
+    publisher: ASME
+    year: '2020'
+  :file: data/asme-ptc52-2020.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: PTC53
+    publisher: ASME
+    year: '2022'
+  :file: data/asme-ptc53-2022.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: PTC55
+    publisher: ASME
+    year: '2013'
+  :file: data/asme-ptc55-2013.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: PTC6
+    publisher: ASME
+    year: '2004'
+  :file: data/asme-ptc6-2004.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: PTC6.2
+    publisher: ASME
+    year: '2011'
+  :file: data/asme-ptc6-2-2011.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: PTC70
+    publisher: ASME
+    year: '2009'
+  :file: data/asme-ptc70-2009.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: PTC8.2
+    publisher: ASME
+    year: '1990'
+  :file: data/asme-ptc8-2-1990.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: PTC9
+    publisher: ASME
+    year: '1970'
+  :file: data/asme-ptc9-1970.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: PTCPM
+    publisher: ASME
+    year: '2010'
+  :file: data/asme-ptcpm-2010.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: PVHO-1
+    publisher: ASME
+    year: '2007'
+  :file: data/asme-pvho-1-2007.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: PVHO-1
+    publisher: ASME
+    year: '2012'
+  :file: data/asme-pvho-1-2012.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: PVHO-1
+    publisher: ASME
+    year: '2016'
+  :file: data/asme-pvho-1-2016.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: PVHO-1
+    publisher: ASME
+    year: '2019'
+  :file: data/asme-pvho-1-2019.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: PVHO-1
+    publisher: ASME
+    year: '2023'
+  :file: data/asme-pvho-1-2023.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: PVHO-2
+    publisher: ASME
+    year: '2003'
+  :file: data/asme-pvho-2-2003.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: PVHO-2
+    publisher: ASME
+    year: '2012'
+  :file: data/asme-pvho-2-2012.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: PVHO-2
+    publisher: ASME
+    year: '2016'
+  :file: data/asme-pvho-2-2016.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: PVHO-2
+    publisher: ASME
+    year: '2019'
+  :file: data/asme-pvho-2-2019.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: PVHO-2
+    publisher: ASME
+    year: '2025'
+  :file: data/asme-pvho-2-2025.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: QAI-1
+    publisher: ASME
+    year: '2010'
+  :file: data/asme-qai-1-2010.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: QAI-1
+    publisher: ASME
+    year: '2016'
+  :file: data/asme-qai-1-2016.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: QAI-1
+    publisher: ASME
+    year: '2018'
+  :file: data/asme-qai-1-2018.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: QAI-1
+    publisher: ASME
+    year: '2023'
+  :file: data/asme-qai-1-2023.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: QAI-1
+    publisher: ASME
+    year: '2025'
+  :file: data/asme-qai-1-2025.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: QEI-1
+    publisher: ASME
+    year: '2013'
+  :file: data/asme-qei-1-2013.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: QEI-1
+    publisher: ASME
+    year: '2018'
+  :file: data/asme-qei-1-2018.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: QEI-1
+    publisher: ASME
+    year: '2024'
+  :file: data/asme-qei-1-2024.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: QFO-1
+    publisher: ASME
+    year: '1998'
+  :file: data/asme-qfo-1-1998.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: QME-1
+    publisher: ASME
+    year: '2002'
+  :file: data/asme-qme-1-2002.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: QME-1
+    publisher: ASME
+    year: '2007'
+  :file: data/asme-qme-1-2007.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: QME-1
+    publisher: ASME
+    year: '2012'
+  :file: data/asme-qme-1-2012.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: QME-1
+    publisher: ASME
+    year: '2017'
+  :file: data/asme-qme-1-2017.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: QME-1
+    publisher: ASME
+    year: '2023'
+  :file: data/asme-qme-1-2023.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: QME-1
+    publisher: ASME
+    year: '2025'
+  :file: data/asme-qme-1-2025.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: QPS
+    publisher: ASME
+    year: '2021'
+  :file: data/asme-qps-2021.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: QRO-1
+    publisher: ASME
+    year: '2005'
+  :file: data/asme-qro-1-2005.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: RA-S-1.1
+    publisher: ASME/ANS
+    year: '2022'
+    joint_publisher: ASME/ANS
+  :file: data/asme-ans-ra-s-1-1-2022.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: RA-S-1.1
+    publisher: ASME/ANS
+    year: '2024'
+    joint_publisher: ASME/ANS
+  :file: data/asme-ans-ra-s-1-1-2024.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: RA-S-1.2
+    publisher: ASME/ANS
+    year: '2014'
+    joint_publisher: ASME/ANS
+  :file: data/asme-ans-ra-s-1-2-2014.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: RA-S-1.2
+    publisher: ASME/ANS
+    year: '2024'
+    joint_publisher: ASME/ANS
+  :file: data/asme-ans-ra-s-1-2-2024.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: RA-S-1.3
+    publisher: ASME/ANS
+    year: '2017'
+    joint_publisher: ASME/ANS
+  :file: data/asme-ans-ra-s-1-3-2017.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: RA-S-1.3
+    publisher: ASME/ANS
+    year: '2025'
+    joint_publisher: ASME/ANS
+  :file: data/asme-ans-ra-s-1-3-2025.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: RA-S-1.4
+    publisher: ASME/ANS
+    year: '2021'
+    joint_publisher: ASME/ANS
+  :file: data/asme-ans-ra-s-1-4-2021.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: RT
+    publisher: ASME
+    year: '2026'
+  :file: data/asme-rt-2026.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: RT-1
+    publisher: ASME
+    year: '2015'
+  :file: data/asme-rt-1-2015.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: RT-1
+    publisher: ASME
+    year: '2020'
+  :file: data/asme-rt-1-2020.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: RT-2
+    publisher: ASME
+    year: '2014'
+  :file: data/asme-rt-2-2014.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: RT-2
+    publisher: ASME
+    year: '2021'
+  :file: data/asme-rt-2-2021.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: RTP-1
+    publisher: ASME
+    year: '2017'
+  :file: data/asme-rtp-1-2017.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: RTP-1
+    publisher: ASME
+    year: '2019'
+  :file: data/asme-rtp-1-2019.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: RTP-1
+    publisher: ASME
+    year: '2021'
+  :file: data/asme-rtp-1-2021.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: RTP-1
+    publisher: ASME
+    year: '2023'
+  :file: data/asme-rtp-1-2023.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: RTP-1
+    publisher: ASME
+    year: '2025'
+  :file: data/asme-rtp-1-2025.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: SBS
+    publisher: ASME
+    year: '2023'
+  :file: data/asme-sbs-2023.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: SI-1
+    publisher: ASME
+    year: '1982'
+  :file: data/asme-si-1-1982.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: SRB-1
+    publisher: ASME
+    year: '2018'
+  :file: data/asme-srb-1-2018.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: STB-1
+    publisher: ASME
+    year: '2020'
+  :file: data/asme-stb-1-2020.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: STP
+    publisher: ASME
+    year: '2012'
+  :file: data/asme-stp-2012.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: STS-1
+    publisher: ASME
+    year: '2021'
+  :file: data/asme-sts-1-2021.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: STS-1
+    publisher: ASME
+    year: '2026'
+  :file: data/asme-sts-1-2026.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: TDP-1
+    publisher: ASME
+    year: '1998'
+  :file: data/asme-tdp-1-1998.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: TDP-1
+    publisher: ASME
+    year: '2013'
+  :file: data/asme-tdp-1-2013.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: TDP-1
+    publisher: ASME
+    year: '2023'
+  :file: data/asme-tdp-1-2023.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: TDP-2
+    publisher: ASME
+    year: '2012'
+  :file: data/asme-tdp-2-2012.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: TES-1
+    publisher: ASME
+    year: '2020'
+  :file: data/asme-tes-1-2020.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: TES-1
+    publisher: ASME
+    year: '2023'
+  :file: data/asme-tes-1-2023.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: TGP-1
+    publisher: ASME
+    year: '2023'
+  :file: data/asme-tgp-1-2023.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: TRA17.1-8.4
+    publisher: ASME
+    year: '2013'
+  :file: data/asme-tra17-1-8-4-2013.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: TRA17.1-8.4
+    publisher: ASME
+    year: '2020'
+  :file: data/asme-tra17-1-8-4-2020.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: V&V10
+    publisher: ASME
+    year: '2019'
+  :file: data/asme-v-v10-2019.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: V&V10.1
+    publisher: ASME
+    year: '2012'
+  :file: data/asme-v-v10-1-2012.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: V&V20
+    publisher: ASME
+    year: '2009'
+  :file: data/asme-v-v20-2009.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: V&V40
+    publisher: ASME
+    year: '2018'
+  :file: data/asme-v-v40-2018.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: VVUQ1
+    publisher: ASME
+    year: '2022'
+  :file: data/asme-vvuq1-2022.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: VVUQ10.2
+    publisher: ASME
+    year: '2021'
+  :file: data/asme-vvuq10-2-2021.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: VVUQ20.1
+    publisher: ASME
+    year: '2024'
+  :file: data/asme-vvuq20-1-2024.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: VVUQ30.1
+    publisher: ASME
+    year: '2024'
+  :file: data/asme-vvuq30-1-2024.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: VVUQ40.1
+    publisher: ASME
+    year: '2026'
+  :file: data/asme-vvuq40-1-2026.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: VVUQ50.1
+    publisher: ASME
+    year: '2025'
+  :file: data/asme-vvuq50-1-2025.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: VVUQ60.1
+    publisher: ASME
+    year: '2025'
+  :file: data/asme-vvuq60-1-2025.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: Y14.1
+    publisher: ASME
+    year: '2020'
+  :file: data/asme-y14-1-2020.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: Y14.100
+    publisher: ASME
+    year: '2004'
+  :file: data/asme-y14-100-2004.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: Y14.100
+    publisher: ASME
+    year: '2013'
+  :file: data/asme-y14-100-2013.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: Y14.100
+    publisher: ASME
+    year: '2017'
+  :file: data/asme-y14-100-2017.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: Y14.13M
+    publisher: ASME
+    year: '1981'
+  :file: data/asme-y14-13m-1981.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: Y14.18M
+    publisher: ASME
+    year: '1986'
+  :file: data/asme-y14-18m-1986.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: Y14.2
+    publisher: ASME
+    year: '2008'
+  :file: data/asme-y14-2-2008.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: Y14.2
+    publisher: ASME
+    year: '2014'
+  :file: data/asme-y14-2-2014.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: Y14.24
+    publisher: ASME
+    year: '2020'
+  :file: data/asme-y14-24-2020.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: Y14.3
+    publisher: ASME
+    year: '2012'
+  :file: data/asme-y14-3-2012.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: Y14.31
+    publisher: ASME
+    year: '2014'
+  :file: data/asme-y14-31-2014.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: Y14.32.1M
+    publisher: ASME
+    year: '1994'
+  :file: data/asme-y14-32-1m-1994.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: Y14.34
+    publisher: ASME
+    year: '2013'
+  :file: data/asme-y14-34-2013.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: Y14.35
+    publisher: ASME
+    year: '2014'
+  :file: data/asme-y14-35-2014.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: Y14.35
+    publisher: ASME
+    year: '2025'
+  :file: data/asme-y14-35-2025.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: Y14.36
+    publisher: ASME
+    year: '1996'
+  :file: data/asme-y14-36-1996.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: Y14.36
+    publisher: ASME
+    year: '2018'
+  :file: data/asme-y14-36-2018.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: Y14.37
+    publisher: ASME
+    year: '2012'
+  :file: data/asme-y14-37-2012.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: Y14.37
+    publisher: ASME
+    year: '2019'
+  :file: data/asme-y14-37-2019.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: Y14.38
+    publisher: ASME
+    year: '2019'
+  :file: data/asme-y14-38-2019.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: Y14.41
+    publisher: ASME
+    year: '2012'
+  :file: data/asme-y14-41-2012.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: Y14.41
+    publisher: ASME
+    year: '2019'
+  :file: data/asme-y14-41-2019.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: Y14.41
+    publisher: ASME
+    year: '2026'
+  :file: data/asme-y14-41-2026.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: Y14.43
+    publisher: ASME
+    year: '2011'
+  :file: data/asme-y14-43-2011.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: Y14.44
+    publisher: ASME
+    year: '2008'
+  :file: data/asme-y14-44-2008.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: Y14.45
+    publisher: ASME
+    year: '2021'
+  :file: data/asme-y14-45-2021.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: Y14.46
+    publisher: ASME
+    year: '2022'
+  :file: data/asme-y14-46-2022.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: Y14.47
+    publisher: ASME
+    year: '2019'
+  :file: data/asme-y14-47-2019.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: Y14.47
+    publisher: ASME
+    year: '2023'
+  :file: data/asme-y14-47-2023.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: Y14.49
+    publisher: ASME
+    year: '2025'
+  :file: data/asme-y14-49-2025.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: Y14.5
+    publisher: ASME
+    year: '1994'
+  :file: data/asme-y14-5-1994.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: Y14.5
+    publisher: ASME
+    year: '2009'
+    language: SPANISH
+  :file: data/asme-y14-5-2009-spanish.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: Y14.5
+    publisher: ASME
+    year: '2009'
+  :file: data/asme-y14-5-2009.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: Y14.5
+    publisher: ASME
+    year: '2018'
+  :file: data/asme-y14-5-2018.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: Y14.5.1
+    publisher: ASME
+    year: '1994'
+  :file: data/asme-y14-5-1-1994.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: Y14.5.1
+    publisher: ASME
+    year: '2019'
+  :file: data/asme-y14-5-1-2019.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: Y14.5.2
+    publisher: ASME
+    year: '2017'
+  :file: data/asme-y14-5-2-2017.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: Y14.6
+    publisher: ASME
+    year: '2001'
+  :file: data/asme-y14-6-2001.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: Y14.7.1
+    publisher: ASME
+    year: '1971'
+  :file: data/asme-y14-7-1-1971.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: Y14.8
+    publisher: ASME
+    year: '2022'
+  :file: data/asme-y14-8-2022.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: Y32.10
+    publisher: ASME
+    year: '1967'
+  :file: data/asme-y32-10-1967.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: Y32.11
+    publisher: ASME
+    year: '1961'
+  :file: data/asme-y32-11-1961.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: Y32.18
+    publisher: ASME
+    year: '1972'
+  :file: data/asme-y32-18-1972.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: Y32.2.3
+    publisher: ASME
+    year: '1949'
+  :file: data/asme-y32-2-3-1949.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: Y32.2.4
+    publisher: ASME
+    year: '1949'
+  :file: data/asme-y32-2-4-1949.yaml
+- :id:
+    _type: pubid:asme:standard
+    number: Y32.7
+    publisher: ASME
+    year: '1972'
+  :file: data/asme-y32-7-1972.yaml

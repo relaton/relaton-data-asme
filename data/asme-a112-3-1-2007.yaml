@@ -1,0 +1,55 @@
+---
+id: ASMEA112312007
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Stainless Steel Drainage Systems for Sanitary DWV Storm & Vacuum Applications
+    Above & Below Ground
+  type: title-main
+- language: en
+  script: Latn
+  content: Stainless Steel Drainage Systems for Sanitary DWV Storm & Vacuum Applications
+    Above & Below Ground
+  type: main
+source:
+- type: src
+  content: https://www.asme.org/codes-standards/find-codes-standards/a112-3-1-stainless-steel-drainage-systems-sanitary-dwv-storm-vacuum-applications-ground?productKey=J13607
+- type: product_id
+  content: J13607
+docidentifier:
+- content: ASME A112.3.1-2007
+  type: ASME
+  primary: true
+- content: J13607
+  type: ASME-PRODUCT
+date:
+- type: published
+  at: '2007'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: American Society of Mechanical Engineers
+    abbreviation:
+      content: ASME
+    identifier:
+    - type: uri
+      content: https://www.asme.org/
+edition:
+  content: '2007'
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+ext:
+  doctype:
+    content: standard
+  flavor: asme

@@ -1,0 +1,53 @@
+---
+id: ASMEPTC381980
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Determining the Concentration of Particulate Matter in A Gas Stream
+  type: title-main
+- language: en
+  script: Latn
+  content: Determining the Concentration of Particulate Matter in A Gas Stream
+  type: main
+source:
+- type: src
+  content: https://www.asme.org/codes-standards/find-codes-standards/determining-the-concentration-of-particulate-matter-in-a-gas-stream?productKey=C0004U
+- type: product_id
+  content: C0004U
+docidentifier:
+- content: ASME PTC38-1980
+  type: ASME
+  primary: true
+- content: C0004U
+  type: ASME-PRODUCT
+date:
+- type: published
+  at: '1980'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: American Society of Mechanical Engineers
+    abbreviation:
+      content: ASME
+    identifier:
+    - type: uri
+      content: https://www.asme.org/
+edition:
+  content: '1980'
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+ext:
+  doctype:
+    content: standard
+  flavor: asme

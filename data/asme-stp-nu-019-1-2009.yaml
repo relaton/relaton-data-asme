@@ -1,0 +1,55 @@
+---
+id: ASMESTPNU01912009
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Verification of Allowable Stresses in ASME Section III Subsection NH for
+    Grade 91 Steel
+  type: title-main
+- language: en
+  script: Latn
+  content: Verification of Allowable Stresses in ASME Section III Subsection NH for
+    Grade 91 Steel
+  type: main
+source:
+- type: src
+  content: https://www.asme.org/codes-standards/find-codes-standards/verification-of-allowable-stresses-in-asme-section-iii-subsection-nh-for-grade-91-steel?productKey=A1850T
+- type: product_id
+  content: A1850T
+docidentifier:
+- content: ASME STP-NU-019-1-2009
+  type: ASME
+  primary: true
+- content: A1850T
+  type: ASME-PRODUCT
+date:
+- type: published
+  at: '2009'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: American Society of Mechanical Engineers
+    abbreviation:
+      content: ASME
+    identifier:
+    - type: uri
+      content: https://www.asme.org/
+edition:
+  content: '2009'
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+ext:
+  doctype:
+    content: standard
+  flavor: asme

@@ -1,0 +1,53 @@
+---
+id: ASMEPTC402017
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Flue Gas Desulfurization Units
+  type: title-main
+- language: en
+  script: Latn
+  content: Flue Gas Desulfurization Units
+  type: main
+source:
+- type: src
+  content: https://www.asme.org/codes-standards/find-codes-standards/flue-gas-desulfurization-units?productKey=C0581Q
+- type: product_id
+  content: C0581Q
+docidentifier:
+- content: ASME PTC40-2017
+  type: ASME
+  primary: true
+- content: C0581Q
+  type: ASME-PRODUCT
+date:
+- type: published
+  at: '2017'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: American Society of Mechanical Engineers
+    abbreviation:
+      content: ASME
+    identifier:
+    - type: uri
+      content: https://www.asme.org/
+edition:
+  content: '2017'
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+ext:
+  doctype:
+    content: standard
+  flavor: asme

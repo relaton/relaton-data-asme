@@ -1,0 +1,53 @@
+---
+id: ASMEPTC22001
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Definitions and Values Code
+  type: title-main
+- language: en
+  script: Latn
+  content: Definitions and Values Code
+  type: main
+source:
+- type: src
+  content: https://www.asme.org/codes-standards/find-codes-standards/definitions-and-values-code?productKey=C0070Q
+- type: product_id
+  content: C0070Q
+docidentifier:
+- content: ASME PTC2-2001
+  type: ASME
+  primary: true
+- content: C0070Q
+  type: ASME-PRODUCT
+date:
+- type: published
+  at: '2001'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: American Society of Mechanical Engineers
+    abbreviation:
+      content: ASME
+    identifier:
+    - type: uri
+      content: https://www.asme.org/
+edition:
+  content: '2001'
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+ext:
+  doctype:
+    content: standard
+  flavor: asme

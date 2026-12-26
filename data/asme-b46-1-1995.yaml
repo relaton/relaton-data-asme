@@ -1,0 +1,58 @@
+---
+id: ASMEB4611995
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Surface Texture (Surface Roughness Waviness and Lay)
+  type: title-main
+- language: en
+  script: Latn
+  content: Surface Texture (Surface Roughness Waviness and Lay)
+  type: main
+source:
+- type: src
+  content: https://www.asme.org/codes-standards/find-codes-standards/b46-1-surface-texture?productKey=M0191U
+- type: product_id
+  content: M0191U
+docidentifier:
+- content: ASME B46.1-1995
+  type: ASME
+  primary: true
+- content: M0191U
+  type: ASME-PRODUCT
+date:
+- type: published
+  at: '1995'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: American Society of Mechanical Engineers
+    abbreviation:
+      content: ASME
+    identifier:
+    - type: uri
+      content: https://www.asme.org/
+edition:
+  content: '1995'
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+relation:
+- type: hasSuccessor
+  bibitem:
+    formattedref:
+      content: ASME B46.1-2002
+ext:
+  doctype:
+    content: standard
+  flavor: asme

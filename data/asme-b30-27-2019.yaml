@@ -1,0 +1,62 @@
+---
+id: ASMEB30272019
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Material Placement Systems
+  type: title-main
+- language: en
+  script: Latn
+  content: Material Placement Systems
+  type: main
+source:
+- type: src
+  content: https://www.asme.org/codes-standards/find-codes-standards/b30-27-material-placement-systems?productKey=J17425
+- type: product_id
+  content: J17425
+docidentifier:
+- content: ASME B30.27-2019
+  type: ASME
+  primary: true
+- content: J17425
+  type: ASME-PRODUCT
+date:
+- type: published
+  at: '2019'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: American Society of Mechanical Engineers
+    abbreviation:
+      content: ASME
+    identifier:
+    - type: uri
+      content: https://www.asme.org/
+edition:
+  content: '2019'
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+relation:
+- type: hasSuccessor
+  bibitem:
+    formattedref:
+      content: ASME B30.27-2025
+- type: successorOf
+  bibitem:
+    formattedref:
+      content: ASME B30.27-2014
+ext:
+  doctype:
+    content: standard
+  flavor: asme

@@ -1,0 +1,55 @@
+---
+id: ASMEVVUQ1022021
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: The Role of Uncertainty Quantification in Verification and Validation of
+    Computational Solid Mechanics Models
+  type: title-main
+- language: en
+  script: Latn
+  content: The Role of Uncertainty Quantification in Verification and Validation of
+    Computational Solid Mechanics Models
+  type: main
+source:
+- type: src
+  content: https://www.asme.org/codes-standards/find-codes-standards/the-role-of-uncertainty-quantification-in-verification-and-validation-of-computational-solid-mechanics-models?productKey=C0902Q
+- type: product_id
+  content: C0902Q
+docidentifier:
+- content: ASME VVUQ10.2-2021
+  type: ASME
+  primary: true
+- content: C0902Q
+  type: ASME-PRODUCT
+date:
+- type: published
+  at: '2021'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: American Society of Mechanical Engineers
+    abbreviation:
+      content: ASME
+    identifier:
+    - type: uri
+      content: https://www.asme.org/
+edition:
+  content: '2021'
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+ext:
+  doctype:
+    content: standard
+  flavor: asme

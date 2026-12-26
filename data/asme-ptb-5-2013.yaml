@@ -1,0 +1,60 @@
+---
+id: ASMEPTB52013
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: ASME Boiler and Pressure Vessel Code Section VIII Division 3 Example Problem
+    Manual
+  type: title-main
+- language: en
+  script: Latn
+  content: ASME Boiler and Pressure Vessel Code Section VIII Division 3 Example Problem
+    Manual
+  type: main
+source:
+- type: src
+  content: https://www.asme.org/codes-standards/find-codes-standards/asme-boiler-and-pressure-vessel-code-section-viii-division-3-example-problem-manual?productKey=A24119
+- type: product_id
+  content: A24119
+docidentifier:
+- content: ASME PTB-5-2013
+  type: ASME
+  primary: true
+- content: A24119
+  type: ASME-PRODUCT
+date:
+- type: published
+  at: '2013'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: American Society of Mechanical Engineers
+    abbreviation:
+      content: ASME
+    identifier:
+    - type: uri
+      content: https://www.asme.org/
+edition:
+  content: '2013'
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+relation:
+- type: hasSuccessor
+  bibitem:
+    formattedref:
+      content: ASME PTB-5-2019
+ext:
+  doctype:
+    content: standard
+  flavor: asme

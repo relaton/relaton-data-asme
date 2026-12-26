@@ -1,0 +1,58 @@
+---
+id: ASMEB36192026
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Welded and Seamless Wrought Stainless Steel Pipe
+  type: title-main
+- language: en
+  script: Latn
+  content: Welded and Seamless Wrought Stainless Steel Pipe
+  type: main
+source:
+- type: src
+  content: https://www.asme.org/codes-standards/find-codes-standards/welded-and-seamless-wrought-stainless-steel-pipe-(w-5-23-errata)?productKey=M0132T
+- type: product_id
+  content: M0132T
+docidentifier:
+- content: ASME B36.19-2026
+  type: ASME
+  primary: true
+- content: M0132T
+  type: ASME-PRODUCT
+date:
+- type: published
+  at: '2026'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: American Society of Mechanical Engineers
+    abbreviation:
+      content: ASME
+    identifier:
+    - type: uri
+      content: https://www.asme.org/
+edition:
+  content: '2026'
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+relation:
+- type: successorOf
+  bibitem:
+    formattedref:
+      content: ASME B36.19-2022
+ext:
+  doctype:
+    content: standard
+  flavor: asme

@@ -1,0 +1,55 @@
+---
+id: ASMEVVUQ12022
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Verification Validation and Uncertainty Quantification Terminology in Computational
+    Modeling and Simulation
+  type: title-main
+- language: en
+  script: Latn
+  content: Verification Validation and Uncertainty Quantification Terminology in Computational
+    Modeling and Simulation
+  type: main
+source:
+- type: src
+  content: https://www.asme.org/codes-standards/find-codes-standards/verification-validation-and-uncertainty-quantification-terminology-in-computational-modeling-and-simulation?productKey=C0922Q
+- type: product_id
+  content: C0922Q
+docidentifier:
+- content: ASME VVUQ1-2022
+  type: ASME
+  primary: true
+- content: C0922Q
+  type: ASME-PRODUCT
+date:
+- type: published
+  at: '2022'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: American Society of Mechanical Engineers
+    abbreviation:
+      content: ASME
+    identifier:
+    - type: uri
+      content: https://www.asme.org/
+edition:
+  content: '2022'
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+ext:
+  doctype:
+    content: standard
+  flavor: asme

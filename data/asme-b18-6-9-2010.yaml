@@ -1,0 +1,53 @@
+---
+id: ASMEB18692010
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Wing Nuts (Inch Series)
+  type: title-main
+- language: en
+  script: Latn
+  content: Wing Nuts (Inch Series)
+  type: main
+source:
+- type: src
+  content: https://www.asme.org/codes-standards/find-codes-standards/b18-6-9-wing-nuts?productKey=M2021Q
+- type: product_id
+  content: M2021Q
+docidentifier:
+- content: ASME B18.6.9-2010
+  type: ASME
+  primary: true
+- content: M2021Q
+  type: ASME-PRODUCT
+date:
+- type: published
+  at: '2010'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: American Society of Mechanical Engineers
+    abbreviation:
+      content: ASME
+    identifier:
+    - type: uri
+      content: https://www.asme.org/
+edition:
+  content: '2010'
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+ext:
+  doctype:
+    content: standard
+  flavor: asme
