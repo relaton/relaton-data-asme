@@ -2,10 +2,10 @@
   "counts": {
     "records_seen": 1162,
     "records_enumerated": 1162,
-    "records_skipped": 0,
-    "records_fetched": 1162,
+    "records_skipped": 1160,
+    "records_fetched": 2,
     "records_unchanged": 0,
-    "records_written": 1162,
+    "records_written": 2,
     "records_failed": 0,
     "records_unindexed": 66,
     "records_pruned": 0,
@@ -354,14 +354,14 @@
     "collisions": []
   },
   "lists_truncated": [],
-  "started_at": "2026-12-26T12:42:06+00:00",
-  "finished_at": "2026-12-26T12:42:50+00:00",
-  "duration_seconds": 44.092,
+  "started_at": "2026-12-26T19:03:52+00:00",
+  "finished_at": "2026-12-26T19:04:40+00:00",
+  "duration_seconds": 47.979,
   "version": 1,
   "dataset": "asme",
   "repository": "relaton/relaton-data-asme",
-  "run_id": "51949195673",
-  "source_revision": "9116bdb0fdb4a35397c0c6c239f453e868075d95",
+  "run_id": "51994075794",
+  "source_revision": "db67ab9248052706800e31407c84e0d0ee3f463b",
   "options": {
     "output": ".",
     "limit": null,
@@ -387,7 +387,7 @@
   "pacing": {
     "gap": 0.5,
     "requests": 52,
-    "slept": 17.037,
+    "slept": 21.257,
     "throttle_rounds": 0,
     "throttled": 0,
     "gave_up": false
