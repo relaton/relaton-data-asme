@@ -2,13 +2,13 @@
   "counts": {
     "records_seen": 1162,
     "records_enumerated": 1162,
-    "records_skipped": 1160,
-    "records_fetched": 2,
+    "records_skipped": 1144,
+    "records_fetched": 18,
     "records_unchanged": 0,
-    "records_written": 2,
+    "records_written": 18,
     "records_failed": 0,
-    "records_unindexed": 66,
-    "records_pruned": 0,
+    "records_unindexed": 1,
+    "records_pruned": 11,
     "prune_refused": 0,
     "collisions": 0,
     "sources_fetched": 0,
@@ -20,348 +20,57 @@
     "failed": [],
     "unindexed": [
       {
-        "file": "data/ans-asme-58-22-2014.yaml",
-        "id": "ANS/ASME-58.22-2014",
-        "error": "Failed to match: expected one of ['CSA', 'API', 'ISO/ASME', 'ASME/ANS', 'ASME'] at line 1 char 1."
-      },
-      {
-        "file": "data/asme-a17-interps-1989.yaml",
-        "id": "ASME A17 INTERPS-1989",
-        "error": "Failed to match: expected one of ['Handbook', '(', '-', '–', '—', '(R', '['] at line 1 char 10."
-      },
-      {
-        "file": "data/asme-api-579-2-asme-ptb-14-2009.yaml",
-        "id": "ASME API 579-2/ASME PTB-14-2009",
-        "error": "Failed to match: expected one of [[\\x30-\\x39]] at line 1 char 15."
-      },
-      {
-        "file": "data/asme-api-579-2-asme-ptb-14-2023.yaml",
-        "id": "ASME API 579-2/ASME PTB-14-2023",
-        "error": "Failed to match: expected one of [[\\x30-\\x39]] at line 1 char 15."
-      },
-      {
-        "file": "data/asme-b31-3-es-spanish-2010.yaml",
-        "id": "ASME B31.3_ES (SPANISH)-2010",
-        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x41-\\x5a], '.', '/', ' ', '-', '–', '—', ':', '(R'] at line 1 char 11."
-      },
-      {
-        "file": "data/asme-b31-8s-es-spanish-2010.yaml",
-        "id": "ASME B31.8S_ES (SPANISH)-2010",
-        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x41-\\x5a], '.', '/', ' ', '-', '–', '—', ':', '(R'] at line 1 char 12."
-      },
-      {
-        "file": "data/asme-b31g-es-spanish-2012.yaml",
-        "id": "ASME B31G_ES (SPANISH)-2012",
-        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x41-\\x5a], '.', '/', ' ', '-', '–', '—', ':', '(R'] at line 1 char 10."
-      },
-      {
-        "file": "data/asme-b31q-es-spanish-2010.yaml",
-        "id": "ASME B31Q_ES (SPANISH)-2010",
-        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x41-\\x5a], '.', '/', ' ', '-', '–', '—', ':', '(R'] at line 1 char 10."
-      },
-      {
-        "file": "data/asme-b89-report-1990.yaml",
-        "id": "ASME B89 REPORT-1990",
-        "error": "Failed to match: expected one of ['Handbook', '(', '-', '–', '—', '(R', '['] at line 1 char 10."
-      },
-      {
-        "file": "data/asme-bpvc-complete-code-2021.yaml",
-        "id": "ASME BPVC COMPLETE CODE-2021",
-        "error": "Failed to match: expected one of ['Handbook', '(', '-', '–', '—', '(R', '['] at line 1 char 20."
-      },
-      {
-        "file": "data/asme-bpvc-complete-code-2023.yaml",
-        "id": "ASME BPVC COMPLETE CODE-2023",
-        "error": "Failed to match: expected one of ['Handbook', '(', '-', '–', '—', '(R', '['] at line 1 char 20."
-      },
-      {
-        "file": "data/asme-bpvc-complete-code-2025.yaml",
-        "id": "ASME BPVC COMPLETE CODE-2025",
-        "error": "Failed to match: expected one of ['Handbook', '(', '-', '–', '—', '(R', '['] at line 1 char 20."
-      },
-      {
-        "file": "data/asme-csa-b44-10-asme-a17-10-2024.yaml",
-        "id": "ASME CSA B44.10/ASME A17.10-2024",
-        "error": "Failed to match: expected one of ['CSA'] at line 1 char 17."
-      },
-      {
-        "file": "data/asme-ptc-6a-2000.yaml",
-        "id": "ASME PTC 6A-2000",
-        "error": "Failed to match: expected one of [[\\x30-\\x39], '.', ' ', '-', '–', '—', ':', '(R'] at line 1 char 11."
-      },
-      {
-        "file": "data/asme-ptc-6s-1988.yaml",
-        "id": "ASME PTC 6S-1988",
-        "error": "Failed to match: expected one of [[\\x30-\\x39], '.', ' ', '-', '–', '—', ':', '(R'] at line 1 char 11."
-      },
-      {
-        "file": "data/asme-ram-1-2020.yaml",
-        "id": "ASME RAM-1-2020",
-        "error": "Failed to match: expected one of [[\\x30-\\x39]] at line 1 char 11."
-      },
-      {
-        "file": "data/asme-ram-2-2016.yaml",
-        "id": "ASME RAM-2-2016",
-        "error": "Failed to match: expected one of [[\\x30-\\x39]] at line 1 char 11."
-      },
-      {
-        "file": "data/asme-stp-nu-009-2008.yaml",
-        "id": "ASME STP-NU-009-2008",
-        "error": "Failed to match: expected one of [[\\x30-\\x39]] at line 1 char 16."
-      },
-      {
         "file": "data/asme-stp-nu-015-2008.yaml",
         "id": "ASME STP- NU-015-2008",
         "error": "Failed to match: expected one of ['20XX', '202X', '20', [\\x30-\\x39]] at line 1 char 11."
-      },
-      {
-        "file": "data/asme-stp-nu-018-2009.yaml",
-        "id": "ASME STP-NU-018-2009",
-        "error": "Failed to match: expected one of [[\\x30-\\x39]] at line 1 char 16."
-      },
-      {
-        "file": "data/asme-stp-nu-019-1-2009.yaml",
-        "id": "ASME STP-NU-019-1-2009",
-        "error": "Failed to match: expected one of [[\\x30-\\x39]] at line 1 char 16."
-      },
-      {
-        "file": "data/asme-stp-nu-020-2008.yaml",
-        "id": "ASME STP-NU-020-2008",
-        "error": "Failed to match: expected one of [[\\x30-\\x39]] at line 1 char 16."
-      },
-      {
-        "file": "data/asme-stp-nu-039-2011.yaml",
-        "id": "ASME STP-NU-039-2011",
-        "error": "Failed to match: expected one of [[\\x30-\\x39]] at line 1 char 16."
-      },
-      {
-        "file": "data/asme-stp-nu-044-2011.yaml",
-        "id": "ASME STP-NU-044-2011",
-        "error": "Failed to match: expected one of [[\\x30-\\x39]] at line 1 char 16."
-      },
-      {
-        "file": "data/asme-stp-nu-045-1-2012.yaml",
-        "id": "ASME STP-NU-045-1-2012",
-        "error": "Failed to match: expected one of [[\\x30-\\x39]] at line 1 char 16."
-      },
-      {
-        "file": "data/asme-stp-nu-063-2013.yaml",
-        "id": "ASME STP-NU-063-2013",
-        "error": "Failed to match: expected one of [[\\x30-\\x39]] at line 1 char 16."
-      },
-      {
-        "file": "data/asme-stp-nu-067-1-2024.yaml",
-        "id": "ASME STP-NU-067-1-2024",
-        "error": "Failed to match: expected one of [[\\x30-\\x39]] at line 1 char 16."
-      },
-      {
-        "file": "data/asme-stp-nu-068-2014.yaml",
-        "id": "ASME STP-NU-068-2014",
-        "error": "Failed to match: expected one of [[\\x30-\\x39]] at line 1 char 16."
-      },
-      {
-        "file": "data/asme-stp-nu-072-2014.yaml",
-        "id": "ASME STP-NU-072-2014",
-        "error": "Failed to match: expected one of [[\\x30-\\x39]] at line 1 char 16."
-      },
-      {
-        "file": "data/asme-stp-nu-078-2016.yaml",
-        "id": "ASME STP-NU-078-2016",
-        "error": "Failed to match: expected one of [[\\x30-\\x39]] at line 1 char 16."
-      },
-      {
-        "file": "data/asme-stp-nu-098-2025.yaml",
-        "id": "ASME STP-NU-098-2025",
-        "error": "Failed to match: expected one of [[\\x30-\\x39]] at line 1 char 16."
-      },
-      {
-        "file": "data/asme-stp-pt-002-2005.yaml",
-        "id": "ASME STP/PT-002-2005",
-        "error": "Failed to match: expected one of ['CSA'] at line 1 char 10."
-      },
-      {
-        "file": "data/asme-stp-pt-003-2005.yaml",
-        "id": "ASME STP/PT-003-2005",
-        "error": "Failed to match: expected one of ['CSA'] at line 1 char 10."
-      },
-      {
-        "file": "data/asme-stp-pt-004-2005.yaml",
-        "id": "ASME STP/PT-004-2005",
-        "error": "Failed to match: expected one of ['CSA'] at line 1 char 10."
-      },
-      {
-        "file": "data/asme-stp-pt-006-2007.yaml",
-        "id": "ASME STP-PT-006-2007",
-        "error": "Failed to match: expected one of [[\\x30-\\x39]] at line 1 char 16."
-      },
-      {
-        "file": "data/asme-stp-pt-011-2008.yaml",
-        "id": "ASME STP-PT-011-2008",
-        "error": "Failed to match: expected one of [[\\x30-\\x39]] at line 1 char 16."
-      },
-      {
-        "file": "data/asme-stp-pt-014-2008.yaml",
-        "id": "ASME STP-PT-014-2008",
-        "error": "Failed to match: expected one of [[\\x30-\\x39]] at line 1 char 16."
-      },
-      {
-        "file": "data/asme-stp-pt-022-2008.yaml",
-        "id": "ASME STP-PT-022-2008",
-        "error": "Failed to match: expected one of [[\\x30-\\x39]] at line 1 char 16."
-      },
-      {
-        "file": "data/asme-stp-pt-023-2009.yaml",
-        "id": "ASME STP-PT-023-2009",
-        "error": "Failed to match: expected one of [[\\x30-\\x39]] at line 1 char 16."
-      },
-      {
-        "file": "data/asme-stp-pt-024-2008.yaml",
-        "id": "ASME STP-PT-024-2008",
-        "error": "Failed to match: expected one of [[\\x30-\\x39]] at line 1 char 16."
-      },
-      {
-        "file": "data/asme-stp-pt-025-2009.yaml",
-        "id": "ASME STP-PT-025-2009",
-        "error": "Failed to match: expected one of [[\\x30-\\x39]] at line 1 char 16."
-      },
-      {
-        "file": "data/asme-stp-pt-028-2009.yaml",
-        "id": "ASME STP-PT-028-2009",
-        "error": "Failed to match: expected one of [[\\x30-\\x39]] at line 1 char 16."
-      },
-      {
-        "file": "data/asme-stp-pt-029-1-2012.yaml",
-        "id": "ASME STP-PT-029-1-2012",
-        "error": "Failed to match: expected one of [[\\x30-\\x39]] at line 1 char 16."
-      },
-      {
-        "file": "data/asme-stp-pt-033-2011.yaml",
-        "id": "ASME STP-PT-033-2011",
-        "error": "Failed to match: expected one of [[\\x30-\\x39]] at line 1 char 16."
-      },
-      {
-        "file": "data/asme-stp-pt-036-2010.yaml",
-        "id": "ASME STP-PT-036-2010",
-        "error": "Failed to match: expected one of [[\\x30-\\x39]] at line 1 char 16."
-      },
-      {
-        "file": "data/asme-stp-pt-047-2011.yaml",
-        "id": "ASME STP-PT-047-2011",
-        "error": "Failed to match: expected one of [[\\x30-\\x39]] at line 1 char 16."
-      },
-      {
-        "file": "data/asme-stp-pt-049-2012.yaml",
-        "id": "ASME STP-PT-049-2012",
-        "error": "Failed to match: expected one of [[\\x30-\\x39]] at line 1 char 16."
-      },
-      {
-        "file": "data/asme-stp-pt-054-2012.yaml",
-        "id": "ASME STP-PT-054-2012",
-        "error": "Failed to match: expected one of [[\\x30-\\x39]] at line 1 char 16."
-      },
-      {
-        "file": "data/asme-stp-pt-056-2013.yaml",
-        "id": "ASME STP-PT-056-2013",
-        "error": "Failed to match: expected one of [[\\x30-\\x39]] at line 1 char 16."
-      },
-      {
-        "file": "data/asme-stp-pt-064-2013.yaml",
-        "id": "ASME STP-PT-064-2013",
-        "error": "Failed to match: expected one of [[\\x30-\\x39]] at line 1 char 16."
-      },
-      {
-        "file": "data/asme-stp-pt-065-2013.yaml",
-        "id": "ASME STP-PT-065-2013",
-        "error": "Failed to match: expected one of [[\\x30-\\x39]] at line 1 char 16."
-      },
-      {
-        "file": "data/asme-stp-pt-066-2014.yaml",
-        "id": "ASME STP-PT-066-2014",
-        "error": "Failed to match: expected one of [[\\x30-\\x39]] at line 1 char 16."
-      },
-      {
-        "file": "data/asme-stp-pt-070-2014.yaml",
-        "id": "ASME STP-PT-070-2014",
-        "error": "Failed to match: expected one of [[\\x30-\\x39]] at line 1 char 16."
-      },
-      {
-        "file": "data/asme-stp-pt-071-2014.yaml",
-        "id": "ASME STP-PT-071-2014",
-        "error": "Failed to match: expected one of [[\\x30-\\x39]] at line 1 char 16."
-      },
-      {
-        "file": "data/asme-stp-pt-074-2015.yaml",
-        "id": "ASME STP-PT-074-2015",
-        "error": "Failed to match: expected one of [[\\x30-\\x39]] at line 1 char 16."
-      },
-      {
-        "file": "data/asme-stp-pt-077-2017.yaml",
-        "id": "ASME STP-PT-077-2017",
-        "error": "Failed to match: expected one of [[\\x30-\\x39]] at line 1 char 16."
-      },
-      {
-        "file": "data/asme-stp-pt-087-2018.yaml",
-        "id": "ASME STP-PT-087-2018",
-        "error": "Failed to match: expected one of [[\\x30-\\x39]] at line 1 char 16."
-      },
-      {
-        "file": "data/asme-stp-pt-093-2021.yaml",
-        "id": "ASME STP-PT-093-2021",
-        "error": "Failed to match: expected one of [[\\x30-\\x39]] at line 1 char 16."
-      },
-      {
-        "file": "data/asme-stp-pt-096-1-2024.yaml",
-        "id": "ASME STP-PT-096-1-2024",
-        "error": "Failed to match: expected one of [[\\x30-\\x39]] at line 1 char 16."
-      },
-      {
-        "file": "data/asme-stp-pt-097-2023.yaml",
-        "id": "ASME STP-PT-097-2023",
-        "error": "Failed to match: expected one of [[\\x30-\\x39]] at line 1 char 16."
-      },
-      {
-        "file": "data/asme-stp-sa-055-2012.yaml",
-        "id": "ASME STP-SA-055-2012",
-        "error": "Failed to match: expected one of [[\\x30-\\x39]] at line 1 char 16."
-      },
-      {
-        "file": "data/asme-stp-sa-092-2020.yaml",
-        "id": "ASME STP-SA-092-2020",
-        "error": "Failed to match: expected one of [[\\x30-\\x39]] at line 1 char 16."
-      },
-      {
-        "file": "data/asse-1002-asme-a112-1002-csa-b125-12-2020.yaml",
-        "id": "ASSE 1002/ASME A112.1002/CSA B125.12-2020",
-        "error": "Failed to match: expected one of ['CSA', 'API', 'ISO/ASME', 'ASME/ANS', 'ASME'] at line 1 char 1."
-      },
-      {
-        "file": "data/asse-1016-asme-a112-1016-csa-b125-16-2017.yaml",
-        "id": "ASSE 1016/ASME A112.1016/CSA B125.16-2017",
-        "error": "Failed to match: expected one of ['CSA', 'API', 'ISO/ASME', 'ASME/ANS', 'ASME'] at line 1 char 1."
-      },
-      {
-        "file": "data/asse-1037-asme-a112-1037-csa-b125-37-2020.yaml",
-        "id": "ASSE 1037/ASME A112.1037/CSA B125.37-2020",
-        "error": "Failed to match: expected one of ['CSA', 'API', 'ISO/ASME', 'ASME/ANS', 'ASME'] at line 1 char 1."
-      },
-      {
-        "file": "data/asse-1070-asme-a112-1070-csa-b125-70-2020.yaml",
-        "id": "ASSE 1070/ASME A112.1070/CSA B125.70-2020",
-        "error": "Failed to match: expected one of ['CSA', 'API', 'ISO/ASME', 'ASME/ANS', 'ASME'] at line 1 char 1."
       }
     ],
-    "pruned": [],
+    "pruned": [
+      {
+        "file": "asme-a17-interps-1989"
+      },
+      {
+        "file": "asme-api-579-2-asme-ptb-14-2009"
+      },
+      {
+        "file": "asme-api-579-2-asme-ptb-14-2023"
+      },
+      {
+        "file": "asme-b31-3-es-spanish-2010"
+      },
+      {
+        "file": "asme-b31-8s-es-spanish-2010"
+      },
+      {
+        "file": "asme-b31g-es-spanish-2012"
+      },
+      {
+        "file": "asme-b31q-es-spanish-2010"
+      },
+      {
+        "file": "asme-b89-report-1990"
+      },
+      {
+        "file": "asme-csa-b44-10-asme-a17-10-2024"
+      },
+      {
+        "file": "asme-ptc-6a-2000"
+      },
+      {
+        "file": "asme-ptc-6s-1988"
+      }
+    ],
     "collisions": []
   },
   "lists_truncated": [],
-  "started_at": "2026-12-26T19:03:52+00:00",
-  "finished_at": "2026-12-26T19:04:40+00:00",
-  "duration_seconds": 47.979,
+  "started_at": "2026-12-27T19:04:42+00:00",
+  "finished_at": "2026-12-27T19:05:31+00:00",
+  "duration_seconds": 49.264,
   "version": 1,
   "dataset": "asme",
   "repository": "relaton/relaton-data-asme",
-  "run_id": "51994075794",
-  "source_revision": "db67ab9248052706800e31407c84e0d0ee3f463b",
+  "run_id": "52156777836",
+  "source_revision": "a9cb2524ef42458fb0793fe26a2fcb179ecd64f0",
   "options": {
     "output": ".",
     "limit": null,
@@ -387,7 +96,7 @@
   "pacing": {
     "gap": 0.5,
     "requests": 52,
-    "slept": 21.257,
+    "slept": 10.369,
     "throttle_rounds": 0,
     "throttled": 0,
     "gave_up": false

@@ -1,30 +1,30 @@
 ---
-id: ASMEB31Q_ESSPANISH2010
+id: ASMEB31G_ESSPANISH2012
 schema_version: v1.5.6
 type: standard
 title:
 - language: es
   script: Latn
-  content: Calificación del personal de líneas de tuberías
+  content: Manual para la determinación de la Resistencia remanente de tuberías corroídas
   type: title-main
 - language: es
   script: Latn
-  content: Calificación del personal de líneas de tuberías
+  content: Manual para la determinación de la Resistencia remanente de tuberías corroídas
   type: main
 source:
 - type: src
-  content: https://www.asme.org/codes-standards/find-codes-standards/calificacion-del-personal-de-lineas-de-tuberias?productKey=A2301Q
+  content: https://www.asme.org/codes-standards/find-codes-standards/manual-para-la-determinacion-de-la-resistencia-remanente-de-tuberias-corroidas?productKey=A2451Q
 - type: product_id
-  content: A2301Q
+  content: A2451Q
 docidentifier:
-- content: ASME B31Q_ES (SPANISH)-2010
+- content: ASME B31G-2012 (SPANISH)
   type: ASME
   primary: true
-- content: A2301Q
+- content: A2451Q
   type: ASME-PRODUCT
 date:
 - type: published
-  at: '2010'
+  at: '2012'
 contributor:
 - role:
   - type: publisher
@@ -39,7 +39,7 @@ contributor:
     - type: uri
       content: https://www.asme.org/
 edition:
-  content: '2010'
+  content: '2012'
 language:
 - es
 script:

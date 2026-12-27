@@ -19,7 +19,7 @@ source:
 - type: product_id
   content: J1892Q
 docidentifier:
-- content: ASSE 1037/ASME A112.1037/CSA B125.37-2020
+- content: ASSE 1037 /ASME A112.1037/CSA B125.37-2020
   type: ASME
   primary: true
 - content: J1892Q

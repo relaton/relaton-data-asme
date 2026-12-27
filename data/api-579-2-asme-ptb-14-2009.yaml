@@ -1,30 +1,30 @@
 ---
-id: ASMECSAB4410ASMEA17102024
+id: ASMEAPI5792ASMEPTB142009
 schema_version: v1.5.6
 type: standard
 title:
 - language: en
   script: Latn
-  content: Escalator and Moving Walk Braking Systems
+  content: Fitness for Service Example Problem Manual
   type: title-main
 - language: en
   script: Latn
-  content: Escalator and Moving Walk Braking Systems
+  content: Fitness for Service Example Problem Manual
   type: main
 source:
 - type: src
-  content: https://www.asme.org/codes-standards/find-codes-standards/escalator-and-moving-walk-braking-systems?productKey=A31924
+  content: https://www.asme.org/codes-standards/find-codes-standards/fitness-for-service-example-problem-manual?productKey=A1742Q
 - type: product_id
-  content: A31924
+  content: A1742Q
 docidentifier:
-- content: ASME CSA B44.10/ASME A17.10-2024
+- content: API 579-2 /ASME PTB-14-2009
   type: ASME
   primary: true
-- content: A31924
+- content: A1742Q
   type: ASME-PRODUCT
 date:
 - type: published
-  at: '2024'
+  at: '2009'
 contributor:
 - role:
   - type: publisher
@@ -39,7 +39,7 @@ contributor:
     - type: uri
       content: https://www.asme.org/
 edition:
-  content: '2024'
+  content: '2009'
 language:
 - en
 script:
@@ -47,6 +47,11 @@ script:
 status:
   stage:
     content: published
+relation:
+- type: hasSuccessor
+  bibitem:
+    formattedref:
+      content: API 579-2 /ASME PTB-14-2023
 ext:
   doctype:
     content: standard

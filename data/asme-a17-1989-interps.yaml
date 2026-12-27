@@ -1,30 +1,30 @@
 ---
-id: ASMEAPI5792ASMEPTB142023
+id: ASMEA17INTERPS1989
 schema_version: v1.5.6
 type: standard
 title:
 - language: en
   script: Latn
-  content: Fitness for Service Example Problem Manual
+  content: Elevator and Escalator Interpretations Nos 2 13
   type: title-main
 - language: en
   script: Latn
-  content: Fitness for Service Example Problem Manual
+  content: Elevator and Escalator Interpretations Nos 2 13
   type: main
 source:
 - type: src
-  content: https://www.asme.org/codes-standards/find-codes-standards/fitness-for-service-example-problem-manual?productKey=A1742Q
+  content: https://www.asme.org/codes-standards/find-codes-standards/elevator-and-escalator-interpretations-nos-2-13?productKey=A96I87
 - type: product_id
-  content: A1742Q
+  content: A96I87
 docidentifier:
-- content: ASME API 579-2/ASME PTB-14-2023
+- content: ASME A17-1989 INTERPS
   type: ASME
   primary: true
-- content: A1742Q
+- content: A96I87
   type: ASME-PRODUCT
 date:
 - type: published
-  at: '2023'
+  at: '1989'
 contributor:
 - role:
   - type: publisher
@@ -39,7 +39,7 @@ contributor:
     - type: uri
       content: https://www.asme.org/
 edition:
-  content: '2023'
+  content: '1989'
 language:
 - en
 script:
@@ -47,11 +47,6 @@ script:
 status:
   stage:
     content: published
-relation:
-- type: successorOf
-  bibitem:
-    formattedref:
-      content: ASME API 579-2/ASME PTB-14-2009
 ext:
   doctype:
     content: standard

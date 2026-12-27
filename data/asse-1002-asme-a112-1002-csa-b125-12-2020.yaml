@@ -17,7 +17,7 @@ source:
 - type: product_id
   content: J1902Q
 docidentifier:
-- content: ASSE 1002/ASME A112.1002/CSA B125.12-2020
+- content: ASSE 1002 /ASME A112.1002/CSA B125.12-2020
   type: ASME
   primary: true
 - content: J1902Q

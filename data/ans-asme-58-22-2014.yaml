@@ -19,7 +19,7 @@ source:
 - type: product_id
   content: A2871Q
 docidentifier:
-- content: ANS/ASME-58.22-2014
+- content: ANS/ASME 58.22-2014
   type: ASME
   primary: true
 - content: A2871Q

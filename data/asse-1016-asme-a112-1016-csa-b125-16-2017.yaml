@@ -19,7 +19,7 @@ source:
 - type: product_id
   content: J1851T
 docidentifier:
-- content: ASSE 1016/ASME A112.1016/CSA B125.16-2017
+- content: ASSE 1016 /ASME A112.1016/CSA B125.16-2017
   type: ASME
   primary: true
 - content: J1851T
