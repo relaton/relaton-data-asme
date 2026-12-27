@@ -2,14 +2,10 @@
 
 source "https://rubygems.org"
 
-# The the American Society of Mechanical Engineers (ASME) flavor lives in the combined `relaton` gem (Relaton::Asme).
-# 3.1.68 is the first release that carries it, but relaton-fetch's registry
-# loads `Relaton::Api` (relaton/relaton#958), which no release carries yet:
-# use git main until the next release does, then switch to
-# `gem "relaton", "~> 3.1", ">= 3.1.69"`.
-gem "relaton",
-    git: "https://github.com/relaton/relaton.git",
-    branch: "main"
+# The American Society of Mechanical Engineers (ASME) flavor lives in the combined `relaton` gem (Relaton::Asme).
+# 3.1.69 carries it along with `Relaton::Api` (relaton/relaton#958), which
+# relaton-fetch's registry loads.
+gem "relaton", "~> 3.1", ">= 3.1.69"
 
 # Pubid reads the designations and the index-v2 rows.
 gem "pubid", "~> 2.0", ">= 2.0.90"
