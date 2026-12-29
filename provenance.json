@@ -1,9 +1,9 @@
 {
   "repository": "relaton/relaton-data-asme",
   "workflow": "Crawler",
-  "run_id": "52156777836",
+  "run_id": "52412570488",
   "run_attempt": "1",
-  "source_revision": "a9cb2524ef42458fb0793fe26a2fcb179ecd64f0",
+  "source_revision": "0da690bb45cddd8fb28c1e0c3bf5127803207163",
   "crawler": "bundle exec relaton-fetch asme",
-  "crawled_at": "2026-12-27T19:05:31Z"
+  "crawled_at": "2026-12-29T00:01:03Z"
 }

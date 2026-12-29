@@ -2,13 +2,13 @@
   "counts": {
     "records_seen": 1162,
     "records_enumerated": 1162,
-    "records_skipped": 1144,
-    "records_fetched": 18,
+    "records_skipped": 1160,
+    "records_fetched": 2,
     "records_unchanged": 0,
-    "records_written": 18,
+    "records_written": 2,
     "records_failed": 0,
     "records_unindexed": 1,
-    "records_pruned": 11,
+    "records_pruned": 0,
     "prune_refused": 0,
     "collisions": 0,
     "sources_fetched": 0,
@@ -25,52 +25,18 @@
         "error": "Failed to match: expected one of ['20XX', '202X', '20', [\\x30-\\x39]] at line 1 char 11."
       }
     ],
-    "pruned": [
-      {
-        "file": "asme-a17-interps-1989"
-      },
-      {
-        "file": "asme-api-579-2-asme-ptb-14-2009"
-      },
-      {
-        "file": "asme-api-579-2-asme-ptb-14-2023"
-      },
-      {
-        "file": "asme-b31-3-es-spanish-2010"
-      },
-      {
-        "file": "asme-b31-8s-es-spanish-2010"
-      },
-      {
-        "file": "asme-b31g-es-spanish-2012"
-      },
-      {
-        "file": "asme-b31q-es-spanish-2010"
-      },
-      {
-        "file": "asme-b89-report-1990"
-      },
-      {
-        "file": "asme-csa-b44-10-asme-a17-10-2024"
-      },
-      {
-        "file": "asme-ptc-6a-2000"
-      },
-      {
-        "file": "asme-ptc-6s-1988"
-      }
-    ],
+    "pruned": [],
     "collisions": []
   },
   "lists_truncated": [],
-  "started_at": "2026-12-27T19:04:42+00:00",
-  "finished_at": "2026-12-27T19:05:31+00:00",
-  "duration_seconds": 49.264,
+  "started_at": "2026-12-29T00:00:13+00:00",
+  "finished_at": "2026-12-29T00:01:03+00:00",
+  "duration_seconds": 49.968,
   "version": 1,
   "dataset": "asme",
   "repository": "relaton/relaton-data-asme",
-  "run_id": "52156777836",
-  "source_revision": "a9cb2524ef42458fb0793fe26a2fcb179ecd64f0",
+  "run_id": "52412570488",
+  "source_revision": "0da690bb45cddd8fb28c1e0c3bf5127803207163",
   "options": {
     "output": ".",
     "limit": null,
@@ -96,7 +62,7 @@
   "pacing": {
     "gap": 0.5,
     "requests": 52,
-    "slept": 10.369,
+    "slept": 13.566,
     "throttle_rounds": 0,
     "throttled": 0,
     "gave_up": false
