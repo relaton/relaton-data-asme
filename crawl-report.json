@@ -29,14 +29,14 @@
     "collisions": []
   },
   "lists_truncated": [],
-  "started_at": "2026-12-29T21:29:59+00:00",
-  "finished_at": "2026-12-29T21:30:40+00:00",
-  "duration_seconds": 41.148,
+  "started_at": "2026-12-30T20:52:24+00:00",
+  "finished_at": "2026-12-30T20:53:11+00:00",
+  "duration_seconds": 46.449,
   "version": 1,
   "dataset": "asme",
   "repository": "relaton/relaton-data-asme",
-  "run_id": "52617679475",
-  "source_revision": "0fb3fc55f005e521312d56ba77dd95a7d727545c",
+  "run_id": "52837565118",
+  "source_revision": "b5ae851e5720052ce8c489a760a090ce2adc5081",
   "options": {
     "output": ".",
     "limit": null,
@@ -62,7 +62,7 @@
   "pacing": {
     "gap": 0.5,
     "requests": 52,
-    "slept": 7.819,
+    "slept": 22.378,
     "throttle_rounds": 0,
     "throttled": 0,
     "gave_up": false
