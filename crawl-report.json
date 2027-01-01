@@ -2,12 +2,12 @@
   "counts": {
     "records_seen": 1162,
     "records_enumerated": 1162,
-    "records_skipped": 1160,
-    "records_fetched": 2,
+    "records_skipped": 1159,
+    "records_fetched": 3,
     "records_unchanged": 0,
-    "records_written": 2,
+    "records_written": 3,
     "records_failed": 0,
-    "records_unindexed": 1,
+    "records_unindexed": 0,
     "records_pruned": 0,
     "prune_refused": 0,
     "collisions": 0,
@@ -18,25 +18,19 @@
   "upstream_errors": {},
   "lists": {
     "failed": [],
-    "unindexed": [
-      {
-        "file": "data/asme-stp-nu-015-2008.yaml",
-        "id": "ASME STP- NU-015-2008",
-        "error": "Failed to match: expected one of ['20XX', '202X', '20', [\\x30-\\x39]] at line 1 char 11."
-      }
-    ],
+    "unindexed": [],
     "pruned": [],
     "collisions": []
   },
   "lists_truncated": [],
-  "started_at": "2026-12-31T21:01:49+00:00",
-  "finished_at": "2026-12-31T21:02:35+00:00",
-  "duration_seconds": 46.074,
+  "started_at": "2027-01-01T21:28:37+00:00",
+  "finished_at": "2027-01-01T21:29:19+00:00",
+  "duration_seconds": 41.369,
   "version": 1,
   "dataset": "asme",
   "repository": "relaton/relaton-data-asme",
-  "run_id": "53037601636",
-  "source_revision": "a09fe1f757d04a1391a4dc3e773af2ed1f67699d",
+  "run_id": "53202140303",
+  "source_revision": "ea1579fe45a4c3e4b7e2142519196e17e3754d1a",
   "options": {
     "output": ".",
     "limit": null,
@@ -62,7 +56,7 @@
   "pacing": {
     "gap": 0.5,
     "requests": 52,
-    "slept": 11.049,
+    "slept": 21.019,
     "throttle_rounds": 0,
     "throttled": 0,
     "gave_up": false

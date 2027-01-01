@@ -6385,6 +6385,12 @@
   :file: data/asme-stp-nu-009-2008.yaml
 - :id:
     _type: pubid:asme:standard
+    number: STP-NU-015
+    publisher: ASME
+    year: '2008'
+  :file: data/asme-stp-nu-015-2008.yaml
+- :id:
+    _type: pubid:asme:standard
     number: STP-NU-018
     publisher: ASME
     year: '2009'

@@ -19,7 +19,7 @@ source:
 - type: product_id
   content: A1710Q
 docidentifier:
-- content: ASME STP- NU-015-2008
+- content: ASME STP-NU-015-2008
   type: ASME
   primary: true
 - content: A1710Q
